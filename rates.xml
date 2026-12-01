@@ -6,14 +6,21 @@
 <atom:link href="https://nexusmortgage.sg/rates.xml" rel="self" type="application/rss+xml"/>
 <description>Daily Singapore SORA (1M, 3M Compounded) and bank mortgage rate snapshots. Source: MAS.</description>
 <language>en-sg</language>
-<lastBuildDate>Mon, 30 Nov 2026 09:36:22 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 17:09:25 GMT</lastBuildDate>
 <ttl>720</ttl>
 <item>
-<title>Current Compounded SORA — 1M 1.59% | 3M 1.39%</title>
+<title>Current Compounded SORA — 1M 1.58% | 3M 1.39%</title>
 <link>https://nexusmortgage.sg/mortgage-rates/</link>
-<guid isPermaLink="false">nexus-current-2026-11-27</guid>
-<pubDate>Mon, 30 Nov 2026 09:36:22 GMT</pubDate>
-<description>Latest published Compounded SORA values per MAS. As of 2026-11-27.</description>
+<guid isPermaLink="false">nexus-current-2026-11-30</guid>
+<pubDate>Tue, 01 Dec 2026 17:09:25 GMT</pubDate>
+<description>Latest published Compounded SORA values per MAS. As of 2026-11-30.</description>
+</item>
+<item>
+<title>SORA update: sora1m 1.5851→1.5826, sora3m 1.3909→1.3916</title>
+<link>https://nexusmortgage.sg/mortgage-rates/</link>
+<guid isPermaLink="false">nexus-rates-Tue, 01 Dec 2026 17:09:25 GMT</guid>
+<pubDate>Tue, 01 Dec 2026 17:09:25 GMT</pubDate>
+<description>{&quot;sora1m&quot;:{&quot;from&quot;:1.5851,&quot;to&quot;:1.5826,&quot;delta&quot;:-0.002},&quot;sora3m&quot;:{&quot;from&quot;:1.3909,&quot;to&quot;:1.3916,&quot;delta&quot;:0.001}}</description>
 </item>
 <item>
 <title>SORA update: sora1m 1.5658→1.5851, sora3m 1.3891→1.3909</title>
@@ -217,13 +224,6 @@
 <guid isPermaLink="false">nexus-rates-Thu, 29 Oct 2026 06:50:51 GMT</guid>
 <pubDate>Thu, 29 Oct 2026 06:50:51 GMT</pubDate>
 <description>{&quot;sora1m&quot;:{&quot;from&quot;:1.3367,&quot;to&quot;:1.3253,&quot;delta&quot;:-0.011},&quot;sora3m&quot;:{&quot;from&quot;:1.2671,&quot;to&quot;:1.2683,&quot;delta&quot;:0.001}}</description>
-</item>
-<item>
-<title>SORA update: sora1m 1.3515→1.3367</title>
-<link>https://nexusmortgage.sg/mortgage-rates/</link>
-<guid isPermaLink="false">nexus-rates-Wed, 28 Oct 2026 06:43:31 GMT</guid>
-<pubDate>Wed, 28 Oct 2026 06:43:31 GMT</pubDate>
-<description>{&quot;sora1m&quot;:{&quot;from&quot;:1.3515,&quot;to&quot;:1.3367,&quot;delta&quot;:-0.015}}</description>
 </item>
 </channel>
 </rss>
