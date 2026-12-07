@@ -6,14 +6,21 @@
 <atom:link href="https://nexusmortgage.sg/rates.xml" rel="self" type="application/rss+xml"/>
 <description>Daily Singapore SORA (1M, 3M Compounded) and bank mortgage rate snapshots. Source: MAS.</description>
 <language>en-sg</language>
-<lastBuildDate>Sun, 06 Dec 2026 08:39:07 GMT</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 09:36:06 GMT</lastBuildDate>
 <ttl>720</ttl>
 <item>
-<title>Current Compounded SORA — 1M 1.58% | 3M 1.40%</title>
+<title>Current Compounded SORA — 1M 1.57% | 3M 1.41%</title>
 <link>https://nexusmortgage.sg/mortgage-rates/</link>
-<guid isPermaLink="false">nexus-current-2026-12-03</guid>
-<pubDate>Sun, 06 Dec 2026 08:39:07 GMT</pubDate>
-<description>Latest published Compounded SORA values per MAS. As of 2026-12-03.</description>
+<guid isPermaLink="false">nexus-current-2026-12-04</guid>
+<pubDate>Mon, 07 Dec 2026 09:36:06 GMT</pubDate>
+<description>Latest published Compounded SORA values per MAS. As of 2026-12-04.</description>
+</item>
+<item>
+<title>SORA update: sora1m 1.5779→1.5699, sora3m 1.3966→1.412</title>
+<link>https://nexusmortgage.sg/mortgage-rates/</link>
+<guid isPermaLink="false">nexus-rates-Mon, 07 Dec 2026 09:36:06 GMT</guid>
+<pubDate>Mon, 07 Dec 2026 09:36:06 GMT</pubDate>
+<description>{&quot;sora1m&quot;:{&quot;from&quot;:1.5779,&quot;to&quot;:1.5699,&quot;delta&quot;:-0.008},&quot;sora3m&quot;:{&quot;from&quot;:1.3966,&quot;to&quot;:1.412,&quot;delta&quot;:0.015}}</description>
 </item>
 <item>
 <title>SORA refresh — no change.</title>
@@ -217,13 +224,6 @@
 <guid isPermaLink="false">nexus-rates-Sat, 07 Nov 2026 06:54:58 GMT</guid>
 <pubDate>Sat, 07 Nov 2026 06:54:58 GMT</pubDate>
 <description>{}</description>
-</item>
-<item>
-<title>SORA update: sora1m 1.3561→1.3652, sora3m 1.3157→1.3241</title>
-<link>https://nexusmortgage.sg/mortgage-rates/</link>
-<guid isPermaLink="false">nexus-rates-Fri, 06 Nov 2026 07:47:44 GMT</guid>
-<pubDate>Fri, 06 Nov 2026 07:47:44 GMT</pubDate>
-<description>{&quot;sora1m&quot;:{&quot;from&quot;:1.3561,&quot;to&quot;:1.3652,&quot;delta&quot;:0.009},&quot;sora3m&quot;:{&quot;from&quot;:1.3157,&quot;to&quot;:1.3241,&quot;delta&quot;:0.008}}</description>
 </item>
 </channel>
 </rss>
