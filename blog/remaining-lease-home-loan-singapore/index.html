@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+  <!-- Analytics: lazy-loaded (GA4 + Meta Pixel). Stubs install
+       synchronously so gtag('event',…) and fbq('track',…) calls always
+       queue correctly; the real scripts load only after first user
+       interaction or after the page becomes idle. Mirrors the Microsoft
+       Clarity pattern below so all three vendors behave identically. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-7VKFWNBRM6');
+
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window,document);
+    fbq('init', '27348447628084102');
+    fbq('track', 'PageView');
+
+    (function(){
+      var loaded = false;
+      function inject(src){var s=document.createElement('script');s.async=true;s.src=src;document.head.appendChild(s);}
+      function load(){
+        if (loaded) return; loaded = true;
+        inject('https://www.googletagmanager.com/gtag/js?id=G-7VKFWNBRM6');
+        inject('https://connect.facebook.net/en_US/fbevents.js');
+      }
+      var events = ['scroll','pointerdown','keydown','touchstart'];
+      function fire(){events.forEach(function(e){window.removeEventListener(e, fire);}); load();}
+      events.forEach(function(e){window.addEventListener(e, fire, {passive:true});});
+      if ('requestIdleCallback' in window) requestIdleCallback(load, {timeout:5000});
+      else setTimeout(load, 3000);
+    })();
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=27348447628084102&ev=PageView&noscript=1" alt="" /></noscript>
+  <!-- Microsoft Clarity -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};var L=0;function load(){if(L)return;L=1;var t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}var E=["scroll","pointerdown","keydown","touchstart"];function go(){E.forEach(function(e){window.removeEventListener(e,go);});load();}E.forEach(function(e){window.addEventListener(e,go,{passive:true});});if("requestIdleCallback" in window){requestIdleCallback(load,{timeout:6000});}else{setTimeout(load,5000);}})(window, document, "clarity", "script", "wpg9v4xzro");
+  </script>
+  <script>
+    document.addEventListener('click', function(e){
+      var a = e.target.closest('a');
+      if (!a || typeof gtag !== 'function') return;
+      var href = a.getAttribute('href') || '';
+      var loc = a.closest('header,nav,footer,section,main');
+      var locName = loc ? (loc.tagName.toLowerCase() + (loc.id ? '#' + loc.id : '')) : 'body';
+      if (/wa\.me|whatsapp\.com/i.test(href)) {
+        gtag('event', 'whatsapp_click', { link_location: locName, link_url: href });
+      } else if (/^tel:/i.test(href)) {
+        gtag('event', 'phone_click', { link_location: locName, phone_number: href.replace('tel:','') });
+      } else if (/^mailto:/i.test(href)) {
+        gtag('event', 'email_click', { link_location: locName });
+      }
+    }, true);
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Lease Decay and Your Home Loan: CPF, LTV and Tenure Rules</title>
+  <meta name="description" content="How the remaining lease caps your CPF, loan size and tenure: the age-95 rule, HDB and bank limits, and freehold vs leasehold from a financing angle.">
+
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+  <meta property="og:title" content="Remaining Lease and Your Home Loan: How Lease Decay Caps CPF, Loan Size and Tenure">
+  <meta property="og:description" content="An older flat can be cheaper to buy and harder to finance. The age-95 rule, how CPF usage is pro-rated, the HDB and bank limits tied to the lease, and where freehold actually helps.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://nexusmortgage.sg/blog/remaining-lease-home-loan-singapore/">
+  <meta property="og:image" content="https://nexusmortgage.sg/blog/blog-images/remaining-lease-hero.png">
+  <meta property="og:image:alt" content="Remaining lease and your home loan: a 55-year lease caps CPF at S$350,000 on a S$450,000 flat">
+  <meta property="og:image:width" content="1344">
+  <meta property="og:image:height" content="768">
+  <meta name="twitter:image" content="https://nexusmortgage.sg/blog/blog-images/remaining-lease-hero.png">
+  <meta property="og:locale" content="en_SG">
+  <meta property="og:site_name" content="Nexus Mortgage SG">
+
+  <link rel="canonical" href="https://nexusmortgage.sg/blog/remaining-lease-home-loan-singapore/">
+  <!-- GEO-TARGETING:auto -->
+  <meta name="geo.region" content="SG">
+  <meta name="geo.placename" content="Singapore">
+  <meta name="geo.position" content="1.45173;103.79212">
+  <meta name="ICBM" content="1.45173, 103.79212">
+  <link rel="alternate" hreflang="en-sg" href="https://nexusmortgage.sg/blog/remaining-lease-home-loan-singapore/">
+  <link rel="alternate" hreflang="x-default" href="https://nexusmortgage.sg/blog/remaining-lease-home-loan-singapore/">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Remaining Lease and Your Home Loan: How Lease Decay Caps CPF, Loan Size and Tenure","datePublished":"2026-12-25","dateModified":"2026-12-25","inLanguage":"en-SG","articleSection":"Buying & Valuation","wordCount":2276,"description":"How the remaining lease caps your CPF, loan size and tenure: the age-95 rule, HDB and bank limits, and freehold vs leasehold from a financing angle.","mainEntityOfPage":{"@type":"WebPage","@id":"https://nexusmortgage.sg/blog/remaining-lease-home-loan-singapore/"},"author":{"@id":"https://nexusmortgage.sg/#dan-ler","@type":"Person","name":"Dan Ler","url":"https://nexusmortgage.sg/about/","image":"https://nexusmortgage.sg/dan-ler.webp","jobTitle":"Mortgage Advisor","worksFor":{"@type":"Organization","name":"Nexus Mortgage","url":"https://nexusmortgage.sg"}},"publisher":{"@id":"https://nexusmortgage.sg/#organization"},"keywords":"lease decay hdb, freehold vs leasehold, remaining lease CPF, age 95 rule CPF, CPF usage pro-rated lease, HDB loan remaining lease, old HDB flat loan, leasehold condo financing, remaining lease LTV, short lease flat CPF","image":[{"@type":"ImageObject","url":"https://nexusmortgage.sg/blog/blog-images/remaining-lease-hero.png","width":1344,"height":768},{"@type":"ImageObject","url":"https://nexusmortgage.sg/blog/blog-images/remaining-lease-cpf.png","width":1344,"height":768},{"@type":"ImageObject","url":"https://nexusmortgage.sg/blog/blog-images/remaining-lease-example.png","width":1344,"height":768}]}</script>
+
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en-SG",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the age 95 rule for CPF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You can use CPF in full, up to the usual limits, only if the property's remaining lease covers the youngest buyer using CPF until age 95. If it does not, the CPF you can use is pro-rated down. The rule applies to HDB flats and private property bought from 10 May 2019."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use CPF for a flat with less than 20 years of lease left?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. CPF allows pro-rated use only if the property has a remaining lease of at least 20 years. HDB housing grants and HDB loans also need more than 20 years of lease left."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the remaining lease affect an HDB loan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HDB lends up to 75% if the lease covers the youngest applicant to 95, and pro-rates the limit down if it does not. The loan tenure is also capped at the remaining lease minus 20 years, as well as at 25 years and at 65 minus the applicants' average age."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do banks lend on old HDB flats?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, within MAS limits, but HDB notes that banks may restrict loans for flats with shorter remaining leases, and each bank sets its own policy. Your CPF usage is pro-rated on the same age-95 rule whichever lender you use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is freehold better than leasehold for getting a loan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "MAS loan limits are the same for both. The difference is CPF: a freehold property always passes the age-95 test, so CPF usage is never pro-rated for lease. A new 99-year leasehold condo usually passes too. The gap shows up on older leasehold property, where CPF usage and some banks' appetite fall as the lease runs down."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I check a flat's remaining lease?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For HDB flats, HDB Map shows the lease details of each block. For private property, the title and the developer's or seller's documents show the lease start date and term. Then run the CPF housing usage calculator before you commit."
+      }
+    }
+  ]
+}</script>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://nexusmortgage.sg/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://nexusmortgage.sg/blog/"}, {"@type": "ListItem", "position": 3, "name": "Remaining Lease and Your Home Loan", "item": "https://nexusmortgage.sg/blog/remaining-lease-home-loan-singapore/"}]}</script>
+
+  <link rel="preload" href="/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts/fonts.css">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #0d1117; color: #e8e3da; font-family: 'DM Sans', 'Inter', system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.75; }
+    .blog-wrap { max-width: 740px; margin: 0 auto; padding: 3rem 1.5rem 6rem; }
+    .back-link { display: inline-flex; align-items: center; gap: .4rem; font-size: .8rem; color: rgba(196,151,59,.7); text-decoration: none; letter-spacing: .04em; margin-bottom: 2rem; text-transform: uppercase; font-weight: 500; }
+    .back-link:hover { color: #c4973b; }
+    .hero-img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center; border-radius: 12px; margin-bottom: 2.5rem; display: block; box-shadow: 0 8px 40px rgba(0,0,0,.55), 0 2px 8px rgba(196,151,59,.08); }
+    .meta { font-size: .78rem; letter-spacing: .07em; text-transform: uppercase; color: #c4973b; margin-bottom: 1.1rem; font-weight: 500; }
+    h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2rem, 5vw, 3rem); font-weight: 600; line-height: 1.18; letter-spacing: -.02em; color: #faf7f2; margin-bottom: 1rem; }
+    h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.4rem, 3.5vw, 1.9rem); font-weight: 600; color: #faf7f2; margin: 2.8rem 0 .9rem; letter-spacing: -.015em; padding-bottom: .5rem; border-bottom: 1px solid rgba(196,151,59,.22); }
+    h3 { font-family: 'DM Sans', system-ui, sans-serif; font-size: 1.05rem; font-weight: 500; color: #c4973b; margin: 1.8rem 0 .6rem; letter-spacing: .03em; text-transform: uppercase; }
+    p { margin-bottom: 1.25rem; color: rgba(232,227,218,.82); }
+    a { color: #c4973b; text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: #e0b86a; }
+    ul, ol { margin: 0 0 1.25rem 1.5rem; color: rgba(232,227,218,.82); }
+    li { margin-bottom: .5rem; }
+    .pullquote { border-left: 3px solid #c4973b; margin: 2rem 0; padding: .9rem 1.4rem; background: rgba(196,151,59,.07); border-radius: 0 8px 8px 0; font-style: italic; font-size: 1.05rem; color: rgba(250,247,242,.7); }
+    .blog-img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: center; border-radius: 10px; margin: 1.8rem 0; display: block; box-shadow: 0 4px 24px rgba(0,0,0,.45); }
+    .img-caption { text-align: center; font-size: .75rem; letter-spacing: .04em; color: rgba(232,227,218,.35); margin-top: -.9rem; margin-bottom: 1.8rem; }
+    .stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; margin: 2rem 0; }
+    .stat-box { background: rgba(255,255,255,.04); border: 1px solid rgba(196,151,59,.2); border-radius: 10px; padding: 1.2rem 1rem; text-align: center; }
+    .stat-num { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 600; color: #c4973b; line-height: 1; margin-bottom: .3rem; }
+    .stat-desc { font-size: .76rem; color: rgba(232,227,218,.5); letter-spacing: .03em; }
+    .cta-box { background: linear-gradient(135deg, rgba(196,151,59,.12) 0%, rgba(196,151,59,.04) 100%); border: 1px solid rgba(196,151,59,.35); border-radius: 12px; padding: 2rem 2rem; margin-top: 2.5rem; text-align: center; }
+    .cta-box p { color: rgba(250,247,242,.75); margin-bottom: .6rem; }
+    .cta-btn { display: inline-block; margin-top: .8rem; padding: .75rem 1.8rem; background: #c4973b; color: #0d1117; font-weight: 600; font-size: .9rem; border-radius: 6px; text-decoration: none; letter-spacing: .04em; transition: background .2s ease, transform .15s ease; }
+    .cta-btn:hover { background: #e0b86a; color: #0d1117; transform: translateY(-1px); }
+    .formula-box { text-align:center; font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; padding: 1.3rem 1.4rem; background: rgba(196,151,59,.07); border:1px solid rgba(196,151,59,.25); border-radius: 10px; color: #faf7f2; margin: 1.5rem 0; line-height: 1.7; }
+    hr { border: none; border-top: 1px solid rgba(255,255,255,.08); margin: 3rem 0 1.5rem; }
+    .disclaimer { font-size: .75rem; color: rgba(232,227,218,.3); line-height: 1.6; }
+    @media (max-width: 600px) { .stat-row { grid-template-columns: 1fr; } }
+    #reading-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,#c4973b,#e8c97a);z-index:9999;transition:width .1s linear;pointer-events:none}
+    #wa-float{position:fixed;bottom:1.5rem;right:1.5rem;width:52px;height:52px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(37,211,102,.36);z-index:998;transition:transform .25s}
+    #wa-float:hover{transform:scale(1.07)}
+    #wa-float:focus-visible{outline:3px solid #c4973b;outline-offset:3px}
+    @media(prefers-reduced-motion:reduce){#wa-float{transition:none}}
+    #btt{position:fixed;bottom:5.5rem;right:1.5rem;width:44px;height:44px;border-radius:50%;background:#c4973b;color:#0d1117;display:flex;align-items:center;justify-content:center;text-decoration:none;opacity:0;transform:translateY(12px);transition:opacity .25s cubic-bezier(.25,.8,.25,1),transform .25s cubic-bezier(.25,.8,.25,1);pointer-events:none;box-shadow:0 4px 16px rgba(196,151,59,.35)}
+    #btt.visible{opacity:1;transform:translateY(0);pointer-events:auto}
+    #btt:hover{background:#e0b86a}
+    #btt:focus-visible{outline:2px solid #c4973b;outline-offset:3px}
+    .back-link:focus-visible,.cta-btn:focus-visible{outline:2px solid #c4973b;outline-offset:3px}
+    .cta-btn,.back-link{touch-action:manipulation}
+    .cta-btn{display:inline-flex;align-items:center;gap:.5rem}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}#reading-progress,#btt{transition:none!important}}
+    :root { --gold-400: #C4973B; --gold-500: #E8C97A; --navy-900: #0B1C3A; --cream: #FAF7F2; }
+    #site-navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(11, 28, 58, .92); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(196, 151, 59, .15); padding: .9rem 0; transition: background .25s; }
+    #site-navbar .nav-inner { max-width: 1280px; margin: 0 auto; padding: 0 1.5rem; display: flex; align-items: center; justify-content: space-between; }
+    #site-navbar .nav-logo { text-decoration: none; font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.4rem; font-weight: 600; color: var(--cream); letter-spacing: .02em; }
+    #site-navbar .nav-logo .dot { color: var(--gold-400); }
+    #site-navbar .nav-links { display: none; align-items: center; gap: 1.4rem; }
+    @media (min-width: 1024px) { #site-navbar .nav-links { display: flex; } #site-navbar .mob-toggle { display: none; } }
+    #site-navbar .nav-link-item { font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(250, 247, 242, .7); font-weight: 500; text-decoration: none; transition: color .25s; }
+    #site-navbar .nav-link-item:hover, #site-navbar .nav-link-item.is-current { color: var(--gold-400); }
+    #site-navbar .nav-cta { display: inline-flex; align-items: center; gap: .4rem; padding: .55rem 1.1rem; background: linear-gradient(135deg, #C4973B, #E8C97A); color: #0B1C3A; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; border-radius: 100px; text-decoration: none; transition: transform .2s; }
+    #site-navbar .nav-cta:hover { transform: translateY(-1px); }
+    #site-navbar .mob-toggle { background: none; border: none; cursor: pointer; color: var(--cream); padding: .3rem; }
+    #site-navbar .tools-dd-wrap { position: relative; }
+    #site-navbar .tools-btn { background: none; border: none; cursor: pointer; display: flex; align-items: center; gap: .3rem; font: inherit; padding: 0; font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; color: rgba(250, 247, 242, .7); font-weight: 500; }
+    #site-navbar .tools-btn:hover { color: var(--gold-400); }
+    #site-navbar .tools-dd { display: none; position: absolute; top: calc(100% + 12px); left: 50%; transform: translateX(-50%); background: rgba(11, 28, 58, .97); backdrop-filter: blur(16px); border: 1px solid rgba(196, 151, 59, .22); border-radius: 10px; padding: .5rem; min-width: 220px; z-index: 200; box-shadow: 0 16px 40px rgba(0, 0, 0, .4); }
+    #site-navbar .tools-dd a { display: block; padding: .55rem 1rem; color: rgba(250, 247, 242, .75); font-size: .76rem; font-weight: 500; letter-spacing: .04em; text-decoration: none; border-radius: 6px; transition: background .2s, color .2s; }
+    #site-navbar .tools-dd a:hover { background: rgba(196, 151, 59, .12); color: var(--gold-400); }
+    #site-navbar .free-report-link { color: var(--gold-400); display: inline-flex; align-items: center; gap: .35rem; }
+    #site-navbar .new-badge { font-size: .55rem; letter-spacing: .1em; padding: 1px 6px; border-radius: 100px; background: rgba(196, 151, 59, .18); color: var(--gold-400); font-weight: 600; border: 1px solid rgba(196, 151, 59, .3); }
+    #site-mob-menu { display: none; padding: .5rem 1.5rem 1rem; border-top: 1px solid rgba(196, 151, 59, .12); }
+    #site-mob-menu.open { display: block; }
+    #site-mob-menu a { display: block; padding: .8rem 0; color: rgba(250, 247, 242, .8); text-decoration: none; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; border-bottom: 1px solid rgba(196, 151, 59, .08); }
+    body.has-site-nav { padding-top: 64px; }
+    .toc { background: rgba(255,255,255,.03); border: 1px solid rgba(196,151,59,.15); border-radius: 10px; padding: 1.3rem 1.6rem; margin: 2rem 0 2.5rem; }
+    .toc-title { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 600; color: rgba(196,151,59,.7); margin-bottom: .8rem; }
+    .toc ol { padding-left: 1.2rem; counter-reset: toc; list-style: none; }
+    .toc ol li { counter-increment: toc; margin-bottom: .4rem; font-size: .88rem; }
+    .toc ol li::before { content: counter(toc) ". "; color: rgba(196,151,59,.5); font-weight: 600; font-size: .8rem; }
+    .toc a { color: rgba(232,227,218,.65); text-decoration: none; }
+    .toc a:hover { color: #c4973b; }
+    .compare-table { width: 100%; border-collapse: collapse; margin: 1.5rem 0 2rem; font-size: .92rem; }
+    .compare-table th, .compare-table td { padding: .75rem .9rem; text-align: left; border-bottom: 1px solid rgba(196,151,59,.15); }
+    .compare-table th { color: #c4973b; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; font-size: .72rem; background: rgba(196,151,59,.06); }
+    .compare-table td { color: rgba(232,227,218,.78); }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .faq-q { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.2rem; font-weight: 600; color: #faf7f2; margin: 1.6rem 0 .5rem; }
+    .step-num { display:inline-flex; align-items:center; justify-content:center; width:1.6rem; height:1.6rem; border-radius:50%; background:rgba(196,151,59,.15); border:1px solid rgba(196,151,59,.4); color:#c4973b; font-size:.85rem; font-weight:600; margin-right:.5rem; vertical-align:.05em; }
+  </style>
+</head>
+<body>
+<nav id="site-navbar">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Nexus<span class="dot">.</span></a>
+    <div class="nav-links">
+      <a href="/services/" class="nav-link-item">Services</a>
+      <a href="/mortgage-rates/" class="nav-link-item">Rates</a>
+      <a href="/free-report/" class="nav-link-item free-report-link">Free Report <span class="new-badge">NEW</span></a>
+      <a href="/#calculator" class="nav-link-item">Calculator</a>
+      <div class="tools-dd-wrap">
+        <button class="tools-btn" id="tools-btn" aria-haspopup="true" aria-expanded="false">Tools <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button>
+        <div class="tools-dd" id="tools-dropdown">
+          <a href="/free-report/" class="free-report-link">Free Report <span class="new-badge">NEW</span></a>
+          <a href="/#calculator">Mortgage Calculator</a>
+          <a href="/affordability/">Home Loan Calculator</a>
+          <a href="/refinance-calculator/">Refinance Savings</a>
+          <a href="/equity-loan/">Equity / Cash-Out</a>
+          <a href="/mortgage-rates/">Current Rates</a>
+          <a href="/sora-rates-singapore/">Live SORA Rate</a>
+        </div>
+      </div>
+      <a href="/about/" class="nav-link-item">About</a>
+      <a href="/contact/" class="nav-link-item">Contact</a>
+      <a href="/blog/" class="nav-link-item is-current">Insights</a>
+    </div>
+    <a href="https://wa.me/6587520859?text=Hi%2C%20I%27d%20like%20a%20free%20mortgage%20consultation." target="_blank" rel="noopener" class="nav-cta" style="display:none;" id="nav-cta-desktop">Free Consult</a>
+    <button class="mob-toggle" onclick="document.getElementById('site-mob-menu').classList.toggle('open')" aria-label="Toggle menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+  <div id="site-mob-menu">
+    <a href="/services/">Services</a>
+    <a href="/mortgage-rates/">Rates</a>
+    <a href="/free-report/" class="free-report-link">Free Report <span class="new-badge">NEW</span></a>
+    <a href="/#calculator">Calculator</a>
+    <a href="/affordability/">Affordability</a>
+    <a href="/equity-loan/">Equity Loan</a>
+    <a href="/sora-rates-singapore/">SORA Rate</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+    <a href="/blog/">Insights</a>
+  </div>
+</nav>
+<style>@media (min-width: 1024px) { #nav-cta-desktop { display: inline-flex !important; } }</style>
+
+<div id="reading-progress"></div>
+
+<article class="blog-wrap">
+
+  <a href="/blog/" class="back-link">&#8592; Back to Insights</a>
+
+  <p class="meta">Nexus Mortgage SG &nbsp;&middot;&nbsp; 25 December 2026 &nbsp;&middot;&nbsp; 9-minute read</p>
+
+  <h1>Remaining Lease and Your Home Loan: How Lease Decay Caps CPF, Loan Size and Tenure</h1>
+  <p class="article-byline" style="margin:.5rem 0 1.4rem;font-size:.8rem;color:rgba(232,227,218,.55);font-family:'DM Sans',system-ui,sans-serif;letter-spacing:.01em;">By <a href="/about/" style="color:#c4973b;font-weight:600;text-decoration:none;">Dan Ler</a>, Mortgage Advisor</p>
+
+  <img src="../blog-images/remaining-lease-hero.webp" width="1344" height="768" alt="The lease caps your CPF, not just the price" class="hero-img" fetchpriority="high">
+
+
+  <div class="short-answer">
+    <div class="sa-title">Short answer</div>
+    <p>The <strong>remaining lease</strong> caps three things in your financing. <strong>CPF:</strong> you can use CPF in full only if the lease <strong>covers the youngest buyer to age 95</strong>; otherwise CPF usage is <strong>pro-rated</strong>, and below 20 years of lease you cannot use CPF at all. <strong>HDB loan:</strong> the 75% limit is pro-rated down on the same test, and the tenure cannot exceed the <strong>remaining lease minus 20 years</strong>. <strong>Bank loans:</strong> MAS limits are the same as for any property, but banks may restrict short-lease flats. On a S$450,000 flat with 55 years left and a youngest buyer aged 30, CPF is capped at <strong>S$350,000</strong> for the purchase and the instalments combined, and the rest is cash. <strong>Freehold</strong> never fails the age-95 test, which is its real financing advantage.</p>
+  </div>
+
+  <div class="toc">
+    <div class="toc-title">In this article</div>
+    <ol>
+      <li><a href="#rule">The age-95 rule for CPF</a></li>
+      <li><a href="#table">How much CPF you can use, by lease and age</a></li>
+      <li><a href="#hdb">HDB loans and the remaining lease</a></li>
+      <li><a href="#bank">Bank loans: MAS limits and bank policy</a></li>
+      <li><a href="#example">A worked example</a></li>
+      <li><a href="#freehold">Freehold vs leasehold, from the lender's side</a></li>
+      <li><a href="#checklist">Before you buy an older property</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </div>
+
+  <h2 id="rule">The Age-95 Rule for CPF</h2>
+
+  <p>Since <strong>10 May 2019</strong>, CPF usage for <strong>HDB flats and private property</strong> has been tied to one question: does the remaining lease <strong>cover the youngest buyer using CPF until age 95</strong>? The rule exists so that people do not run their retirement savings into a home that expires before they do.</p>
+  <ul>
+    <li><strong>Lease covers the youngest buyer to 95, and more than 20 years remain:</strong> CPF can be used up to the <strong>Valuation Limit</strong>, the lower of the price or the valuation, and for bank loans up to <strong>120%</strong> of it once your Basic Retirement Sum is set aside.</li>
+    <li><strong>Lease falls short of 95, but at least 20 years remain:</strong> CPF usage is <strong>pro-rated</strong> to a percentage of the lower of price or valuation. Once all owners together reach that limit, <strong>no more CPF can be used</strong> for the property, for the downpayment or the instalments, even if the BRS is set aside.</li>
+    <li><strong>Less than 20 years remain:</strong> no CPF.</li>
+  </ul>
+
+  <p>The limit covers <strong>everything</strong> CPF pays towards the property over the life of the loan, not only the downpayment. That is the part buyers miss: a pro-rated cap rarely bites at completion, but it can switch your monthly instalments from CPF to cash years later.</p>
+
+  <h2 id="table">How Much CPF You Can Use, by Lease and Age</h2>
+  <img src="../blog-images/remaining-lease-cpf.webp" width="1344" height="768" alt="CPF usage limit for a youngest buyer aged 30: 100% with 65 or more years of lease left, 89% at 60 years, 78% at 55 years, 67% at 50 years, 44% at 40 years and no CPF below 20 years" class="blog-img" loading="lazy">
+  <p class="img-caption">The limit covers the downpayment and every instalment that follows.</p>
+
+
+  <p>CPF does not publish a formula on its FAQ pages and points buyers to its housing usage calculator. The published examples all follow the same arithmetic: <strong>the years of lease beyond 20, divided by the years from the youngest buyer's age to 75</strong>, capped at 100%. CPF's own example: two 25-year-old buyers of a <strong>S$550,000 flat with 65 years left</strong> can use up to <strong>S$495,000</strong>, or 90%, because (65 minus 20) divided by (75 minus 25) is 45 over 50. The same rule gives this table:</p>
+
+  <table class="compare-table">
+    <thead>
+      <tr><th>Remaining lease</th><th>Youngest buyer 25</th><th>30</th><th>35</th><th>45</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>70 years or more</td><td>100%</td><td>100%</td><td>100%</td><td>100%</td></tr>
+      <tr><td>65 years</td><td>90%</td><td>100%</td><td>100%</td><td>100%</td></tr>
+      <tr><td>60 years</td><td>80%</td><td>89%</td><td>100%</td><td>100%</td></tr>
+      <tr><td>55 years</td><td>70%</td><td>78%</td><td>88%</td><td>100%</td></tr>
+      <tr><td>50 years</td><td>60%</td><td>67%</td><td>75%</td><td>100%</td></tr>
+      <tr><td>40 years</td><td>40%</td><td>44%</td><td>50%</td><td>67%</td></tr>
+      <tr><td>30 years</td><td>20%</td><td>22%</td><td>25%</td><td>33%</td></tr>
+    </tbody>
+  </table>
+
+  <p>Two things stand out. <strong>Age works in your favour:</strong> an older youngest buyer needs fewer years of lease, so the same flat that caps a 25-year-old at 60% gives a 45-year-old full use. And <strong>the youngest owner sets the number</strong>: adding a young co-owner to the title can cut the CPF everyone can use. If the youngest co-owner later gives up ownership, CPF recalculates on the next youngest. Always confirm your own figure with CPF's calculator.</p>
+
+  <p class="pullquote">&ldquo;Lease decay does not stop you buying an older flat. It changes how much of it your CPF is allowed to pay for, and that limit includes every instalment you have not paid yet.&rdquo;</p>
+
+  <h2 id="hdb">HDB Loans and the Remaining Lease</h2>
+
+  <p>HDB applies the same age-95 test to its own loan, and adds a tenure rule:</p>
+  <ul>
+    <li><strong>Loan limit:</strong> up to <strong>75%</strong> of the price (new flat) or the lower of price and value (resale) if the remaining lease covers the youngest applicant to 95. If it does not, the limit is <strong>pro-rated down from 75%</strong>. Your customised financial plan from HDB states the exact figure.</li>
+    <li><strong>Loan tenure:</strong> the <strong>shortest</strong> of 25 years, 65 minus the applicants' average age, and the <strong>remaining lease minus 20 years</strong>. A flat with 40 years left gives at most a 20-year loan, and a shorter tenure means a bigger instalment on the same loan.</li>
+    <li><strong>Grants:</strong> CPF housing grants need more than 20 years of lease, and the Enhanced CPF Housing Grant is pro-rated if the lease does not reach 95. See <a href="/blog/cpf-housing-grants-singapore/">CPF housing grants stacked</a>.</li>
+  </ul>
+  <p>The instalment itself is still capped at 30% of income under the Mortgage Servicing Ratio. A shorter tenure forced by the lease can push a buyer over that line, which is a common reason an older flat turns out to be less affordable than its price suggests. Our guide to <a href="/blog/hdb-loan-how-much-can-i-borrow-2026/">how much you can borrow from HDB</a> walks through the rest of the calculation.</p>
+
+  <h2 id="bank">Bank Loans: MAS Limits and Bank Policy</h2>
+
+  <p>MAS rules do not mention the lease directly. They cap the loan through tenure and age:</p>
+
+  <table class="compare-table">
+    <thead>
+      <tr><th>No outstanding housing loan</th><th>HDB flat</th><th>Private property</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Maximum tenure</td><td>30 years</td><td>35 years</td></tr>
+      <tr><td>75% LTV, 5% minimum cash</td><td>Tenure up to 25 years and ends by age 65</td><td>Tenure up to 30 years and ends by age 65</td></tr>
+      <tr><td>55% LTV, 10% minimum cash</td><td>Tenure over 25 years or past age 65</td><td>Tenure over 30 years or past age 65</td></tr>
+    </tbody>
+  </table>
+
+  <p>The lease comes in through two doors. First, <strong>CPF</strong>: the age-95 pro-rating applies whether your loan is from HDB or a bank, so a bank loan does not unlock more CPF on a short-lease flat. Second, <strong>bank policy</strong>: HDB itself notes that banks <strong>may restrict loans for flats with shorter remaining leases</strong>. Each bank sets its own minimum lease and its own view of how far the loan may run against the lease, and those policies differ and change. On an older flat, it is worth asking more than one bank before you take an option. The bank's <a href="/blog/property-valuation-singapore/">valuation</a> also reflects the shorter lease, and your loan follows the lower of price or valuation.</p>
+
+  <h2 id="example">A Worked Example</h2>
+  <img src="../blog-images/remaining-lease-example.webp" width="1344" height="768" alt="Worked sum: a CPF cap of S$350,000 on a S$450,000 flat with 55 years of lease, less S$90,000 used on the downpayment, leaves S$260,000 for instalments, about 14 years of S$1,531 a month before payments switch to cash" class="blog-img" loading="lazy">
+  <p class="img-caption">Eleven years of instalments in cash, about S$199,000, with CPF still in the account.</p>
+
+
+  <p>A couple, the younger aged 30 and the average age 32, buys a <strong>resale flat for S$450,000 with 55 years of lease left</strong>, using a bank loan:</p>
+
+  <table class="compare-table">
+    <thead>
+      <tr><th>Step</th><th>Figure</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>CPF usage percentage: (55 minus 20) divided by (75 minus 30)</td><td>78%</td></tr>
+      <tr><td>CPF cap for the property, all owners together</td><td>S$350,000</td></tr>
+      <tr><td>Bank loan at 75%, 25-year tenure</td><td>S$337,500</td></tr>
+      <tr><td>Downpayment: 5% cash plus 20% CPF</td><td>S$22,500 cash, S$90,000 CPF</td></tr>
+      <tr><td>CPF left for instalments</td><td>S$260,000</td></tr>
+      <tr><td>Monthly instalment at an illustrative 2.6%</td><td>S$1,531</td></tr>
+      <tr><td>CPF runs out after about</td><td>170 months, or 14 years</td></tr>
+    </tbody>
+  </table>
+
+  <p>For the first 14 years the couple pays the loan from CPF as normal. From year 15 to year 25, about <strong>S$1,531 a month comes out of their pay in cash</strong>, around <strong>S$199,000</strong> in total, even though their CPF Ordinary Accounts may be full. The same couple buying a flat with 70 or more years left would face no lease cap at all. Price the lease in before you compare two flats on price alone: run both through the <a href="/affordability/">affordability calculator</a> and CPF's housing usage calculator.</p>
+
+  <h2 id="freehold">Freehold vs Leasehold, from the Lender's Side</h2>
+
+  <p>The freehold vs leasehold debate is usually about resale value and en bloc prospects. From a financing angle, the differences are narrower and more specific:</p>
+
+  <table class="compare-table">
+    <thead>
+      <tr><th></th><th>Freehold</th><th>New 99-year leasehold</th><th>Older leasehold</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>MAS LTV and tenure limits</td><td>Same</td><td>Same</td><td>Same</td></tr>
+      <tr><td>Age-95 CPF test</td><td>Always passes</td><td>Usually passes</td><td>Often pro-rated</td></tr>
+      <tr><td>Below 20 years left</td><td>Not applicable</td><td>Not applicable</td><td>No CPF at all</td></tr>
+      <tr><td>Bank appetite</td><td>Not affected by lease</td><td>Not affected in practice</td><td>Varies by bank</td></tr>
+    </tbody>
+  </table>
+
+  <ul>
+    <li><strong>Freehold and 999-year property</strong> never run into the age-95 test, so the full Valuation Limit, and the 120% Withdrawal Limit for bank loans, stay available for the life of the loan.</li>
+    <li><strong>A new 99-year condo</strong> covers almost any buyer to 95: a 30-year-old needs 65 years. Lease decay matters to the buyer who eventually buys it from you, which is a resale-value question as much as a financing one.</li>
+    <li><strong>An older leasehold condo</strong> with 60 years left behaves like an older HDB flat for CPF purposes. A younger buyer pool means more buyers who cannot use CPF fully, which is part of why prices on such units soften as the lease runs down, and why an <a href="/blog/en-bloc-consent-threshold-2026/">en bloc</a> becomes the exit many owners watch for.</li>
+  </ul>
+  <p>Stamp duty, TDSR and the MAS loan limits are identical across tenures. If you are weighing a freehold unit against a leasehold one, the financing question to ask is simple: <strong>will the youngest buyer still pass the age-95 test, and will the next buyer?</strong></p>
+
+  <h2 id="checklist">Before You Buy an Older Property</h2>
+
+  <ol>
+    <li><strong>Check the lease.</strong> For HDB flats, HDB Map shows each block's lease. For private property, the title shows the lease start and term.</li>
+    <li><strong>Run CPF's housing usage calculator</strong> with the youngest buyer's age, and plan the year your instalments switch to cash.</li>
+    <li><strong>Work out the tenure.</strong> For an HDB loan, the remaining lease minus 20 years may be the binding limit. For a bank loan, ask each bank for its policy on the lease.</li>
+    <li><strong>Get an indicative valuation</strong> from more than one bank before you exercise the option.</li>
+    <li><strong>Check the grants</strong>, which need more than 20 years of lease and pro-rate the EHG below the age-95 line.</li>
+  </ol>
+
+  <p>If you have an older flat or a leasehold condo in mind, <a href="/contact/">send us the address, the price and the buyers' ages</a>. We will work out the CPF cap, the tenure and which banks will lend, before you commit.</p>
+
+  <h2 id="faq">Frequently Asked Questions</h2>
+
+  <div class="faq-q">What is the age 95 rule for CPF?</div>
+  <p>You can use CPF in full, up to the usual limits, only if the property's remaining lease covers the youngest buyer using CPF until age 95. If it does not, the CPF you can use is pro-rated down. The rule applies to HDB flats and private property bought from 10 May 2019.</p>
+
+  <div class="faq-q">Can I use CPF for a flat with less than 20 years of lease left?</div>
+  <p>No. CPF allows pro-rated use only if the property has a remaining lease of at least 20 years. HDB housing grants and HDB loans also need more than 20 years of lease left.</p>
+
+  <div class="faq-q">How does the remaining lease affect an HDB loan?</div>
+  <p>HDB lends up to 75% if the lease covers the youngest applicant to 95, and pro-rates the limit down if it does not. The loan tenure is also capped at the remaining lease minus 20 years, as well as at 25 years and at 65 minus the applicants' average age.</p>
+
+  <div class="faq-q">Do banks lend on old HDB flats?</div>
+  <p>Yes, within MAS limits, but HDB notes that banks may restrict loans for flats with shorter remaining leases, and each bank sets its own policy. Your CPF usage is pro-rated on the same age-95 rule whichever lender you use.</p>
+
+  <div class="faq-q">Is freehold better than leasehold for getting a loan?</div>
+  <p>MAS loan limits are the same for both. The difference is CPF: a freehold property always passes the age-95 test, so CPF usage is never pro-rated for lease. A new 99-year leasehold condo usually passes too. The gap shows up on older leasehold property, where CPF usage and some banks' appetite fall as the lease runs down.</p>
+
+  <div class="faq-q">How do I check a flat's remaining lease?</div>
+  <p>For HDB flats, HDB Map shows the lease details of each block. For private property, the title and the developer's or seller's documents show the lease start date and term. Then run the CPF housing usage calculator before you commit.</p>
+
+
+  <div class="cta-box">
+    <p style="font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#c4973b;font-weight:600;margin-bottom:.5rem;">Your Mortgage Broker</p>
+    <p><strong style="color:#faf7f2;font-size:1.15rem;">Talk to Dan Ler, Nexus Mortgage SG</strong></p>
+    <p>On an older flat or leasehold condo, the cheapest rate is not the only question: which banks will lend, for how long, and when your CPF runs out matter as much. I check all of it across every major bank before you take the option. My service is free: banks pay the referral fee.</p>
+    <a href="https://wa.me/6587520859?text=Hi%20Dan%2C%20I%20am%20looking%20at%20a%20property%20with%20a%20shorter%20remaining%20lease%20and%20would%20like%20a%20loan%20and%20CPF%20check." class="cta-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp Dan: Free Lease and Loan Check &#8594;</a>
+    <p style="margin-top:1.2rem;font-size:.82rem;">Know your numbers first: <strong><a href="/affordability/">use the free affordability calculator</a></strong> and the <strong><a href="/stamp-duty-calculator/">stamp duty calculator</a></strong>.</p>
+  </div>
+
+  <hr class="divider">
+
+  <h2 style="font-size:1.1rem; margin-bottom:1rem;">Further reading</h2>
+  <ul class="checklist" style="margin-bottom:2rem;">
+    <li><a href="/blog/cpf-oa-hdb-guide/">How much CPF OA you can use for housing</a>: the Valuation Limit, the Withdrawal Limit and the BRS</li>
+    <li><a href="/blog/hdb-loan-how-much-can-i-borrow-2026/">How much you can borrow from HDB</a>: LTV, tenure and the MSR together</li>
+    <li><a href="/blog/property-valuation-singapore/">Property valuation in Singapore</a>: why the valuer, not the price, sets your loan</li>
+    <li><a href="/blog/cpf-housing-grants-singapore/">CPF housing grants stacked</a>: the EHG, Family Grant and PHG, and their lease conditions</li>
+  </ul>
+
+  <p style="font-size: .8rem; color: rgba(232,227,218,.35); line-height: 1.6;">
+    <em>This article is general information for Singapore property buyers. It is not financial or legal advice and
+    not an offer of credit. CPF, HDB and MAS rules are as published and current as at 8 December 2026. The CPF
+    usage percentages are worked from the age-95 rule and reproduce CPF's published examples; confirm your own
+    figure with CPF's housing usage calculator. The worked example is illustrative, uses a 2.6% rate held for
+    25 years and excludes stamp duty, legal fees and grants. Bank lending policies on shorter leases vary by bank.
+    Sources:
+    <a href="https://www.cpf.gov.sg/service/article/how-much-cpf-savings-can-i-use-to-buy-a-property-if-its-lease-does-not-cover-the-youngest-buyer-to-age-95" target="_blank" rel="noopener" style="color:rgba(196,151,59,.5);">CPF: CPF usage when the lease does not cover the youngest buyer to 95</a>,
+    <a href="https://www.cpf.gov.sg/member/infohub/educational-resources/how-much-cpf-savings-you-can-use-for-your-home-purchase" target="_blank" rel="noopener" style="color:rgba(196,151,59,.5);">CPF: How much CPF savings you can use</a>,
+    <a href="https://www.cpf.gov.sg/member/infohub/news/cpf-related-announcements/more-flexibility-to-buy-a-home-for-life-while-safeguarding-retir" target="_blank" rel="noopener" style="color:rgba(196,151,59,.5);">CPF: More flexibility to buy a home for life (2019)</a>,
+    <a href="https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-hdb" target="_blank" rel="noopener" style="color:rgba(196,151,59,.5);">HDB: Housing Loan from HDB</a>,
+    <a href="https://www.hdb.gov.sg/buying-a-flat/flat-grant-and-loan-eligibility/housing-loan/housing-loan-from-financial-institutions" target="_blank" rel="noopener" style="color:rgba(196,151,59,.5);">HDB: Housing Loan from Financial Institutions</a>,
+    <a href="https://www.mas.gov.sg/regulation/explainers/new-housing-loans/loan-tenure-and-loan-to-value-limits" target="_blank" rel="noopener" style="color:rgba(196,151,59,.5);">MAS: Loan Tenure and Loan-to-Value Limits</a>.</em></p>
+
+
+  <div class="author-bio" style="display:flex;gap:1rem;align-items:center;margin-top:2.5rem;padding:1.25rem 1.4rem;border:1px solid rgba(196,151,59,.2);border-radius:10px;background:rgba(196,151,59,.05);"><img src="/dan-ler.webp" alt="Dan Ler, Mortgage Advisor, Nexus Mortgage SG" width="64" height="64" loading="lazy" style="width:64px;height:64px;border-radius:50%;flex-shrink:0;border:2px solid rgba(196,151,59,.35);object-fit:cover;"><p style="margin:0;font-size:.95rem;color:rgba(250,247,242,.75);"><strong style="color:#c4973b;">About the author:</strong> <a href="/about/" style="color:#c4973b;font-weight:600;">Dan Ler</a> has advised on Singapore home loans since 2017 at Nexus Mortgage SG, an independent brokerage comparing 16+ MAS-regulated lenders. Nexus has facilitated 500+ home loans across HDB, EC, private condo and landed property segments. Banks pay Nexus on disbursement, so there is no cost to the borrower.</p>
+  </div>
+
+</article>
+
+<a id="wa-float" href="https://wa.me/6587520859?text=Hi%2C+I%27d+like+a+free+mortgage+consultation." target="_blank" rel="noopener" aria-label="WhatsApp Nexus Mortgage">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<a id="btt" href="#" aria-label="Back to top" title="Back to top">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+</a>
+<script>
+(function(){
+  var prog = document.getElementById('reading-progress');
+  var btt = document.getElementById('btt');
+  window.addEventListener('scroll', function(){
+    var h = document.documentElement;
+    prog.style.width = (window.scrollY / (h.scrollHeight - h.clientHeight) * 100) + '%';
+    btt.classList.toggle('visible', window.scrollY > 400);
+  }, {passive: true});
+  btt.addEventListener('click', function(e){ e.preventDefault(); window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+
+<script>
+(function() {
+  const tBtn = document.getElementById('tools-btn');
+  const tDd = document.getElementById('tools-dropdown');
+  if (tBtn && tDd) {
+    tBtn.addEventListener('click', e => { e.stopPropagation(); const open = tDd.style.display === 'block'; tDd.style.display = open ? 'none' : 'block'; tBtn.setAttribute('aria-expanded', String(!open)); });
+    document.addEventListener('click', () => { tDd.style.display = 'none'; tBtn.setAttribute('aria-expanded', 'false'); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') { tDd.style.display = 'none'; tBtn.setAttribute('aria-expanded', 'false'); } });
+  }
+  document.body.classList.add('has-site-nav');
+})();
+</script>
+
+</body>
+</html>

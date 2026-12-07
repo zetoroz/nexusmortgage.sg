@@ -1,5 +1,41 @@
 [
  {
+  "slug": "remaining-lease-home-loan-singapore",
+  "url": "/blog/remaining-lease-home-loan-singapore/",
+  "status": "scheduled",
+  "title": "Remaining Lease and Your Home Loan: How Lease Decay Caps CPF, Loan Size and Tenure",
+  "excerpt": "How the remaining lease caps what you can use and borrow: the age-95 rule that pro-rates CPF, HDB's loan and tenure limits, MAS and bank rules on older flats, and where freehold actually helps your financing.",
+  "tag": "Buying & Valuation",
+  "date": "25 December 2026",
+  "readTime": "9 min read",
+  "thumbnail": "blog-images/remaining-lease-thumb.webp",
+  "thumbnailAlt": "Remaining lease and your home loan: how lease decay caps CPF usage, loan size and tenure"
+ },
+ {
+  "slug": "cpf-housing-grants-singapore",
+  "url": "/blog/cpf-housing-grants-singapore/",
+  "status": "scheduled",
+  "title": "CPF Housing Grants in 2026: How the EHG, Family Grant and PHG Stack",
+  "excerpt": "The Enhanced CPF Housing Grant, the CPF Housing Grant for resale flats and the Proximity Housing Grant side by side: who gets which, how they stack to S$230,000, and how much loan and interest they save.",
+  "tag": "CPF & Home Financing",
+  "date": "18 December 2026",
+  "readTime": "9 min read",
+  "thumbnail": "blog-images/cpf-housing-grants-thumb.webp",
+  "thumbnailAlt": "CPF housing grants in 2026: how the EHG, Family Grant and PHG stack on a resale flat"
+ },
+ {
+  "slug": "hdb-fire-insurance-singapore",
+  "url": "/blog/hdb-fire-insurance-singapore/",
+  "status": "scheduled",
+  "title": "HDB Fire Insurance: What It Covers, What It Costs, and Who Must Buy It",
+  "excerpt": "HDB fire insurance is compulsory with an HDB loan and costs S$1.11 to S$6.68 for five years. What it covers, what it leaves out, how it differs from home contents insurance, and how to renew.",
+  "tag": "HDB & Insurance",
+  "date": "11 December 2026",
+  "readTime": "8 min read",
+  "thumbnail": "blog-images/hdb-fire-insurance-thumb.webp",
+  "thumbnailAlt": "HDB fire insurance: five-year premiums by flat type and what the policy covers"
+ },
+ {
   "slug": "property-valuation-singapore",
   "url": "/blog/property-valuation-singapore/",
   "status": "live",

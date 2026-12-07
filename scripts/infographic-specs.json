@@ -2922,5 +2922,303 @@
     "alt": "HDB resale valuation timeline: 21-day option period, Request for Value by the next working day for S$120, outcome usually within 10 working days, valid for 3 months",
     "caption": "You see HDB's value before you exercise the OTP, so a low number still leaves room to walk away.",
     "slug": "property-valuation-singapore"
+  },
+  {
+    "out": "hdb-fire-insurance-hero",
+    "type": "hero",
+    "style": "b",
+    "kicker": "HDB & Insurance",
+    "title": "HDB fire insurance rebuilds HDB's flat, not yours",
+    "num": "S$4.59",
+    "numlabel": "Compulsory fire cover for five years on a 4-room flat, GST included",
+    "slug": "hdb-fire-insurance-singapore"
+  },
+  {
+    "out": "hdb-fire-insurance-premiums",
+    "type": "compare",
+    "style": "b",
+    "kicker": "Etiqa · 16 Aug 2024 to 15 Aug 2029",
+    "title": "What five years of HDB fire cover costs",
+    "cols": [
+      "5-year premium",
+      "Sum insured"
+    ],
+    "rows": [
+      {
+        "label": "1-room / CCA",
+        "cells": [
+          "S$1.11",
+          "S$37,900"
+        ]
+      },
+      {
+        "label": "2-room / 2-room Flexi",
+        "cells": [
+          "S$1.99",
+          "S$57,000"
+        ]
+      },
+      {
+        "label": "3-room",
+        "cells": [
+          "S$3.27",
+          "S$83,300"
+        ]
+      },
+      {
+        "label": "4-room / S1",
+        "cells": [
+          "S$4.59",
+          "S$117,000"
+        ],
+        "highlight": true
+      },
+      {
+        "label": "5-room / S2 / 3Gen",
+        "cells": [
+          "S$5.43",
+          "S$144,800"
+        ]
+      },
+      {
+        "label": "Executive / Multi-Gen",
+        "cells": [
+          "S$6.68",
+          "S$176,700"
+        ]
+      }
+    ],
+    "source": "HDB: Fire Insurance. Premiums include 9% GST and cover 5 years. Compulsory with an outstanding HDB loan.",
+    "anchor": "premiums",
+    "alt": "HDB fire insurance 5-year premiums including GST: S$1.11 for 1-room, S$1.99 for 2-room, S$3.27 for 3-room, S$4.59 for 4-room, S$5.43 for 5-room and S$6.68 for Executive flats, with sums insured from S$37,900 to S$176,700",
+    "caption": "Under S$2 a year for any flat type, paid once every five years.",
+    "slug": "hdb-fire-insurance-singapore"
+  },
+  {
+    "out": "hdb-fire-insurance-vs-home",
+    "type": "compare",
+    "style": "b",
+    "kicker": "Two policies, two jobs",
+    "title": "HDB fire insurance vs home contents insurance",
+    "cols": [
+      "HDB fire insurance",
+      "Home insurance"
+    ],
+    "rows": [
+      {
+        "label": "Structure and HDB fittings",
+        "cells": [
+          "Covered",
+          "Varies"
+        ]
+      },
+      {
+        "label": "Renovation, furniture, belongings",
+        "cells": [
+          "Not covered",
+          "Covered"
+        ],
+        "highlight": true
+      },
+      {
+        "label": "Compulsory?",
+        "cells": [
+          "Yes, with an HDB loan",
+          "No"
+        ]
+      },
+      {
+        "label": "Where to buy",
+        "cells": [
+          "Etiqa only",
+          "Any insurer"
+        ]
+      }
+    ],
+    "source": "HDB: Differences between HDB fire insurance and home insurance. Home insurance coverage differs across insurers.",
+    "anchor": "contents",
+    "alt": "Comparison: HDB fire insurance covers the structure and HDB fittings and is compulsory with an HDB loan; home insurance covers renovation, furniture and belongings and is optional",
+    "caption": "The renovation is the part the compulsory policy never pays for.",
+    "slug": "hdb-fire-insurance-singapore"
+  },
+  {
+    "out": "cpf-housing-grants-hero",
+    "type": "hero",
+    "style": "b",
+    "kicker": "HDB & Grants",
+    "title": "Three CPF housing grants, one resale flat",
+    "num": "S$230k",
+    "numlabel": "Most a first-timer SC couple can stack on a 2- to 4-room resale flat with their parents",
+    "slug": "cpf-housing-grants-singapore"
+  },
+  {
+    "out": "cpf-housing-grants-stack",
+    "type": "math",
+    "style": "b",
+    "kicker": "Worked example · 4-room resale",
+    "title": "S$7,000 a month, buying within 4km of parents",
+    "rows": [
+      {
+        "label": "CPF Housing Grant",
+        "note": "SC/SC first-timers, 2- to 4-room",
+        "value": "S$80,000"
+      },
+      {
+        "label": "Enhanced CPF Housing Grant",
+        "note": "income band S$6,501 to S$7,000",
+        "op": "+",
+        "value": "S$30,000"
+      },
+      {
+        "label": "Proximity Housing Grant",
+        "note": "living within 4km",
+        "op": "+",
+        "value": "S$20,000"
+      }
+    ],
+    "total": {
+      "label": "Credited to CPF OA",
+      "note": "about 21% of a S$620,000 flat",
+      "value": "S$130,000"
+    },
+    "source": "HDB grant amounts as at December 2026. Illustrative household: two Singapore Citizen first-timers, 12 months of continuous work, flat lease covering the youngest buyer to age 95.",
+    "anchor": "stack",
+    "alt": "Worked sum: S$80,000 CPF Housing Grant plus S$30,000 Enhanced CPF Housing Grant plus S$20,000 Proximity Housing Grant gives S$130,000 for a first-timer couple earning S$7,000 a month buying a 4-room resale flat",
+    "caption": "The Family Grant is the gateway on resale; the EHG and PHG sit on top.",
+    "slug": "cpf-housing-grants-singapore"
+  },
+  {
+    "out": "cpf-housing-grants-loan",
+    "type": "compare",
+    "style": "b",
+    "kicker": "25-year HDB loan at 2.6%",
+    "title": "What S$130,000 of grants does to the loan",
+    "cols": [
+      "Maximum loan",
+      "Grants cut the loan"
+    ],
+    "rows": [
+      {
+        "label": "Loan amount",
+        "cells": [
+          "S$465,000",
+          "S$335,000"
+        ]
+      },
+      {
+        "label": "Monthly instalment",
+        "cells": [
+          "S$2,110",
+          "S$1,520"
+        ],
+        "highlight": true
+      },
+      {
+        "label": "Total interest",
+        "cells": [
+          "S$167,869",
+          "S$120,938"
+        ]
+      }
+    ],
+    "source": "Illustrative. S$620,000 4-room resale flat, 75% maximum HDB loan, 2.6% concessionary rate held for 25 years.",
+    "anchor": "loan",
+    "alt": "Comparison: borrowing the maximum S$465,000 costs S$2,110 a month and S$167,869 in interest; using S$130,000 of grants to cut the loan to S$335,000 costs S$1,520 a month and S$120,938 in interest",
+    "caption": "About S$590 a month less, and nearly S$47,000 less interest over 25 years.",
+    "slug": "cpf-housing-grants-singapore"
+  },
+  {
+    "out": "remaining-lease-hero",
+    "type": "hero",
+    "style": "b",
+    "kicker": "Buying & Valuation",
+    "title": "The lease caps your CPF, not just the price",
+    "num": "S$350k",
+    "numlabel": "Most CPF a couple, youngest 30, can put into a S$450,000 flat with 55 years left",
+    "slug": "remaining-lease-home-loan-singapore"
+  },
+  {
+    "out": "remaining-lease-cpf",
+    "type": "compare",
+    "style": "b",
+    "kicker": "The age-95 rule · youngest buyer aged 30",
+    "title": "How much CPF you can use as the lease runs down",
+    "cols": [
+      "CPF usage limit"
+    ],
+    "rows": [
+      {
+        "label": "65 years or more left",
+        "cells": [
+          "100% of price or value"
+        ]
+      },
+      {
+        "label": "60 years left",
+        "cells": [
+          "89%"
+        ]
+      },
+      {
+        "label": "55 years left",
+        "cells": [
+          "78%"
+        ],
+        "highlight": true
+      },
+      {
+        "label": "50 years left",
+        "cells": [
+          "67%"
+        ]
+      },
+      {
+        "label": "40 years left",
+        "cells": [
+          "44%"
+        ]
+      },
+      {
+        "label": "Under 20 years left",
+        "cells": [
+          "No CPF"
+        ]
+      }
+    ],
+    "source": "Worked from CPF's age-95 rule: lease beyond 20 years, divided by years from the youngest buyer's age to 75. Confirm with CPF's housing usage calculator.",
+    "anchor": "table",
+    "alt": "CPF usage limit for a youngest buyer aged 30: 100% with 65 or more years of lease left, 89% at 60 years, 78% at 55 years, 67% at 50 years, 44% at 40 years and no CPF below 20 years",
+    "caption": "The limit covers the downpayment and every instalment that follows.",
+    "slug": "remaining-lease-home-loan-singapore"
+  },
+  {
+    "out": "remaining-lease-example",
+    "type": "math",
+    "style": "b",
+    "kicker": "Worked example · 55 years left",
+    "title": "When CPF stops paying the instalments",
+    "rows": [
+      {
+        "label": "CPF cap for the flat",
+        "note": "78% of S$450,000",
+        "value": "S$350,000"
+      },
+      {
+        "label": "CPF used on the downpayment",
+        "note": "20% of the price",
+        "op": "−",
+        "value": "S$90,000"
+      }
+    ],
+    "total": {
+      "label": "CPF left for instalments",
+      "note": "about 14 years at S$1,531 a month",
+      "value": "S$260,000"
+    },
+    "source": "Illustrative. Youngest buyer 30, bank loan of S$337,500 over 25 years at 2.6%. From year 15 the instalments are paid in cash.",
+    "anchor": "example",
+    "alt": "Worked sum: a CPF cap of S$350,000 on a S$450,000 flat with 55 years of lease, less S$90,000 used on the downpayment, leaves S$260,000 for instalments, about 14 years of S$1,531 a month before payments switch to cash",
+    "caption": "Eleven years of instalments in cash, about S$199,000, with CPF still in the account.",
+    "slug": "remaining-lease-home-loan-singapore"
   }
 ]
