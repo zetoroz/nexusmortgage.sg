@@ -107,7 +107,7 @@ const COMBINED_BLOCK = `
       else setTimeout(load, 3000);
     })();
   </script>
-  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=27348447628084102&ev=PageView&noscript=1" /></noscript>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=27348447628084102&ev=PageView&noscript=1" alt="" /></noscript>
 `;
 
 const GTAG_ONLY_BLOCK = `
