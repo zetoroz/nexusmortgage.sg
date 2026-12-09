@@ -3220,5 +3220,291 @@
     "alt": "Worked sum: a CPF cap of S$350,000 on a S$450,000 flat with 55 years of lease, less S$90,000 used on the downpayment, leaves S$260,000 for instalments, about 14 years of S$1,531 a month before payments switch to cash",
     "caption": "Eleven years of instalments in cash, about S$199,000, with CPF still in the account.",
     "slug": "remaining-lease-home-loan-singapore"
+  },
+  {
+    "out": "hfe-letter-hero",
+    "type": "hero",
+    "style": "b",
+    "kicker": "HDB & BTO",
+    "title": "The HFE letter comes before the flat, not after it",
+    "num": "15 Dec",
+    "numlabel": "Submit every HFE document by then for the February 2027 BTO and SBF",
+    "slug": "hfe-letter-singapore"
+  },
+  {
+    "out": "hfe-letter-timeline",
+    "type": "timeline",
+    "style": "b",
+    "kicker": "February 2027 BTO and SBF",
+    "title": "Where the HFE letter sits in the queue",
+    "source": "HDB: HFE letter guide and November 2026 BTO release. Processing is up to a month after HDB has all documents, longer near a sales exercise.",
+    "steps": [
+      {
+        "when": "Today",
+        "label": "Steps 1 and 2",
+        "note": "Both within 30 days, ideally the same month"
+      },
+      {
+        "when": "By 15 Dec 2026",
+        "label": "All documents in",
+        "note": "HDB's date for February buyers",
+        "highlight": true
+      },
+      {
+        "when": "Up to a month",
+        "label": "HDB processes",
+        "note": "Slower in the run-up to a launch"
+      },
+      {
+        "when": "February 2027",
+        "label": "BTO and SBF launch",
+        "note": "About 4,300 BTO and 5,000 SBF flats"
+      },
+      {
+        "when": "9 months",
+        "label": "Letter validity",
+        "note": "From the date of issue"
+      }
+    ],
+    "anchor": "deadline",
+    "alt": "Timeline for the February 2027 BTO: complete HFE steps 1 and 2, submit all documents by 15 December 2026, HDB processes in up to a month, the BTO and SBF launch in February 2027, and the letter stays valid for 9 months",
+    "caption": "The month of processing starts only when the last document is in.",
+    "slug": "hfe-letter-singapore"
+  },
+  {
+    "out": "hfe-letter-vs-ipa",
+    "type": "compare",
+    "style": "b",
+    "kicker": "Two answers to \"how much can I borrow?\"",
+    "title": "The HFE letter and a bank IPA do different jobs",
+    "cols": [
+      "HFE letter",
+      "Bank IPA"
+    ],
+    "rows": [
+      {
+        "label": "Issued by",
+        "cells": [
+          "HDB",
+          "Each bank"
+        ]
+      },
+      {
+        "label": "Tells you",
+        "cells": [
+          "Flat, grants, HDB loan",
+          "Indicative bank loan"
+        ]
+      },
+      {
+        "label": "Rate used to assess",
+        "cells": [
+          "HDB rules, 30% MSR",
+          "MAS rules, 4% stress test"
+        ],
+        "highlight": true
+      },
+      {
+        "label": "Needed to apply for a flat",
+        "cells": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "label": "Cost",
+        "cells": [
+          "Free",
+          "Free"
+        ]
+      }
+    ],
+    "source": "HDB: HFE letter and integrated loan application service. MAS: TDSR and MSR rules. An IPA can be requested through the HFE application.",
+    "anchor": "loan",
+    "alt": "Comparison of the HDB HFE letter and a bank In-Principle Approval: issuer, what each tells you, the rules used to assess you, whether it is needed to apply for a flat, and cost",
+    "caption": "Ask for both together: one application, two answers.",
+    "slug": "hfe-letter-singapore"
+  },
+  {
+    "out": "hdb-jumbo-flat-hero",
+    "type": "hero",
+    "style": "b",
+    "kicker": "HDB & Policy",
+    "title": "Jumbo flats are now for big families",
+    "num": "5",
+    "numlabel": "Related owners or occupiers needed for a Converted Flat of 114 sqm or more",
+    "slug": "hdb-jumbo-flat-rules-2026"
+  },
+  {
+    "out": "hdb-jumbo-flat-rule",
+    "type": "compare",
+    "style": "b",
+    "kicker": "HDB Conversion Scheme · from 1 Dec 2026",
+    "title": "Who can buy a Converted Flat now",
+    "cols": [
+      "Below 114 sqm",
+      "114 sqm or more"
+    ],
+    "rows": [
+      {
+        "label": "Related owners or occupiers",
+        "cells": [
+          "At least 2",
+          "At least 5"
+        ],
+        "highlight": true
+      },
+      {
+        "label": "Share of the 2,600 flats",
+        "cells": [
+          "Under 1 in 10",
+          "Over 9 in 10"
+        ]
+      },
+      {
+        "label": "Singles can buy",
+        "cells": [
+          "No",
+          "No"
+        ]
+      },
+      {
+        "label": "Flats converted before 1 Dec",
+        "cells": [
+          "Old pool for one sale",
+          "Old pool for one sale"
+        ]
+      }
+    ],
+    "source": "HDB, 1 Dec 2026. Applies to resale applications for Converted Flats and adjoining-flat purchases submitted on or after 1 Dec 2026.",
+    "anchor": "rule",
+    "alt": "HDB Converted Flat rules from 1 December 2026: below 114 sqm needs at least 2 related owners or occupiers, 114 sqm or more needs at least 5; flats converted before 1 December can be sold once to the existing buyer pool",
+    "caption": "Nearly every jumbo flat is on the five-person side of the line.",
+    "slug": "hdb-jumbo-flat-rules-2026"
+  },
+  {
+    "out": "hdb-jumbo-flat-stats",
+    "type": "stat",
+    "style": "b",
+    "kicker": "Converted Flats in numbers",
+    "title": "A small, thin market",
+    "tiles": [
+      {
+        "num": "2,600",
+        "label": "Converted Flats islandwide"
+      },
+      {
+        "num": "40",
+        "label": "Resold a year, 2016 to 2025",
+        "highlight": true
+      },
+      {
+        "num": "10",
+        "label": "New conversion applications a year"
+      }
+    ],
+    "source": "HDB, 1 Dec 2026. Annual figures are averages for 2016 to 2025.",
+    "anchor": "loan",
+    "alt": "About 2,600 Converted Flats islandwide, about 40 resold a year and about 10 new conversion applications a year",
+    "caption": "Few sales means few comparables for the bank valuer.",
+    "slug": "hdb-jumbo-flat-rules-2026"
+  },
+  {
+    "out": "cpf-oa-2027-hero",
+    "type": "hero",
+    "style": "b",
+    "kicker": "CPF & Home Financing",
+    "title": "The OA floor keeps the HDB loan at 2.6%",
+    "num": "2.5%",
+    "numlabel": "CPF Ordinary Account rate for January to March 2027, the legislated floor",
+    "slug": "cpf-oa-interest-rate-2027-mortgage"
+  },
+  {
+    "out": "cpf-oa-2027-gap",
+    "type": "stat",
+    "style": "b",
+    "kicker": "S$400,000 over 25 years",
+    "title": "HDB 2.6% against a floating bank loan today",
+    "tiles": [
+      {
+        "head": "HDB loan",
+        "num": "S$1,815",
+        "label": "A month at 2.6%",
+        "note": "Fixed by the OA floor"
+      },
+      {
+        "head": "Bank floating",
+        "num": "S$1,651",
+        "label": "A month at about 1.77%",
+        "note": "3M SORA 1.42% plus about 0.35%",
+        "highlight": true
+      },
+      {
+        "head": "Each +0.25% on SORA",
+        "num": "+S$50",
+        "label": "A month on the bank loan",
+        "note": "HDB loan unchanged"
+      }
+    ],
+    "source": "HDB loan at CPF OA rate plus 0.1%. 3M compounded SORA 1.42% on 8 Dec 2026 (MAS). Bank rate illustrative; packages change often.",
+    "anchor": "gap",
+    "alt": "Monthly instalment on S$400,000 over 25 years: S$1,815 on the HDB loan at 2.6% against S$1,651 on a floating bank loan at about 1.77%, with each 0.25% rise in SORA adding about S$50 a month to the bank loan",
+    "caption": "The bank is cheaper today; only the HDB rate is certain.",
+    "slug": "cpf-oa-interest-rate-2027-mortgage"
+  },
+  {
+    "out": "cpf-oa-2027-contrib",
+    "type": "compare",
+    "style": "b",
+    "kicker": "CPF from 1 January 2027",
+    "title": "Who pays more into CPF, and where it goes",
+    "cols": [
+      "2026 total",
+      "2027 total"
+    ],
+    "rows": [
+      {
+        "label": "55 and below",
+        "cells": [
+          "37%",
+          "37%"
+        ]
+      },
+      {
+        "label": "Above 55 to 60",
+        "cells": [
+          "34%",
+          "35.5%"
+        ],
+        "highlight": true
+      },
+      {
+        "label": "Above 60 to 65",
+        "cells": [
+          "25%",
+          "26%"
+        ],
+        "highlight": true
+      },
+      {
+        "label": "Above 65 to 70",
+        "cells": [
+          "16.5%",
+          "16.5%"
+        ]
+      },
+      {
+        "label": "Above 70",
+        "cells": [
+          "12.5%",
+          "12.5%"
+        ]
+      }
+    ],
+    "source": "CPF Board. Employees earning above S$750 a month. The increase goes to the Retirement Account up to the Full Retirement Sum, not the OA.",
+    "anchor": "contrib",
+    "alt": "CPF total contribution rates 2026 against 2027 by age: unchanged at 37% for 55 and below, up to 35.5% for above 55 to 60 and 26% for above 60 to 65, unchanged above 65",
+    "caption": "None of the increase lands in the OA, so it adds nothing to mortgage capacity.",
+    "slug": "cpf-oa-interest-rate-2027-mortgage"
   }
 ]
