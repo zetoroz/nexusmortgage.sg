@@ -89,6 +89,7 @@ Indicative live rates per bank (fixed + SORA), sourced from rates.json.
 - Maybank Home Loan Rates (2-year fixed, 1M/3M SORA): https://nexusmortgage.sg/maybank-home-loan/
 
 ## Blog Articles
+- The HFE Letter: How Long It Takes, What It Tells You, and the February 2027 Deadline — You need a valid HFE letter before you apply for a BTO flat or take an OTP. It takes up to a month, lasts 9 months, and for February 2027 HDB wants your documents by 15 December.: https://nexusmortgage.sg/blog/hfe-letter-singapore/
 - The Fed Raised Rates Again. Here Is What It Does to Your SORA Home Loan — The Fed raised rates to 4.00% to 4.25% on 9 December 2026. SORA reacts slowly: what it means for floating loans, fixed rates and when to lock in.: https://nexusmortgage.sg/blog/fed-rate-hike-december-2026-sora-home-loan/
 - Property Valuation in Singapore: How It Caps Your Loan, and What to Do When It Comes In Low — Your loan and your CPF follow the lower of the price or the valuation. How HDB's Request for Value and bank valuations work, what cash over valuation costs, and what to do when a valuation comes in low.: https://nexusmortgage.sg/blog/property-valuation-singapore/
 - HDB Loan Eligibility 2026: Who Qualifies, Rule by Rule, and the HFE Letter — The six conditions for an HDB housing loan in 2026, from HDB's own rules: citizenship, the S$16,000 income ceiling, the 30-month private property rule, the two-loan limit, the credit check, and the HFE letter that confirms it all.: https://nexusmortgage.sg/blog/hdb-loan-eligibility-2026/
