@@ -89,6 +89,7 @@ Indicative live rates per bank (fixed + SORA), sourced from rates.json.
 - Maybank Home Loan Rates (2-year fixed, 1M/3M SORA): https://nexusmortgage.sg/maybank-home-loan/
 
 ## Blog Articles
+- HDB Fire Insurance: What It Covers, What It Costs, and Who Must Buy It — HDB fire insurance is compulsory with an HDB loan and costs S$1.11 to S$6.68 for five years. What it covers, what it leaves out, how it differs from home contents insurance, and how to renew.: https://nexusmortgage.sg/blog/hdb-fire-insurance-singapore/
 - The HFE Letter: How Long It Takes, What It Tells You, and the February 2027 Deadline — You need a valid HFE letter before you apply for a BTO flat or take an OTP. It takes up to a month, lasts 9 months, and for February 2027 HDB wants your documents by 15 December.: https://nexusmortgage.sg/blog/hfe-letter-singapore/
 - The Fed Raised Rates Again. Here Is What It Does to Your SORA Home Loan — The Fed raised rates to 4.00% to 4.25% on 9 December 2026. SORA reacts slowly: what it means for floating loans, fixed rates and when to lock in.: https://nexusmortgage.sg/blog/fed-rate-hike-december-2026-sora-home-loan/
 - Property Valuation in Singapore: How It Caps Your Loan, and What to Do When It Comes In Low — Your loan and your CPF follow the lower of the price or the valuation. How HDB's Request for Value and bank valuations work, what cash over valuation costs, and what to do when a valuation comes in low.: https://nexusmortgage.sg/blog/property-valuation-singapore/
