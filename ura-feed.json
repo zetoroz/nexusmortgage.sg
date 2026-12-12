@@ -17,26 +17,26 @@
   "medianTransacted": {
     "note": "Median transacted PSF from URA caveats. Mix-affected and NOT a price index. For price movement use priceIndex (official URA PPI).",
     "median_psf_sgd": 1950,
-    "units_transacted": 5694
+    "units_transacted": 5703
   },
   "byMarketSegment": {
     "CCR": {
       "name": "Core Central Region",
-      "median_psf_sgd": 2565,
-      "median_price_sgd": 2827000,
-      "units": 961
+      "median_psf_sgd": 2563,
+      "median_price_sgd": 2830000,
+      "units": 963
     },
     "RCR": {
       "name": "Rest of Central Region",
       "median_psf_sgd": 2190,
-      "median_price_sgd": 2100000,
-      "units": 1568
+      "median_price_sgd": 2102000,
+      "units": 1573
     },
     "OCR": {
       "name": "Outside Central Region",
       "median_psf_sgd": 1677,
       "median_price_sgd": 1800700,
-      "units": 3165
+      "units": 3167
     }
   },
   "quarterlyMedianPsf": [
@@ -89,5 +89,5 @@
       "median_psf_sgd": 1950
     }
   ],
-  "updatedAt": "2026-12-09T12:21:01.474Z"
+  "updatedAt": "2026-12-12T15:21:31.685Z"
 }
