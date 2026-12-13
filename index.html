@@ -290,7 +290,7 @@
     :root{
       --navy-950:#081227;--navy-900:#0E1B33;--navy-800:#16264A;
       --gold-500:#C4973B;--gold-400:#D9B46A;--gold-300:#E8CB8E;
-      --cream-100:#F6F3EC;--paper:#F6F3EC;--ink:#0E1B33;--muted:#545C6B;--line:#E2DDD0;
+      --cream-100:#F6F3EC;--gold-ink:#86621F;--paper:#F6F3EC;--ink:#0E1B33;--muted:#545C6B;--line:#E2DDD0;
       --serif:'Instrument Serif',Georgia,serif;--sans:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
       --wrap:1240px;--pad:40px;--nav-h:84px;--tick-h:40px;
     }
@@ -304,8 +304,11 @@
     .skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:var(--gold-400);color:var(--navy-900);padding:10px 16px;border-radius:2px;font-weight:600;text-decoration:none}
     .skip-link:focus{top:12px}
     :focus-visible{outline:2px solid var(--gold-400);outline-offset:3px}
+    ::selection{background:var(--gold-300);color:var(--navy-900)}
+    html{scrollbar-color:#B8B2A3 var(--paper)}
     h1,h2,h3{font-weight:400}
-    h2{font:400 clamp(2.4rem,4.4vw,3.6rem)/1.04 var(--serif);letter-spacing:-.01em}
+    h2{font:400 clamp(2.4rem,4.4vw,3.6rem)/1.04 var(--serif);letter-spacing:-.01em;text-wrap:balance}
+    p{text-wrap:pretty}
     h2 em,h1 em{font-style:italic;color:var(--gold-400)}
     .lead{color:var(--muted);font-size:1.125rem;max-width:32em}
     .rule{height:1px;width:64px;background:var(--gold-500);margin:28px 0}
@@ -342,7 +345,7 @@
     .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
     .brand svg{width:40px;height:40px}
     .brand span{font:500 15px/1 var(--sans);letter-spacing:.2em}
-    .brand small{display:block;font-size:10px;letter-spacing:.32em;color:var(--gold-300);margin-top:5px}
+    .brand small{display:block;font-size:12px;letter-spacing:.24em;color:var(--gold-300);margin-top:5px}
     .nav-links{display:flex;gap:30px;list-style:none;font-size:15px}
     .nav-links a{color:#DCE1EA;text-decoration:none;background:linear-gradient(var(--gold-400),var(--gold-400)) 0 100%/0 1px no-repeat;transition:background-size .25s,color .2s;padding:12px 0;display:inline-block}
     .nav-links a:hover{color:#fff;background-size:100% 1px}
@@ -351,21 +354,22 @@
     #mob-menu{display:none}
 
     /* hero */
-    #hero{position:relative;min-height:100vh;min-height:100svh;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:var(--navy-900);overflow:hidden}
+    #hero{position:relative;min-height:calc(100vh - var(--tick-h));min-height:calc(100svh - var(--tick-h));color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:var(--navy-900);overflow:hidden}
     #hero picture,#hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
     #hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,27,51,.94) 0%,rgba(14,27,51,.80) 42%,rgba(14,27,51,.18) 100%)}
-    #hero>.inner{position:relative;z-index:2;padding-top:calc(var(--tick-h) + var(--nav-h))}
-    .hero-copy{max-width:660px;padding:56px 0 64px}
-    .hero-copy h1{font:400 clamp(3rem,6.4vw,5.6rem)/.98 var(--serif);letter-spacing:-.016em}
-    .hero-copy p{font-size:1.2rem;color:#D3D9E4;margin:28px 0 38px;max-width:30em}
+    #hero>.inner{position:relative;z-index:2;padding-top:var(--nav-h)}
+    .hero-copy{max-width:640px;padding:28px 0 40px}
+    .hero-copy h1{font:400 clamp(2.6rem,5.2vw,4.7rem)/1 var(--serif);letter-spacing:-.016em;text-wrap:balance}
+    .hero-copy p{font-size:1.15rem;color:#D3D9E4;margin:22px 0 32px;max-width:31em}
     .hero-copy p a{color:#fff}
     .acts{display:flex;gap:12px;flex-wrap:wrap}
     .strip{background:linear-gradient(180deg,rgba(8,18,39,.35),rgba(8,18,39,.85))}
     .strip dl{border-top:1px solid rgba(255,255,255,.18)}
     .strip dl{display:grid;grid-template-columns:repeat(4,1fr)}
-    .strip dl>div{padding:22px 0 26px}
+    .strip dl>div{padding:16px 0 20px}
     .strip dt{color:#C3CAD7;font-size:13px}
-    .strip dd{font:400 2.2rem/1.1 var(--serif);color:#fff;font-variant-numeric:tabular-nums}
+    .strip dd{font:400 2.2rem/1.1 var(--serif);color:#fff;font-variant-numeric:tabular-nums;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+    .strip dd small{font:400 13px var(--sans);color:#C3CAD7}
     [data-enter]>*{animation:enter .9s cubic-bezier(.2,.7,.2,1) both}
     [data-enter]>*:nth-child(2){animation-delay:.08s}[data-enter]>*:nth-child(3){animation-delay:.16s}[data-enter]>*:nth-child(4){animation-delay:.24s}
     @keyframes enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
@@ -373,8 +377,7 @@
     @keyframes settle{from{transform:scale(1.05)}to{transform:none}}
 
     /* sections */
-    .sec{min-height:100vh;display:flex;align-items:center;padding:112px 0}
-    .sec>.wrap{width:100%}
+    .sec{padding:128px 0}
     .dark{background:var(--navy-900);color:#fff}
     .dark .lead{color:#B9C1D0}
     .deep{background:var(--navy-950)}
@@ -382,24 +385,40 @@
     .split.even{grid-template-columns:1fr 1fr}
 
     /* services */
-    .svc{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
-    .svc a{display:block;background:#fff;padding:28px 30px 30px;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease;position:relative}
-    .svc a:hover{transform:translateY(-2px);box-shadow:0 14px 30px -18px rgba(14,27,51,.35);z-index:1}
-    .svc h3{font:400 1.75rem/1.1 var(--serif);margin-bottom:8px}
-    .svc p{color:var(--muted);font-size:15px;line-height:1.55}
-    .svc span{display:inline-block;margin-top:14px;font-size:14px;font-weight:500;color:var(--gold-500)}
-    .svc a:hover span{text-decoration:underline}
-
+    .svc-split{align-items:start}
+    .svc-head{position:sticky;top:40px}
+    .svc-head .lead{margin:24px 0 20px}
+    .svc-main{border-top:1px solid var(--ink)}
+    .svc-main a{display:grid;grid-template-columns:1fr auto;gap:6px 32px;padding:28px 0 30px;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .25s ease}
+    .svc-main a:hover{padding-left:10px}
+    .svc-main h3{font:400 2.1rem/1.1 var(--serif);grid-column:1}
+    .svc-main p{color:var(--muted);font-size:16px;grid-column:1;max-width:34em}
+    .svc-main span{grid-column:2;grid-row:1/3;align-self:center;font-size:14px;font-weight:500;color:var(--gold-ink);white-space:nowrap}
+    .svc-main a:hover span{text-decoration:underline;text-underline-offset:4px}
+    .svc-more{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin-top:28px}
+    .svc-more a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15px}
+    .svc-more b{font-weight:500;display:block}
+    .svc-more span{color:var(--muted);font-size:14px}
+    .svc-more a:hover b{color:var(--gold-ink);text-decoration:underline;text-underline-offset:4px}
     /* rates */
     .rt-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:44px}
+    .rt-head .lead{max-width:36em}
     .rt-head .lead{margin-top:18px}
     .rt{width:100%;border-collapse:collapse;font-size:16px}
     .rt th{font-weight:500;color:#97A2B6;font-size:13px;text-align:left;padding:0 0 14px;border-bottom:1px solid rgba(255,255,255,.18)}
-    .rt td{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#DCE1EA;vertical-align:baseline}
+    .rt td{padding:18px 16px 18px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#DCE1EA;vertical-align:baseline}
     .rt td:first-child{color:#fff;font-weight:500}
     .rt .lk{white-space:nowrap}
     .rt .r{font:400 2rem/1 var(--serif);color:var(--gold-300);text-align:right;font-variant-numeric:tabular-nums}
     .rt th.r{font:500 13px var(--sans);color:#97A2B6}
+    .seg{display:inline-flex;flex-wrap:wrap;margin-top:28px;border:1px solid rgba(255,255,255,.22)}
+    .seg button{min-height:44px;padding:0 18px;background:none;border:0;border-right:1px solid rgba(255,255,255,.22);color:#C3CAD7;font:500 14px var(--sans);cursor:pointer;transition:background-color .2s,color .2s}
+    .seg button:last-child{border-right:0}
+    .seg button:hover{color:#fff;background:rgba(255,255,255,.06)}
+    .seg button[aria-pressed=true]{background:var(--gold-400);color:var(--navy-900)}
+    .rt .mn-m{display:none}
+    .rt tbody tr{transition:background-color .2s}
+    .rt tbody tr:hover{background:rgba(255,255,255,.03)}
     .rt-foot{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:32px;flex-wrap:wrap}
     .rt-foot p{color:#97A2B6;font-size:14px;max-width:46em}
     #banks{margin-top:40px;color:#97A2B6;font-size:14px}
@@ -410,6 +429,9 @@
     .ticks li{display:grid;grid-template-columns:22px 1fr;gap:12px;color:var(--muted);font-size:16px}
     .ticks li::before{content:"";width:10px;height:10px;border:1.5px solid var(--gold-500);transform:rotate(45deg) translate(3px,3px)}
     .ticks b{color:var(--ink);font-weight:500}
+    .ticks.plain{gap:0;border-top:1px solid var(--line)}
+    .ticks.plain li{display:block;padding:14px 0;border-bottom:1px solid var(--line)}
+    .ticks.plain li::before{content:none}
     .cmp{background:#fff;border:1px solid var(--line);padding:34px}
     .cmp h3{font:400 2rem/1.1 var(--serif);margin-bottom:6px}
     .cmp>p{color:var(--muted);font-size:15px;margin-bottom:22px}
@@ -420,24 +442,51 @@
     .cmp td{font-weight:500}
     .cmp small{display:block;margin-top:18px;color:var(--muted);font-size:12.5px;line-height:1.5}
 
-    /* steps */
-    .photo{overflow:hidden;border-radius:2px}
-    .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-    .photo:hover img{transform:scale(1.025)}
+    /* steps and broker */
+    .broker{margin:0;display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:start;padding-top:8px}
+    .broker-img{background:#fff;border:1px solid var(--line);overflow:hidden;width:200px}
+    .broker-img img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 12%;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+    .broker:hover .broker-img img{transform:scale(1.03)}
+    .broker figcaption>b{display:block;font:400 2rem/1.1 var(--serif)}
+    .broker figcaption>span{display:block;color:var(--muted);font-size:15px;margin-top:4px}
+    .broker ul{list-style:none;display:flex;gap:28px;margin:22px 0 10px}
+    .broker li{color:var(--muted);font-size:14px;max-width:11em;line-height:1.35}
+    .broker li strong{display:block;font:400 2.4rem/1 var(--serif);color:var(--ink);margin-bottom:4px}
+    .broker-note{grid-column:1/-1;font:400 1.5rem/1.3 var(--serif);color:var(--ink);border-top:1px solid var(--line);padding-top:24px;margin-top:8px;max-width:22em}
     .steps{list-style:none;counter-reset:s;margin-top:36px;border-top:1px solid var(--line)}
     .steps li{counter-increment:s;display:grid;grid-template-columns:64px 1fr;padding:24px 0;border-bottom:1px solid var(--line)}
-    .steps li::before{content:"0" counter(s);font:400 1.6rem/1 var(--serif);color:var(--gold-500)}
+    .steps li::before{content:"0" counter(s);font:400 1.6rem/1 var(--serif);color:var(--gold-ink)}
     .steps h3{font:500 1.1rem/1.3 var(--sans);margin-bottom:4px}
     .steps p{color:var(--muted);font-size:15.5px}
 
     /* testimonials */
-    .tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:48px}
-    .tq{background:#fff;padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+    .tq-wrap{display:grid;grid-template-columns:5fr 7fr;gap:64px;margin-top:48px;align-items:start}
+    .tq-lead{margin:0;border-top:1px solid var(--ink);padding-top:28px}
+    .tq-lead blockquote{font:400 clamp(2rem,3.2vw,2.9rem)/1.12 var(--serif);color:var(--ink);text-wrap:balance}
+    .tq-lead figcaption,.tq figcaption{margin-top:20px;font-size:14px;color:var(--muted)}
+    .tq-lead figcaption b,.tq figcaption b{display:block;color:var(--ink);font-weight:500}
+    .tq-list{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+    .tq{margin:0;border-top:1px solid var(--line);padding:24px 0 30px}
     .tq blockquote{font:400 1.3rem/1.3 var(--serif);color:var(--ink)}
-    .tq figcaption{font-size:14px;color:var(--muted)}
-    .tq figcaption b{display:block;color:var(--ink);font-weight:500;margin-bottom:2px}
+    .tq figcaption{margin-top:14px}
+
+    /* calculator verdict */
+    .cx-note{font-size:.9rem;color:rgba(250,247,242,.7)}
+    .cx-ratio{margin-bottom:1rem}
+    .cx-ratio-top{display:flex;justify-content:space-between;gap:12px;font-size:.85rem;color:rgba(250,247,242,.75);margin-bottom:.4rem}
+    .cx-ratio-top b{font-weight:600}
+    .cx-ratio-top b.ok{color:#8FD0A8}.cx-ratio-top b.bad{color:#E8A08E}
+    .ratio-bar{height:4px;background:rgba(255,255,255,.1);overflow:hidden}
+    .ratio-fill{height:100%;transition:width .5s cubic-bezier(.2,.7,.2,1)}
+    .ratio-fill.ok{background:#8FD0A8}.ratio-fill.bad{background:#E8A08E}
+    .cx-ratio-foot{display:flex;justify-content:space-between;font-size:.78rem;color:rgba(250,247,242,.6);margin-top:.3rem}
+    .cx-verdict{border:1px solid rgba(255,255,255,.16);border-top:2px solid #8FD0A8;padding:1.4rem 1.5rem;background:rgba(255,255,255,.03)}
+    .cx-verdict.bad{border-top-color:#E8A08E}
+    .cx-verdict h3{font:400 1.7rem/1.15 var(--serif);color:#fff;margin-bottom:.5rem}
+    .cx-verdict p{font-size:.95rem;color:rgba(250,247,242,.78);line-height:1.65;margin-bottom:1.1rem}
+
     /* calculator (kept markup) */
-    #calculator{background:var(--navy-900);color:#fff;padding:112px 0;min-height:100vh}
+    #calculator{background:var(--navy-900);color:#fff;padding:128px 0}
     #calculator .max-w-7xl{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
     #calculator .sec-tag,#calculator .gold-line{display:none}
     #calculator .sec-title{font:400 clamp(2.4rem,4.4vw,3.6rem)/1.04 var(--serif)}
@@ -451,19 +500,19 @@
     @media (min-width:1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
     #chart{max-width:100%;display:block}
     #calculator .grid>*{min-width:0}
-    .calc-label{font-size:.72rem;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:rgba(250,247,242,.72)}
+    .calc-label{font-size:.85rem;font-weight:500;color:rgba(250,247,242,.78)}
     .calc-input{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(196,151,59,.25);color:#FAF7F2;border-radius:2px;padding:.75rem 1rem;font:400 .9375rem var(--sans);outline:none;transition:border-color .25s,background .25s;min-height:46px}
     .calc-input:focus{border-color:rgba(217,180,106,.8);background:rgba(255,255,255,.08)}
     .toggle-wrap{display:flex;background:rgba(255,255,255,.05);border:1px solid rgba(196,151,59,.25);border-radius:2px;overflow:hidden}
     .tog-btn{flex:1;padding:.75rem .5rem;min-height:46px;font:500 .875rem var(--sans);text-align:center;cursor:pointer;color:rgba(250,247,242,.6);border:none;background:transparent;transition:background .25s,color .25s}
     .tog-btn.active{background:rgba(196,151,59,.2);color:var(--gold-300);font-weight:600}
     .result-card{background:rgba(255,255,255,.04);border:1px solid rgba(196,151,59,.16);border-radius:2px;padding:1.25rem 1rem;text-align:center}
-    .result-lbl{font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:rgba(250,247,242,.6);margin-bottom:.3rem}
+    .result-lbl{font-size:.8rem;font-weight:500;color:rgba(250,247,242,.7);margin-bottom:.3rem}
     .result-val{font:400 2rem/1.05 var(--serif);color:var(--gold-300)}
-    .amort-tbl{width:100%;border-collapse:collapse;font-size:.8rem}
-    .amort-tbl th{text-align:left;padding:.55rem .75rem;font-size:.67rem;letter-spacing:.09em;text-transform:uppercase;color:rgba(250,247,242,.6);border-bottom:1px solid rgba(196,151,59,.15);font-weight:500}
+    .amort-tbl{width:100%;border-collapse:collapse;font-size:.85rem;font-variant-numeric:tabular-nums}
+    .amort-tbl th{text-align:left;padding:.55rem .75rem;font-size:.78rem;color:rgba(250,247,242,.6);border-bottom:1px solid rgba(196,151,59,.15);font-weight:500}
     .amort-tbl td{padding:.5rem .75rem;color:rgba(250,247,242,.75);border-bottom:1px solid rgba(255,255,255,.05)}
-    .calc-tab-btn{flex:1;padding:.65rem 1rem;min-height:44px;font:600 .8rem var(--sans);letter-spacing:.06em;text-transform:uppercase;color:rgba(250,247,242,.6);background:transparent;border:none;border-radius:2px;cursor:pointer;transition:background .25s,color .25s}
+    .calc-tab-btn{flex:1;padding:.65rem 1rem;min-height:44px;font:500 .95rem var(--sans);color:rgba(250,247,242,.6);background:transparent;border:none;border-radius:2px;cursor:pointer;transition:background .25s,color .25s}
     .calc-tab-btn:hover{color:#fff}
     .calc-tab-btn.active-tab{background:rgba(196,151,59,.2);color:var(--gold-300)}
     #calc-tabs{border-radius:2px!important}
@@ -479,7 +528,7 @@
     .post .im{overflow:hidden;background:#E8E3D6;aspect-ratio:16/10}
     .post img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
     .post:hover img{transform:scale(1.025)}
-    .post small{display:block;margin:18px 0 8px;color:var(--gold-500);font-size:13px;font-weight:500}
+    .post small{display:block;margin:18px 0 8px;color:var(--gold-ink);font-size:13px;font-weight:500}
     .post h3{font:400 1.6rem/1.15 var(--serif)}
     .post p{color:var(--muted);font-size:15px;margin-top:10px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
     .head-row{display:flex;justify-content:space-between;align-items:end;gap:32px}
@@ -498,22 +547,25 @@
     .faq-item.open .faq-a{max-height:700px}
 
     /* contact */
+    @media (min-width:1081px){.contact-side .lead{margin-top:22px!important}}
     .contact-side dl{margin-top:36px;display:grid;gap:20px}
     .contact-side dt{color:#97A2B6;font-size:13px}
     .contact-side dd{font-size:17px}
-    .contact-side dd a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+    .contact-side dd a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3);display:inline-block;padding:10px 0 2px}
     .contact-side dd a:hover{border-color:var(--gold-400)}
     #lead-form{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.12);padding:36px}
     .frow{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
     .fld label{display:block;font-size:13px;color:#B9C1D0;margin-bottom:8px}
     .f-input{width:100%;min-height:50px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.2);border-radius:2px;padding:.8rem 1rem;font:400 16px var(--sans);color:#fff;outline:none;transition:border-color .2s,box-shadow .2s}
     .f-input:focus{border-color:var(--gold-400);box-shadow:0 0 0 3px rgba(217,180,106,.18)}
-    .f-input::placeholder{color:rgba(255,255,255,.45)}
+    .f-input::placeholder{color:rgba(255,255,255,.6)}
+    .f-input:user-invalid{border-color:#E8A08E}
     .f-select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23D9B46A' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}
     .f-select option{background:var(--navy-900)}
     textarea.f-input{resize:vertical}
     .fnote{font-size:13px;color:#97A2B6;margin:4px 0 20px}
-    #form-error{display:none;margin-bottom:16px;padding:12px 14px;border:1px solid rgba(248,113,113,.4);color:#F8A5A5;font-size:14px}
+    #form-error{display:none;margin-bottom:16px;padding:12px 14px;border:1px solid rgba(232,160,142,.5);color:#F2C2B6;font-size:14px}
+    #form-error a{color:#fff}
     .fbtns{display:flex;gap:12px}
     .fbtns>*{flex:1}
     #submit-spinner{display:none;width:16px;height:16px;border:2px solid rgba(14,27,51,.3);border-top-color:var(--navy-900);border-radius:50%;animation:spin .7s linear infinite}
@@ -540,6 +592,8 @@
 
     #wa-float{position:fixed;right:22px;bottom:22px;z-index:40;width:56px;height:56px;border-radius:50%;background:#1FAF55;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);transition:transform .18s}
     #wa-float:hover{transform:translateY(-2px)}
+    #wa-float.away{opacity:0;transform:translateY(12px);pointer-events:none}
+    #wa-float{transition:transform .25s ease,opacity .25s ease}
 
     @media (max-width:1080px){
       .nav-links,.nav-cta{display:none}
@@ -549,6 +603,8 @@
       #mob-menu a.mm{display:block;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#fff;text-decoration:none;font:400 1.6rem/1.2 var(--serif)}
       #mob-menu .btn{margin-top:28px;width:100%}
       .split,.split.even{grid-template-columns:1fr;gap:48px}
+      .svc-head{position:static}
+      .tq-wrap{grid-template-columns:1fr;gap:40px}
       .posts{grid-template-columns:1fr 1fr}
       .tgrid{grid-template-columns:1fr 1fr}
       .posts .post:nth-child(3){display:none}
@@ -563,13 +619,35 @@
       .svc a{padding:22px 20px 24px}
       .svc h3{font-size:1.5rem}
       .photo img{aspect-ratio:4/3}
-      .hero-copy{padding:36px 0 36px}
-      .hero-copy p{font-size:1.05rem;margin:20px 0 28px}
+      .hero-copy{padding:20px 0 24px}
+      .hero-copy p{font-size:1rem;line-height:1.55;margin:16px 0 22px}
       .acts .btn{width:100%}
       .strip dl{grid-template-columns:1fr 1fr}
-      .strip dl>div{padding:16px 0 18px}
-      .strip dd{font-size:1.8rem}
-      .sec,#calculator{padding:80px 0}
+      .strip dl>div{padding:12px 0 14px}
+      .strip dd{font-size:1.7rem}
+      .acts{gap:10px}
+      .sec,#calculator{padding:88px 0}
+      .svc-main a{grid-template-columns:1fr}
+      .svc-main span{grid-column:1;grid-row:auto;margin-top:6px}
+      .svc-main h3{font-size:1.75rem}
+      .svc-more{grid-template-columns:1fr}
+      .tq-list{grid-template-columns:1fr}
+      .rt .mn-m{display:block;font-size:13px;font-weight:400;color:#97A2B6;margin-top:2px}
+      .seg{display:grid;grid-template-columns:1fr 1fr;width:100%}
+      .seg button{border-bottom:1px solid rgba(255,255,255,.22)}
+      .seg button:nth-child(2n){border-right:0}
+      .seg button:nth-child(n+3){border-bottom:0}
+      #contact .split{display:flex;flex-direction:column;gap:40px}
+      .contact-side{display:contents}
+      .contact-side dl{order:2;margin-top:0}
+      .amort-tbl th:nth-child(3),.amort-tbl td:nth-child(3){display:none}
+      #hero picture img{object-position:62% 80%}
+      .broker{grid-template-columns:112px 1fr;gap:18px}
+      .broker-img{width:112px}
+      .broker figcaption>b{font-size:1.6rem}
+      .broker ul{gap:20px;margin:14px 0 6px}
+      .broker li strong{font-size:1.9rem}
+      .broker-note{font-size:1.3rem}
       .svc{grid-template-columns:1fr}
       .rt-head,.head-row{flex-direction:column;align-items:start}
       .rt .lk,.rt .mn{display:none}
@@ -661,7 +739,7 @@
           <h1>The best home loan rates in Singapore, <em>from 16 banks.</em></h1>
           <p>HDB, condo, commercial and refinancing. We compare fixed and SORA packages across every major bank, check your TDSR before you commit, and file the loan. It is free to you: the bank pays our fee on disbursement.</p>
           <div class="acts">
-            <a class="btn btn-p" href="#contact">Get my rate comparison</a>
+            <a class="btn btn-p" href="#contact">Get my free rate comparison</a>
             <a class="btn btn-s" href="https://wa.me/6587520859?text=Hi%2C%20I%27d%20like%20a%20free%20mortgage%20consultation." target="_blank" rel="noopener">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WhatsApp Dan</a>
           </div>
@@ -670,8 +748,8 @@
       <div class="strip">
         <div class="wrap">
           <dl>
-            <div><dt>Lowest SORA package</dt><dd id="hs-sora">1.35%</dd></div>
-            <div><dt>Lowest fixed rate</dt><dd id="hs-fixed">1.40%</dd></div>
+            <div><dt>Lowest SORA package</dt><dd><span id="hs-sora">1.35%</span><small id="hs-sora-min">loans from $1.5M</small></dd></div>
+            <div><dt>Lowest fixed rate</dt><dd><span id="hs-fixed">1.40%</span><small id="hs-fixed-min">loans from $1M</small></dd></div>
             <div><dt>3M compounded SORA</dt><dd id="hs-3m">1.43%</dd></div>
             <div><dt>Our fee to you</dt><dd>$0</dd></div>
           </dl>
@@ -681,22 +759,25 @@
   </section>
 
   <section id="services" class="sec on-paper">
-    <div class="wrap split">
-      <div>
+    <div class="wrap split svc-split">
+      <div class="svc-head">
         <h2>One broker, every bank, no fee.</h2>
-        <div class="rule"></div>
         <p class="lead">Going to one bank gets you that bank's packages. Coming to us gets you all of them side by side, with the lock-in, the clawback and the rate after year three spelt out before you sign.</p>
-        <p style="margin-top:28px"><a class="tlink" href="/singapore-mortgage-guide-2026/">Read the Singapore mortgage guide 2026 →</a></p>
+        <p><a class="tlink" href="/singapore-mortgage-guide-2026/">Read the Singapore mortgage guide 2026 →</a></p>
       </div>
-      <div class="svc">
-        <a href="/services/hdb-home-loan/"><h3>HDB home loan</h3><p>HDB loan or bank loan, laid out with your numbers and the cash you need at OTP.</p><span>HDB loans →</span></a>
-        <a href="/services/private-property-loan/"><h3>Private property loan</h3><p>Condo and landed. TDSR and LTV sized before you bid, not after.</p><span>Private property →</span></a>
-        <a href="/services/refinancing/"><h3>Refinancing</h3><p>Switch as your lock-in ends, to a lower SORA or fixed rate, with no penalty.</p><span>Refinance →</span></a>
-        <a href="/services/commercial-property-loan/"><h3>Commercial loan</h3><p>Shophouses, offices and industrial units, at commercial LTV limits.</p><span>Commercial →</span></a>
-        <a href="/equity-loan/"><h3>Cash out and equity</h3><p>Cash-out refinancing or an equity term loan against property you own.</p><span>Equity loans →</span></a>
-        <a href="/affordability/"><h3>Pre-purchase check</h3><p>Know your borrowing limit before you bid: full TDSR and MSR, plus in-principle approval.</p><span>Check affordability →</span></a>
-        <a href="/services/renovation-loan/"><h3>Renovation loan</h3><p>Bank renovation loans for HDB and private homes: up to S$30,000 or six times monthly income.</p><span>Renovation loans →</span></a>
-        <a href="https://wa.me/6587520859?text=Hi%2C+I%27d+like+to+discuss+property+estate+planning." target="_blank" rel="noopener"><h3>Estate planning</h3><p>Structuring property holdings to reduce liabilities and pass them on cleanly.</p><span>Ask on WhatsApp →</span></a>
+      <div>
+        <div class="svc-main">
+          <a href="/services/hdb-home-loan/"><h3>Buying an HDB flat</h3><p>HDB loan or bank loan, laid out with your numbers and the cash you need at OTP.</p><span>HDB home loans →</span></a>
+          <a href="/services/private-property-loan/"><h3>Buying a condo or landed home</h3><p>TDSR and LTV sized before you bid, not after, across every bank's private packages.</p><span>Private property loans →</span></a>
+          <a href="/services/refinancing/"><h3>Refinancing</h3><p>Switch as your lock-in ends, to a lower SORA or fixed rate, with no penalty.</p><span>Refinancing →</span></a>
+        </div>
+        <ul class="svc-more">
+          <li><a href="/affordability/"><b>Pre-purchase check</b><span>Your borrowing limit and in-principle approval before you bid</span></a></li>
+          <li><a href="/services/commercial-property-loan/"><b>Commercial loan</b><span>Shophouses, offices and industrial units</span></a></li>
+          <li><a href="/equity-loan/"><b>Cash out and equity</b><span>Cash-out refinancing or an equity term loan</span></a></li>
+          <li><a href="/services/renovation-loan/"><b>Renovation loan</b><span>Up to S$30,000 or six times monthly income</span></a></li>
+          <li><a href="https://wa.me/6587520859?text=Hi%2C+I%27d+like+to+discuss+property+estate+planning." target="_blank" rel="noopener"><b>Estate planning</b><span>Structuring property holdings to pass them on cleanly</span></a></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -705,8 +786,14 @@
     <div class="wrap">
       <div class="rt-head">
         <div>
-          <h2>Today's lowest rate at each bank</h2>
-          <p class="lead">Year-one rate on each bank's cheapest package, fixed or floating. Your rate depends on loan size and property type: the minimum loan is in the last column.</p>
+          <h2>The lowest rate at each bank, for your loan size</h2>
+          <p class="lead">Year-one rate on each bank's cheapest package you qualify for, fixed or floating. Pick your loan size: the best rates need bigger loans.</p>
+          <div class="seg" role="group" aria-label="Loan size">
+            <button type="button" data-loan="400000">Under $500K</button>
+            <button type="button" data-loan="800000" aria-pressed="true">$500K to $1M</button>
+            <button type="button" data-loan="1200000">$1M to $1.5M</button>
+            <button type="button" data-loan="2000000">Above $1.5M</button>
+          </div>
         </div>
         <a class="btn btn-p" href="/mortgage-rates/">See every package</a>
       </div>
@@ -722,8 +809,8 @@
         </tbody>
       </table>
       <div class="rt-foot">
-        <p>Indicative rates, <span id="rt-asof">packages as of 13 July 2026</span>. Approval and pricing are subject to each bank's credit assessment.</p>
-        <a class="tlink" href="/free-report/">Match these to your loan: free report →</a>
+        <p>Indicative rates, packages confirmed current in December 2026. Some packages also need a bank relationship, shown beside the minimum loan. Approval and pricing depend on each bank's credit assessment.</p>
+        <a class="tlink" href="/free-report/">Get a personalised PDF report →</a>
       </div>
       <p id="banks"><b>Our panel:</b> DBS, OCBC, UOB, Maybank, Standard Chartered, Citibank, HSBC, Bank of China, CIMB, RHB, Hong Leong Finance, Singapura Finance, State Bank of India, Bank of East Asia and more.</p>
     </div>
@@ -733,13 +820,13 @@
     <div class="wrap split even">
       <div id="why">
         <h2>HDB loan or bank loan? We work it out with your numbers.</h2>
-        <ul class="ticks">
+        <ul class="ticks plain">
           <li><span><b>Every major bank in one comparison</b>, so you never call them one by one.</span></li>
           <li><span><b>Fixed and SORA packages</b>, with what happens after the lock-in explained.</span></li>
           <li><span><b>TDSR and MSR worked out first</b>, then the paperwork and bank submission handled for you.</span></li>
           <li><span><b>Citizens, PRs, foreigners and the self-employed</b>: every borrower profile.</span></li>
         </ul>
-        <a class="btn btn-p" href="https://wa.me/6587520859?text=Hi%2C%20I%27d%20like%20to%20compare%20HDB%20vs%20bank%20home%20loan%20options." target="_blank" rel="noopener">Ask which loan suits me</a>
+        <a class="btn btn-s" href="https://wa.me/6587520859?text=Hi%2C%20I%27d%20like%20to%20compare%20HDB%20vs%20bank%20home%20loan%20options." target="_blank" rel="noopener">Ask on WhatsApp</a>
       </div>
       <div class="cmp">
         <h3>HDB loan vs bank loan</h3>
@@ -761,8 +848,17 @@
   </section>
 
   <section id="process" class="sec on-paper" style="background:#fff">
-    <div class="wrap split even">
-      <div class="photo"><img src="/img/home/kpbahru-1200.webp" srcset="/img/home/kpbahru-700.webp 700w, /img/home/kpbahru-1200.webp 1200w" sizes="(max-width:1080px) 100vw, 50vw" width="1200" height="675" alt="Long HDB slab block behind rain trees" loading="lazy" decoding="async"></div>
+    <div class="wrap split even" style="align-items:start">
+      <figure class="broker">
+        <div class="broker-img"><img src="/dan-ler.webp" width="1024" height="1024" alt="Illustrated portrait of Dan Ler" loading="lazy" decoding="async"></div>
+        <figcaption>
+          <b>Dan Ler</b>
+          <span>Founder and mortgage adviser, Nexus Mortgage</span>
+          <ul><li><strong>10+</strong> years in Singapore mortgages</li><li><strong>500+</strong> loans placed</li></ul>
+          <a class="tlink" href="https://wa.me/6587520859" target="_blank" rel="noopener">WhatsApp Dan directly →</a>
+        </figcaption>
+        <p class="broker-note">One adviser handles your loan from the first message to disbursement. You deal with the same person throughout.</p>
+      </figure>
       <div>
         <h2>Your home loan in three steps</h2>
         <ol class="steps">
@@ -770,28 +866,22 @@
           <li><div><h3>We compare every bank</h3><p>Fixed, floating and SORA-pegged packages side by side, with the lock-in and clawback terms on each.</p></div></li>
           <li><div><h3>You choose, we file</h3><p>We handle the application, the paperwork and the bank. The bank pays our referral fee, so you pay nothing.</p></div></li>
         </ol>
-        <div class="acts" style="margin-top:32px"><a class="btn btn-p" href="#contact">Start my comparison</a></div>
+        <div class="acts" style="margin-top:32px"><a class="btn btn-p" href="#contact">Get my free rate comparison</a></div>
       </div>
     </div>
   </section>
 
   <section id="clients" class="sec on-paper">
     <div class="wrap">
-      <div class="head-row">
-        <div>
-          <h2>What clients say about Nexus</h2>
-          <p class="lead" style="margin-top:18px">Over 10 years in Singapore mortgages and more than 500 loans placed, for first-time buyers, upgraders, investors and the self-employed.</p>
-        </div>
-      </div>
-      <div class="tgrid">
+      <h2>What clients say</h2>
+      <div class="tq-wrap">
+        <figure class="tq-lead"><blockquote>“Dan compared 8 banks and found me a rate I didn't know existed. Saved over S$22,000 in total interest.”</blockquote><figcaption><b>James T.</b>Clementi · HDB refinancing</figcaption></figure>
+        <div class="tq-list">
           <figure class="tq"><blockquote>“Saved us S$180 a month on our HDB loan. The comparison was eye-opening: we had no idea we were overpaying.”</blockquote><figcaption><b>Wei Ling T.</b>Bukit Timah · Refinancing</figcaption></figure>
-          <figure class="tq"><blockquote>“First-time buyer, overwhelmed by the options. Nexus made it simple and got us approved in days.”</blockquote><figcaption><b>Arjun S.</b>Jurong East · New purchase</figcaption></figure>
-          <figure class="tq"><blockquote>“Complex self-employed profile and foreign income. They found a lender that others couldn't. Absolutely worth it.”</blockquote><figcaption><b>Michelle C.</b>CBD · Complex profile</figcaption></figure>
-          <figure class="tq"><blockquote>“Dan compared 8 banks and found me a rate I didn't know existed. Saved over S$22,000 in total interest.”</blockquote><figcaption><b>James T.</b>Clementi · HDB refinancing</figcaption></figure>
+          <figure class="tq"><blockquote>“They ran my TDSR numbers before I placed the OTP. Saved me from overcommitting.”</blockquote><figcaption><b>Priya N.</b>Toa Payoh · Affordability check</figcaption></figure>
           <figure class="tq"><blockquote>“As a PR buying my first private property, I had no idea where to start. They walked me through every step from ABSD to lock-in periods.”</blockquote><figcaption><b>Sarah L.</b>Bishan · Private condo</figcaption></figure>
-          <figure class="tq"><blockquote>“Upgrading from HDB to condo with two incomes and a car loan made TDSR tricky. They solved it seamlessly.”</blockquote><figcaption><b>Kevin &amp; Diana W.</b>Tampines · HDB upgrade</figcaption></figure>
-          <figure class="tq"><blockquote>“Needed to unlock equity from my condo for a business move. They secured a 1.65% cash-out package, better than I found anywhere.”</blockquote><figcaption><b>Raymond H.</b>Orchard · Cash-out</figcaption></figure>
-          <figure class="tq"><blockquote>“They ran my TDSR numbers before I placed the OTP. Saved me from overcommitting. The free check is genuinely useful.”</blockquote><figcaption><b>Priya N.</b>Toa Payoh · Affordability check</figcaption></figure>
+          <figure class="tq"><blockquote>“Upgrading from HDB to condo with two incomes and a car loan made TDSR tricky. They solved it.”</blockquote><figcaption><b>Kevin &amp; Diana W.</b>Tampines · HDB upgrade</figcaption></figure>
+        </div>
       </div>
     </div>
   </section>
@@ -800,8 +890,7 @@
     <div class="max-w-7xl mx-auto px-6">
       <div class="mb-12 reveal">
         <span class="sec-tag">Mortgage Tool</span>
-        <h2 class="sec-title" style="color:#FAF7F2;">Mortgage <em
-            style="font-style:italic;color:var(--gold-400);">Calculator</em></h2>
+        <h2 class="sec-title" style="color:#FAF7F2;">Mortgage calculator</h2>
         <div class="gold-line mt-5" style="max-width:72px;"></div>
         <p class="mt-4" style="color:rgba(250,247,242,.5);max-width:520px;line-height:1.8;font-size:.9375rem;">Estimate
           your monthly repayment and check TDSR / MSR eligibility, or switch to <strong
@@ -810,9 +899,9 @@
       </div>
 
       <!-- ── Calculator Tabs ── -->
-      <div id="calc-tabs" class="reveal" style="display:flex;gap:.5rem;margin-bottom:2rem;background:rgba(255,255,255,.04);border:1px solid rgba(196,151,59,.18);border-radius:9px;padding:.35rem;max-width:480px;">
-        <button id="tab-mortgage" class="calc-tab-btn active-tab" type="button" onclick="switchCalcTab('mortgage')">Mortgage Payment</button>
-        <button id="tab-refi" class="calc-tab-btn" type="button" onclick="switchCalcTab('refi')">Refinance Savings</button>
+      <div id="calc-tabs" class="reveal" style="display:flex;gap:.5rem;margin-bottom:2rem;background:rgba(255,255,255,.04);border:1px solid rgba(196,151,59,.18);border-radius:2px;padding:.35rem;max-width:480px;">
+        <button id="tab-mortgage" class="calc-tab-btn active-tab" type="button" onclick="switchCalcTab('mortgage')">Mortgage payment</button>
+        <button id="tab-refi" class="calc-tab-btn" type="button" onclick="switchCalcTab('refi')">Refinance savings</button>
       </div>
 
       <div id="calc-panel-mortgage">
@@ -840,19 +929,19 @@
               <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.375rem;">
                 <p class="calc-label">Down Payment (S$)</p>
                 <span id="dp-pct-badge"
-                  style="font-size:.68rem;font-weight:600;letter-spacing:.06em;padding:.15rem .55rem;border-radius:100px;background:rgba(196,151,59,.15);color:var(--gold-400);border:1px solid rgba(196,151,59,.25);">25.0%</span>
+                  style="font-size:.8rem;font-weight:600;letter-spacing:.06em;padding:.15rem .55rem;border-radius:2px;background:rgba(196,151,59,.15);color:var(--gold-400);border:1px solid rgba(196,151,59,.25);">25.0%</span>
               </div>
               <input type="text" inputmode="numeric" id="c-down" class="calc-input" value="200,000" aria-label="Down Payment (S$)"
                 oninput="onDownChange()">
               <div id="dp-warning"
-                style="display:none;margin-top:.4rem;font-size:.73rem;color:#F87171;align-items:center;gap:.35rem;">
+                style="display:none;margin-top:.4rem;font-size:.8rem;color:#E8A08E;align-items:center;gap:.35rem;">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <circle cx="12" cy="12" r="10" /><line x1="12" y1="8" x2="12" y2="12" /><line x1="12" y1="16"
                     x2="12.01" y2="16" />
                 </svg>
                 <span id="dp-warning-text"></span>
               </div>
-              <p style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.35rem;line-height:1.5;">MAS min. 25%
+              <p style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.35rem;line-height:1.5;">MAS min. 25%
                 (5% cash + 20% CPF/cash) for bank loans</p>
             </div>
           </div>
@@ -867,39 +956,39 @@
               <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.375rem;">
                 <p class="calc-label">Loan Tenure (Years)</p>
                 <span id="tenure-cap-badge"
-                  style="display:none;font-size:.68rem;font-weight:600;letter-spacing:.06em;padding:.15rem .55rem;border-radius:100px;background:rgba(248,113,113,.15);color:#F87171;border:1px solid rgba(248,113,113,.3);">Capped</span>
+                  style="display:none;font-size:.8rem;font-weight:600;letter-spacing:.06em;padding:.15rem .55rem;border-radius:2px;background:rgba(232,160,142,.15);color:#E8A08E;border:1px solid rgba(232,160,142,.3);">Capped</span>
               </div>
               <input type="number" id="c-yrs" class="calc-input" value="25" min="1" max="35" oninput="calc()" aria-label="Loan Tenure (Years)">
               <p id="tenure-cap-note"
-                style="display:none;font-size:.68rem;color:#F87171;margin-top:.35rem;line-height:1.5;"></p>
+                style="display:none;font-size:.8rem;color:#E8A08E;margin-top:.35rem;line-height:1.5;"></p>
             </div>
           </div>
 
           <!-- ── Affordability Box ── -->
           <div
-            style="background:rgba(255,255,255,.04);border:1px solid rgba(196,151,59,.15);border-radius:9px;padding:1.25rem;">
+            style="background:rgba(255,255,255,.04);border:1px solid rgba(196,151,59,.15);border-radius:2px;padding:1.25rem;">
 
             <!-- Mode Toggle Header -->
             <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.1rem;">
               <p class="calc-label">Affordability Check</p>
               <div style="display:flex;align-items:center;gap:.55rem;">
                 <span id="lbl-simple"
-                  style="font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-400);">Simple</span>
+                  style="font-size:.7rem;font-weight:600;letter-spacing:.06em;color:var(--gold-400);">Simple</span>
                 <button id="mode-toggle-btn" onclick="toggleCalcMode()" role="switch" aria-checked="false"
-                  style="position:relative;width:42px;height:22px;border-radius:100px;background:rgba(255,255,255,.12);border:1px solid rgba(196,151,59,.25);cursor:pointer;padding:0;transition:background .25s cubic-bezier(.4,0,.2,1);"
+                  style="position:relative;width:42px;height:22px;border-radius:2px;background:rgba(255,255,255,.12);border:1px solid rgba(196,151,59,.25);cursor:pointer;padding:0;transition:background .25s cubic-bezier(.4,0,.2,1);"
                   title="Toggle Simple / Advanced">
                   <span id="mode-knob"
                     style="position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:var(--gold-400);box-shadow:0 1px 4px rgba(0,0,0,.4);transition:transform .25s cubic-bezier(.4,0,.2,1);display:block;"></span>
                 </button>
                 <span id="lbl-adv"
-                  style="font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(250, 247, 242, .55);">Advanced</span>
+                  style="font-size:.7rem;font-weight:600;letter-spacing:.06em;color:rgba(250, 247, 242, .55);">Advanced</span>
               </div>
             </div>
 
             <!-- ── SIMPLE PANEL ── -->
             <div id="simple-panel">
               <p class="calc-label mb-1.5">Gross Monthly Income (S$)</p>
-              <input type="text" inputmode="numeric" id="c-income" class="calc-input" value="8,000" oninput="calc()" aria-label="Gross Monthly Income (S$)">
+              <input type="text" inputmode="numeric" id="c-income" class="calc-input" value="11,000" oninput="calc()" aria-label="Gross Monthly Income (S$)">
             </div>
 
             <!-- ── ADVANCED PANEL ── -->
@@ -908,7 +997,7 @@
               <!-- Applicant 1 -->
               <div style="margin-bottom:1rem;">
                 <p
-                  style="font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--gold-400);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem;">
+                  style="font-size:.7rem;font-weight:700;letter-spacing:.07em;color:var(--gold-400);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem;">
                   <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                     <circle cx="12" cy="8" r="4" />
                     <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
@@ -934,7 +1023,7 @@
               <!-- Applicant 2 -->
               <div style="margin-bottom:1rem;">
                 <p
-                  style="font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:rgba(196,151,59,.55);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem;">
+                  style="font-size:.7rem;font-weight:700;letter-spacing:.07em;color:rgba(196,151,59,.55);margin-bottom:.65rem;display:flex;align-items:center;gap:.4rem;">
                   <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                     <circle cx="12" cy="8" r="4" />
                     <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
@@ -959,7 +1048,7 @@
               <!-- Debts -->
               <div style="border-top:1px solid rgba(196,151,59,.12);padding-top:.9rem;margin-bottom:1rem;">
                 <p
-                  style="font-size:.7rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:rgba(250, 247, 242, .55);margin-bottom:.65rem;">
+                  style="font-size:.7rem;font-weight:700;letter-spacing:.07em;color:rgba(250, 247, 242, .55);margin-bottom:.65rem;">
                   Monthly Debt Obligations</p>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
@@ -971,30 +1060,30 @@
                     <input type="number" id="c-cards" class="calc-input" value="0" min="0" max="30" oninput="calc()" aria-label="No. of Credit Cards">
                   </div>
                 </div>
-                <p style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.45rem;line-height:1.5;">Each credit
+                <p style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.45rem;line-height:1.5;">Each credit
                   card = S$50/month (Nexus CC Rule)</p>
               </div>
 
               <!-- IWAA Computed Display -->
               <div id="iwaa-display"
-                style="display:none;background:rgba(196,151,59,.06);border:1px solid rgba(196,151,59,.18);border-radius:7px;padding:.85rem;">
+                style="display:none;background:rgba(196,151,59,.06);border:1px solid rgba(196,151,59,.18);border-radius:2px;padding:.85rem;">
                 <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:.5rem;text-align:center;">
                   <div>
                     <div
-                      style="font-size:.65rem;color:rgba(250, 247, 242, .55);letter-spacing:.04em;text-transform:uppercase;margin-bottom:.3rem;">
+                      style="font-size:.8rem;color:rgba(250, 247, 242, .55);letter-spacing:.04em;margin-bottom:.3rem;">
                       Effective Income</div>
                     <div id="disp-income" style="font-size:.9rem;font-weight:600;color:var(--gold-400);">—</div>
                   </div>
                   <div
                     style="border-left:1px solid rgba(196,151,59,.15);border-right:1px solid rgba(196,151,59,.15);">
                     <div
-                      style="font-size:.65rem;color:rgba(250, 247, 242, .55);letter-spacing:.04em;text-transform:uppercase;margin-bottom:.3rem;">
+                      style="font-size:.8rem;color:rgba(250, 247, 242, .55);letter-spacing:.04em;margin-bottom:.3rem;">
                       IWAA</div>
                     <div id="disp-iwaa" style="font-size:.9rem;font-weight:600;color:var(--gold-400);">—</div>
                   </div>
                   <div>
                     <div
-                      style="font-size:.65rem;color:rgba(250, 247, 242, .55);letter-spacing:.04em;text-transform:uppercase;margin-bottom:.3rem;">
+                      style="font-size:.8rem;color:rgba(250, 247, 242, .55);letter-spacing:.04em;margin-bottom:.3rem;">
                       Max Tenure</div>
                     <div id="disp-tenure-cap" style="font-size:.9rem;font-weight:600;color:var(--gold-400);">—</div>
                   </div>
@@ -1015,25 +1104,25 @@
             <div class="result-card">
               <div class="result-lbl">Monthly Payment</div>
               <div class="result-val" id="r-monthly">—</div>
-              <div style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">S$ / month</div>
+              <div style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">S$ / month</div>
             </div>
             <div class="result-card">
               <div class="result-lbl">Loan Amount</div>
               <div class="result-val" id="r-loan" style="font-size:1.45rem;">—</div>
-              <div style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">principal</div>
+              <div style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">principal</div>
             </div>
           </div>
 
           <!-- Chart -->
           <div
-            style="background:rgba(255,255,255,.03);border:1px solid rgba(196,151,59,.12);border-radius:9px;padding:1.1rem;margin-bottom:.875rem;">
+            style="background:rgba(255,255,255,.03);border:1px solid rgba(196,151,59,.12);border-radius:2px;padding:1.1rem;margin-bottom:.875rem;">
             <p class="calc-label mb-2.5">Principal vs Interest Over Time</p>
             <canvas id="chart" style="width:100%;height:130px;display:block;"></canvas>
           </div>
 
           <!-- Amort table -->
           <div
-            style="background:rgba(255,255,255,.03);border:1px solid rgba(196,151,59,.12);border-radius:9px;overflow:hidden;margin-bottom:.875rem;">
+            style="background:rgba(255,255,255,.03);border:1px solid rgba(196,151,59,.12);border-radius:2px;overflow:hidden;margin-bottom:.875rem;">
             <div style="padding:.875rem 1rem;border-bottom:1px solid rgba(196,151,59,.1);">
               <p class="calc-label">Year-by-Year Breakdown</p>
             </div>
@@ -1087,15 +1176,15 @@
               <div>
                 <p class="calc-label mb-1.5">Switching Costs (S$)</p>
                 <input type="text" inputmode="numeric" id="r-costs" class="calc-input" value="3,000" oninput="calcRefi()">
-                <p style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.35rem;">Legal &amp; valuation fees.</p>
+                <p style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.35rem;">Legal &amp; valuation fees.</p>
               </div>
               <div>
                 <p class="calc-label mb-1.5">Bank Subsidy (S$)</p>
                 <input type="text" inputmode="numeric" id="r-subsidy" class="calc-input" value="2,500" oninput="calcRefi()">
-                <p style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.35rem;">Most packages subsidise up to S$2,500.</p>
+                <p style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.35rem;">Most packages subsidise up to S$2,500.</p>
               </div>
             </div>
-            <div style="display:flex;justify-content:space-between;align-items:baseline;background:rgba(196,151,59,.08);border:1px solid rgba(196,151,59,.22);border-radius:8px;padding:.65rem .9rem;font-size:.82rem;margin-bottom:1rem;">
+            <div style="display:flex;justify-content:space-between;align-items:baseline;background:rgba(196,151,59,.08);border:1px solid rgba(196,151,59,.22);border-radius:2px;padding:.65rem .9rem;font-size:.82rem;margin-bottom:1rem;">
               <span style="color:rgba(250,247,242,.65);font-weight:500;">Net out-of-pocket</span>
               <strong id="r-net-cost" style="color:var(--gold-300);font-size:.95rem;font-variant-numeric:tabular-nums;">S$500</strong>
             </div>
@@ -1109,31 +1198,31 @@
               <div class="result-card">
                 <div class="result-lbl">Monthly Savings</div>
                 <div class="result-val" id="rr-monthly">—</div>
-                <div style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">S$ / month</div>
+                <div style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">S$ / month</div>
               </div>
               <div class="result-card">
                 <div class="result-lbl">Annual Savings</div>
                 <div class="result-val" id="rr-annual" style="font-size:1.45rem;">—</div>
-                <div style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">S$ / year</div>
+                <div style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">S$ / year</div>
               </div>
               <div class="result-card">
                 <div class="result-lbl">Break-Even</div>
                 <div class="result-val" id="rr-breakeven" style="font-size:1.45rem;">—</div>
-                <div style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">months to recoup</div>
+                <div style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">months to recoup</div>
               </div>
               <div class="result-card" style="border-color:rgba(196,151,59,.3);">
                 <div class="result-lbl">Total Savings</div>
                 <div class="result-val" id="rr-total" style="color:var(--gold-300);">—</div>
-                <div style="font-size:.68rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">over full tenure</div>
+                <div style="font-size:.8rem;color:rgba(250, 247, 242, .55);margin-top:.2rem;">over full tenure</div>
               </div>
             </div>
-            <div id="refi-cta-panel" style="display:none;background:rgba(74,222,128,.05);border:1.5px solid rgba(74,222,128,.22);border-radius:10px;padding:1.25rem 1.375rem;">
+            <div id="refi-cta-panel" style="display:none;background:rgba(143,208,168,.05);border:1.5px solid rgba(143,208,168,.22);border-radius:2px;padding:1.25rem 1.375rem;">
               <p style="font-size:.875rem;color:rgba(250,247,242,.78);line-height:1.8;margin-bottom:1rem;">
                 Refinancing looks worthwhile. WhatsApp us and we'll send you a free bank comparison within 24 hours.
               </p>
               <a href="https://wa.me/6587520859?text=Hi%2C+I+want+to+check+refinancing+options+to+save+on+my+home+loan."
                 target="_blank" rel="noopener"
-                style="display:inline-flex;align-items:center;gap:.6rem;background:var(--gold-500);color:#060E1F;font-size:.875rem;font-weight:700;padding:.7rem 1.3rem;border-radius:7px;text-decoration:none;">
+                style="display:inline-flex;align-items:center;gap:.6rem;background:var(--gold-500);color:#060E1F;font-size:.875rem;font-weight:700;padding:.7rem 1.3rem;border-radius:2px;text-decoration:none;">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                 Get Free Refinance Comparison
               </a>
@@ -1160,7 +1249,6 @@
     <div class="wrap split">
       <div>
         <h2>Home loan questions, answered</h2>
-        <div class="rule"></div>
         <p class="lead">Still unsure? Send us your question on WhatsApp and Dan will answer it himself.</p>
         <div class="acts on-paper" style="margin-top:28px"><a class="btn btn-s" href="https://wa.me/6587520859" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
       </div>
@@ -1244,7 +1332,7 @@
     <div class="wrap split">
       <div class="contact-side">
         <h2>Send us your loan. We reply within 24 hours.</h2>
-        <p class="lead" style="margin-top:22px">You get a personalised comparison across the banks, with no obligation and no cost.</p>
+        <p class="lead" style="margin-top:-18px">You get a personalised comparison across the banks, with no obligation and no cost.</p>
         <dl>
           <div><dt>WhatsApp or call</dt><dd><a href="tel:+6587520859">+65 8752 0859</a></dd></div>
           <div><dt>Email</dt><dd><a href="mailto:danler@nexusmortgage.sg">danler@nexusmortgage.sg</a></dd></div>
@@ -1256,7 +1344,7 @@
         <form id="lead-form" onsubmit="handleSubmit(event)">
           <div class="frow">
             <div class="fld"><label for="form-name">Full name *</label><input type="text" id="form-name" name="name" required class="f-input" placeholder="Your name" autocomplete="name"></div>
-            <div class="fld"><label for="form-phone">Contact number *</label><input type="tel" id="form-phone" name="phone" required class="f-input" placeholder="+65" autocomplete="tel"></div>
+            <div class="fld"><label for="form-phone">Contact number *</label><input type="tel" id="form-phone" name="phone" required class="f-input" placeholder="9123 4567" autocomplete="tel" pattern="^(\+?65)?[\s-]?[3689]\d{3}[\s-]?\d{4}$" title="An 8-digit Singapore number, for example 9123 4567"></div>
           </div>
           <div class="frow">
             <div class="fld"><label for="form-email">Email</label><input type="email" id="form-email" name="email" class="f-input" placeholder="you@email.com" autocomplete="email"></div>
@@ -1280,9 +1368,9 @@
             <div class="fld"><label for="form-notes">Anything else</label><textarea id="form-notes" name="notes" rows="3" class="f-input" placeholder="Timeline, lock-in end date, questions"></textarea></div>
           </div>
           <p class="fnote">By submitting, you consent to us contacting you about your mortgage enquiry. Your personal data is protected under Singapore's PDPA.</p>
-          <div id="form-error" role="alert" aria-live="assertive">Something went wrong. Please try again or WhatsApp us directly.</div>
+          <div id="form-error" role="alert" aria-live="assertive">Your details did not reach us, probably a connection problem. Try again, or <a href="https://wa.me/6587520859" target="_blank" rel="noopener">send them on WhatsApp</a> instead.</div>
           <div class="fbtns">
-            <button type="submit" id="submit-btn" class="btn btn-p"><span id="submit-label">Submit Enquiry</span><span id="submit-spinner"></span><svg id="submit-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+            <button type="submit" id="submit-btn" class="btn btn-p"><span id="submit-label">Send my details</span><span id="submit-spinner"></span><svg id="submit-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
             <a href="https://wa.me/6587520859?text=Hi%2C%20I%27d%20like%20a%20mortgage%20consultation." target="_blank" rel="noopener" class="btn btn-s">WhatsApp instead</a>
           </div>
         </form>
@@ -1522,12 +1610,12 @@
 
       if (pct < 25) {
         badge.style.background = 'rgba(248,113,113,.15)';
-        badge.style.color = '#F87171';
+        badge.style.color = '#E8A08E';
         badge.style.borderColor = 'rgba(248,113,113,.3)';
         inp.style.borderColor = 'rgba(248,113,113,.6)';
         warn.style.display = 'flex';
         const shortfall = Math.ceil(minDP - down).toLocaleString('en-SG');
-        warnTx.textContent = `Below 25% minimum — need S$${shortfall} more`;
+        warnTx.textContent = `Below the 25% minimum: you need S$${shortfall} more`;
       } else if (pct > 75) {
         badge.style.background = 'rgba(196,151,59,.15)';
         badge.style.color = 'var(--gold-400)';
@@ -1536,7 +1624,7 @@
         warn.style.display = 'none';
       } else {
         badge.style.background = 'rgba(74,222,128,.12)';
-        badge.style.color = '#4ADE80';
+        badge.style.color = '#8FD0A8';
         badge.style.borderColor = 'rgba(74,222,128,.3)';
         inp.style.borderColor = 'rgba(196,151,59,.2)';
         warn.style.display = 'none';
@@ -1646,90 +1734,53 @@
       const diagPanel = document.getElementById('diagnosis-panel');
 
       if (!income || income <= 0 || monthly <= 0) {
-        box.innerHTML = '<p style="font-size:.8rem;color:rgba(250, 247, 242, .55);">Enter your income above to check eligibility.</p>';
+        box.innerHTML = '<p class="cx-note">Enter your income above to check eligibility.</p>';
         diagPanel.style.display = 'none';
         return;
       }
 
-      // TDSR = (stress-test mortgage + existing debts) / income
-      const tdsrNum = stressMonthly + totalDebt;
-      const sPct = (tdsrNum / income) * 100;
+      // TDSR = (stress-tested mortgage + existing debts) / income. MSR (HDB) = stress-tested mortgage / income.
+      const sPct = ((stressMonthly + totalDebt) / income) * 100;
+      const mPct = (stressMonthly / income) * 100;
+      const isHdb = ptype === 'hdb';
       const tOk = sPct <= 55;
-      const mOk = sPct <= 30;
-      const tColor = tOk ? '#4ADE80' : '#F87171';
-      const mColor = mOk ? '#4ADE80' : '#F87171';
-
-      let h = `
-    <div style="margin-bottom:.9rem;">
-      <div style="display:flex;justify-content:space-between;margin-bottom:.35rem;">
-        <span style="font-size:.73rem;color:rgba(250, 247, 242, .55);font-weight:500;">TDSR (max 55%)</span>
-        <span style="font-size:.73rem;font-weight:600;color:${tColor};">${sPct.toFixed(1)}% ${tOk ? '✓ OK' : '✗ Exceeds limit'}</span>
-      </div>
-      <div class="ratio-bar"><div class="ratio-fill" style="width:${Math.min(sPct, 100)}%;background:${tOk ? 'linear-gradient(90deg,#4ADE80,#22C55E)' : 'linear-gradient(90deg,#F87171,#EF4444)'};"></div></div>
-      <div style="display:flex;justify-content:space-between;margin-top:.22rem;">
-        <span style="font-size:.67rem;color:rgba(250, 247, 242, .55);">0%</span>
-        <span style="font-size:.67rem;color:rgba(250, 247, 242, .55);">55% limit · stress-tested @ 4%</span>
-      </div>
+      const mOk = !isHdb || mPct <= 30;
+      const row = (label, pct, cap, ok) => `
+    <div class="cx-ratio">
+      <div class="cx-ratio-top"><span>${label}</span><b class="${ok ? 'ok' : 'bad'}">${pct.toFixed(1)}%, ${ok ? 'within the limit' : 'over the limit'}</b></div>
+      <div class="ratio-bar"><div class="ratio-fill ${ok ? 'ok' : 'bad'}" style="width:${Math.min(pct / cap * 100, 100)}%"></div></div>
+      <div class="cx-ratio-foot"><span>0%</span><span>${cap}% limit, stress-tested at 4%</span></div>
     </div>`;
-
-      if (ptype === 'hdb') {
-        h += `
-    <div>
-      <div style="display:flex;justify-content:space-between;margin-bottom:.35rem;">
-        <span style="font-size:.73rem;color:rgba(250, 247, 242, .55);font-weight:500;">MSR — HDB only (max 30%)</span>
-        <span style="font-size:.73rem;font-weight:600;color:${mColor};">${sPct.toFixed(1)}% ${mOk ? '✓ OK' : '✗ Exceeds limit'}</span>
-      </div>
-      <div class="ratio-bar"><div class="ratio-fill" style="width:${Math.min(sPct, 100)}%;background:${mOk ? 'linear-gradient(90deg,#4ADE80,#22C55E)' : 'linear-gradient(90deg,#F87171,#EF4444)'};"></div></div>
-      <div style="display:flex;justify-content:space-between;margin-top:.22rem;">
-        <span style="font-size:.67rem;color:rgba(250, 247, 242, .55);">0%</span>
-        <span style="font-size:.67rem;color:rgba(250, 247, 242, .55);">30% limit · stress-tested @ 4%</span>
-      </div>
-    </div>`;
-      }
+      let h = row('TDSR, all debts (max 55%)', sPct, 55, tOk);
+      if (isHdb) h += row('MSR, HDB loans (max 30%)', mPct, 30, mOk);
       box.innerHTML = h;
 
-      // ── Diagnosis Panel ────────────────────────────────────────────────────────
-      const waIcon = `<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>`;
-
-      diagPanel.style.display = 'block';
-
-      if (!tOk) {
-        // ── FAIL: TDSR > 55% ──
-        diagPanel.innerHTML = `
-        <div style="background:rgba(248,113,113,.07);border:1.5px solid rgba(248,113,113,.3);border-radius:10px;padding:1.25rem 1.375rem;">
-          <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:.8rem;">
-            <span style="display:inline-flex;align-items:center;gap:.35rem;background:rgba(248,113,113,.15);color:#F87171;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.3rem .8rem;border-radius:100px;border:1px solid rgba(248,113,113,.3);">
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/></svg>
-              Action Required
-            </span>
-          </div>
-          <p style="font-size:.875rem;color:rgba(250,247,242,.78);line-height:1.8;margin-bottom:1rem;">Your debt-to-income ratio exceeds MAS 55% limits based on your joint IWAA. We may need to restructure your debts to qualify.</p>
-          <a href="https://wa.me/6587520859?text=Hi%20Dan%2C%20I%20need%20help%20to%20strategise%20my%20loan.%20My%20TDSR%20exceeds%2055%25%20and%20I%20need%20to%20restructure." target="_blank"
-            style="display:inline-flex;align-items:center;gap:.6rem;background:var(--gold-500);color:#060E1F;font-size:.875rem;font-weight:700;padding:.7rem 1.3rem;border-radius:7px;text-decoration:none;letter-spacing:.01em;border:none;cursor:pointer;transition:opacity .2s ease;"
-            onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">
-            ${waIcon}
-            WhatsApp Dan Ler: Strategise My Loan
-          </a>
-        </div>`;
+      const wa = (msg) => 'https://wa.me/6587520859?text=' + encodeURIComponent(msg);
+      let title, body, link, cta;
+      if (tOk && mOk) {
+        title = 'Within the MAS limits';
+        body = isHdb ? 'Your repayment fits both TDSR and the HDB 30% MSR cap at these numbers. Send them to us and we will match the lowest packages you qualify for.'
+                     : 'Your repayment fits the 55% TDSR limit at these numbers. Send them to us and we will match the lowest packages you qualify for.';
+        link = wa('Hi Dan, my numbers are within TDSR' + (isHdb ? ' and MSR' : '') + '. Can you compare the best rates for me?');
+        cta = 'Send my numbers to Dan';
+      } else if (tOk && !mOk) {
+        title = 'Over the HDB 30% MSR cap';
+        body = 'TDSR is fine, but HDB loans cap the mortgage instalment at 30% of income. A longer tenure, a bigger down payment or adding a co-borrower can bring it under. We can work out which works for you.';
+        link = wa('Hi Dan, my TDSR is fine but I am over the 30% MSR cap for an HDB loan. Can you help me restructure?');
+        cta = 'Ask Dan how to fit MSR';
       } else {
-        // ── PASS: TDSR ≤ 55% ──
-        diagPanel.innerHTML = `
-        <div style="background:rgba(74,222,128,.05);border:1.5px solid rgba(74,222,128,.22);border-radius:10px;padding:1.25rem 1.375rem;">
-          <div style="display:flex;align-items:center;gap:.65rem;margin-bottom:.8rem;">
-            <span style="display:inline-flex;align-items:center;gap:.35rem;background:rgba(74,222,128,.12);color:#4ADE80;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.3rem .8rem;border-radius:100px;border:1px solid rgba(74,222,128,.25);">
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
-              Healthy Profile
-            </span>
-          </div>
-          <p style="font-size:.875rem;color:rgba(250,247,242,.78);line-height:1.8;margin-bottom:1rem;">Your joint profile is within MAS limits. You are likely eligible for the best 2026 market rates.</p>
-          <a href="https://wa.me/6587520859?text=Hi%20Dan%2C%20my%20TDSR%20is%20within%2055%25%20and%20I%20want%20to%20lock%20in%20the%20best%202026%20mortgage%20rate." target="_blank"
-            style="display:inline-flex;align-items:center;gap:.6rem;background:var(--gold-500);color:#060E1F;font-size:.875rem;font-weight:700;padding:.7rem 1.3rem;border-radius:7px;text-decoration:none;letter-spacing:.01em;border:none;cursor:pointer;transition:opacity .2s ease;"
-            onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">
-            ${waIcon}
-            WhatsApp Dan Ler: Lock in My Rate
-          </a>
-        </div>`;
+        title = 'Over the 55% TDSR limit';
+        body = 'Your total monthly debts are above what MAS allows banks to lend against. Paying down other loans or cards, or a longer tenure, can change that. We can check what gets you under.';
+        link = wa('Hi Dan, my TDSR is over 55%. Can you help me restructure so I qualify?');
+        cta = 'Ask Dan how to qualify';
       }
+      diagPanel.style.display = 'block';
+      diagPanel.innerHTML = `
+        <div class="cx-verdict ${tOk && mOk ? 'ok' : 'bad'}">
+          <h3>${title}</h3>
+          <p>${body}</p>
+          <a class="btn-gold" href="${link}" target="_blank" rel="noopener">${cta}</a>
+        </div>`;
     }
 
     function buildTable(loan, r, monthly, n, yrs) {
@@ -1888,7 +1939,7 @@
       } catch (err) {
         // Reset button and show error
         btn.disabled = false;
-        label.textContent = 'Submit Enquiry';
+        label.textContent = 'Send my details';
         spinner.style.display = 'none';
         arrow.style.display = 'inline-block';
         errBox.style.display = 'block';
@@ -2071,7 +2122,7 @@
 
   </script>
 <script>
-/* Homepage redesign: menu, live rates, guides */
+/* Homepage: menu, live rates by loan size, guides, WhatsApp bubble */
 (function(){
   var mm=document.getElementById('mob-menu'),o=document.getElementById('menu-open'),c=document.getElementById('menu-close');
   function set(open){ if(!mm) return; mm.classList.toggle('open',open); o&&o.setAttribute('aria-expanded',String(open)); document.body.style.overflow=open?'hidden':''; if(open&&c) c.focus(); else if(o) o.focus(); }
@@ -2084,24 +2135,38 @@
   var NAMES={MB:'Maybank',SCB:'Standard Chartered',CITI:'Citibank',BOC:'Bank of China',SBI:'State Bank of India'};
   var pct=function(v){return Number(v).toFixed(2)+'%'};
   var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]})};
-  var tidy=function(s){return String(s||'').replace(/^\s*>\s*/,'').replace(/\$(\d+(?:\.\d+)?)([MK])/g,'$$$1$2').replace(/\+\s*CC\b/,'+ credit card').trim()};
+  var tidy=function(s){return String(s||'').replace(/^\s*>\s*/,'').replace(/\+\s*CC\b/,'+ credit card').trim()};
+  var money=function(n){return n>=1e6?('$'+(n/1e6).toString().replace(/\.0+$/,'')+'M'):('$'+Math.round(n/1e3)+'K')};
   var pkg=function(p){var s=p.subCategory||'';
     if(/3 MTHS SORA/i.test(s)) return '3M SORA'; if(/1 MTH SORA/i.test(s)) return '1M SORA';
     var m=s.match(/(\d)YRS? FIXED/i); if(m) return m[1]+'-year fixed';
-    if(/COMBO/i.test(s)) return 'Fixed and floating combo'; if(/FHR/i.test(s)) return 'FHR pegged'; return s.toLowerCase()};
+    if(/COMBO/i.test(s)) return 'Fixed + floating'; if(/FHR/i.test(s)) return 'FHR pegged'; return s.toLowerCase()};
+  var ps=[];
+  function render(loan){
+    var ok=ps.filter(function(p){return !(p.qualifyingMin>0) || p.qualifyingMin<loan});
+    var best={}; ok.forEach(function(p){ if(!best[p.lender]||p.year1Rate<best[p.lender].year1Rate) best[p.lender]=p; });
+    var rows=Object.keys(best).map(function(k){return best[k]}).sort(function(a,b){return a.year1Rate-b.year1Rate}).slice(0,6);
+    var tb=document.getElementById('rt-body');
+    tb.innerHTML=rows.length?rows.map(function(p){
+      var mn=esc(tidy(p.qualifying)||'Any');
+      return '<tr><td>'+esc(NAMES[p.lender]||p.lender)+'<small class="mn-m">From '+mn+'</small></td><td>'+esc(pkg(p))+'</td><td class="lk">'+esc(p.lockInYears?p.lockInYears+' years':'None')+'</td><td class="mn">'+mn+'</td><td class="r">'+pct(p.year1Rate)+'</td></tr>';
+    }).join(''):'<tr><td colspan="5">No listed package at this loan size. Send us your loan and we will check every bank.</td></tr>';
+  }
+  document.querySelectorAll('.seg button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});
+      if(ps.length) render(+b.dataset.loan);
+    });
+  });
   fetch('/rates.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){
     if(!d||!d.packages) return;
-    var ps=d.packages.filter(function(p){return isFinite(p.year1Rate)&&p.year1Rate>0});
-    var minOf=function(f){var b=null;ps.forEach(function(p){if(f(p)&&(!b||p.year1Rate<b.year1Rate))b=p});return b};
+    ps=d.packages.filter(function(p){return isFinite(p.year1Rate)&&p.year1Rate>0});
+    var plain=function(p){return !/\+|\bor\b|premier|priority|citigold/i.test(String(p.qualifying||'').replace(/^\s*>\s*/,''))};
+    var minOf=function(f){var b=null;ps.forEach(function(p){if(f(p)&&plain(p)&&(!b||p.year1Rate<b.year1Rate||(p.year1Rate===b.year1Rate&&(p.qualifyingMin||0)<(b.qualifyingMin||0))))b=p});return b};
     var v=minOf(function(p){return p.category==='Variable'}), fx=minOf(function(p){return p.category==='Fixed'});
-    if(v) document.getElementById('hs-sora').textContent=pct(v.year1Rate);
-    if(fx) document.getElementById('hs-fixed').textContent=pct(fx.year1Rate);
-    var best={}; ps.forEach(function(p){ if(!best[p.lender]||p.year1Rate<best[p.lender].year1Rate) best[p.lender]=p; });
-    var rows=Object.keys(best).map(function(k){return best[k]}).sort(function(a,b){return a.year1Rate-b.year1Rate}).slice(0,6);
-    document.getElementById('rt-body').innerHTML=rows.map(function(p){
-      return '<tr><td>'+esc(NAMES[p.lender]||p.lender)+'</td><td>'+esc(pkg(p))+'</td><td class="lk">'+esc(p.lockInYears?p.lockInYears+' years':'None')+'</td><td class="mn">'+esc(tidy(p.qualifying))+'</td><td class="r">'+pct(p.year1Rate)+'</td></tr>';
-    }).join('');
-    if(d.asOf) document.getElementById('rt-asof').textContent='packages as of '+d.asOf;
+    if(v){document.getElementById('hs-sora').textContent=pct(v.year1Rate); document.getElementById('hs-sora-min').textContent=v.qualifyingMin?('loans from '+money(v.qualifyingMin)):'any loan size';}
+    if(fx){document.getElementById('hs-fixed').textContent=pct(fx.year1Rate); document.getElementById('hs-fixed-min').textContent=fx.qualifyingMin?('loans from '+money(fx.qualifyingMin)):'any loan size';}
+    var on=document.querySelector('.seg button[aria-pressed="true"]'); render(on?+on.dataset.loan:800000);
   }).catch(function(){});
   fetch('/sora-feed.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(f){
     var v=f&&f.sora&&f.sora.compounded_3m_pct; if(v!=null) document.getElementById('hs-3m').textContent=pct(v);
@@ -2114,6 +2179,14 @@
       return '<a class="post" href="'+href+'"><div class="im">'+(img?'<img src="'+esc(img)+'" alt="'+esc(x.thumbnailAlt||'')+'" loading="lazy" width="800" height="500">':'')+'</div><small>'+esc(x.tag||'')+'</small><h3>'+esc(x.title)+'</h3><p>'+esc(x.excerpt||'')+'</p></a>';
     }).join('');
   }).catch(function(){});
+
+  // Hide the WhatsApp bubble where it would cover the calculator, the form or the footer
+  var wa=document.getElementById('wa-float');
+  if(wa&&'IntersectionObserver' in window){
+    var seen=new Set();
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?seen.add(e.target):seen.delete(e.target)}); wa.classList.toggle('away',seen.size>0);},{threshold:0.15});
+    ['hero','calculator','contact'].forEach(function(id){var el=document.getElementById(id); el&&io.observe(el)}); var f=document.querySelector('footer'); f&&io.observe(f);
+  }
 })();
 </script>
 
