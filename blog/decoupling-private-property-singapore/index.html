@@ -570,7 +570,7 @@
         <p>Enter your property value and holding year to estimate BSD on the half being sold, SSD if still inside the 4-year window, legal-fee range and the total decoupling cost. The output is indicative — the actual BSD depends on the exact consideration agreed and IRAS computation, and legal fees vary by firm.</p>
 
         <div class="dc-calc" style="background:rgba(255,255,255,.04);border:1px solid rgba(196,151,59,.22);border-radius:12px;padding:1.6rem 1.4rem;margin:1.5rem 0 2rem;">
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.2rem;">
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-bottom:1.2rem;">
                 <label style="display:flex;flex-direction:column;gap:.4rem;font-size:.82rem;color:rgba(232,227,218,.7);letter-spacing:.03em;">
                     Current property value (S$)
                     <input id="dc-value" type="number" inputmode="numeric" min="100000" step="50000" value="2000000" style="background:rgba(0,0,0,.35);border:1px solid rgba(196,151,59,.3);border-radius:6px;color:#faf7f2;padding:.65rem .8rem;font-size:1rem;font-family:inherit;">
@@ -580,7 +580,7 @@
                     <input id="dc-years" type="number" inputmode="numeric" min="0" max="40" step="1" value="5" style="background:rgba(0,0,0,.35);border:1px solid rgba(196,151,59,.3);border-radius:6px;color:#faf7f2;padding:.65rem .8rem;font-size:1rem;font-family:inherit;">
                 </label>
             </div>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.4rem;">
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-bottom:1.4rem;">
                 <label style="display:flex;flex-direction:column;gap:.4rem;font-size:.82rem;color:rgba(232,227,218,.7);letter-spacing:.03em;">
                     Buyer status (for ABSD comparison)
                     <select id="dc-status" style="background:rgba(0,0,0,.35);border:1px solid rgba(196,151,59,.3);border-radius:6px;color:#faf7f2;padding:.65rem .8rem;font-size:1rem;font-family:inherit;">
@@ -595,7 +595,7 @@
                 </label>
             </div>
 
-            <div id="dc-out" style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem 1.2rem;font-size:.92rem;line-height:1.55;color:rgba(232,227,218,.85);">
+            <div id="dc-out" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.6rem 1.2rem;font-size:.92rem;line-height:1.55;color:rgba(232,227,218,.85);">
                 <!-- populated by JS -->
             </div>
         </div>

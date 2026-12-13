@@ -939,6 +939,10 @@
     }
 
     function calc() {
+
+      // This page has no affordability form: the shared script's calculator has nothing to update.
+
+      if (!document.getElementById('r-max-loan')) return;
       const a1f = rawNum('a1-fixed');
       const a1v = rawNum('a1-var');
       const a1a = +(document.getElementById('a1-age')?.value) || 35;
