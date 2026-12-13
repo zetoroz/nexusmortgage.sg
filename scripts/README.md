@@ -197,3 +197,11 @@ no styling and renders as unformatted text.
 Output is 1344x768 `.png` + `.webp` in `blog/blog-images/`, matching every
 other blog image. Rendering needs `chrome-headless-shell`; override the path
 with `CHROME_BIN` if Playwright's copy moves.
+
+## Site chrome (Dec 2026 redesign)
+
+`apply-site-chrome.py` puts the new header, footer, `/site.css` and `/site.js` on every page
+except the homepage, `/lp/`, `/login/` and `/namecard/`. It is idempotent: run it after any
+script that writes a whole page from scratch (for example `build-renovation-loan.py`).
+New articles inherit the chrome from the template article; `new-article.py` refuses a template
+without it. The header and footer markup lives in `site_chrome_parts.py`.

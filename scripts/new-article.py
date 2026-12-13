@@ -151,6 +151,7 @@ h = h[:m.end()] + head_html + A.BODY + "\n\n  " + bio.group(0) + "\n\n" + h[end:
 # one. Fail loudly here rather than discover it months later.
 for needle, what in (
     ('id="wa-float"', "floating WhatsApp button"),
+    ("NX-CHROME:NAV", "Dec 2026 site header (run scripts/apply-site-chrome.py)"),
     (".blog-img", "in-article image CSS"),
 ):
     if needle not in h:
