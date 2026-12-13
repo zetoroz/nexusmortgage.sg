@@ -228,7 +228,7 @@
       "name": "What is the difference between fixed and SORA rates?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fixed rate home loans lock in an interest rate for 1–3 years, giving certainty on monthly payments. SORA-linked (floating) loans track the Singapore Overnight Rate Average — currently around 1.02% (3M Compounded SORA) — plus a bank spread. SORA packages often start lower but can rise. Nexus compares both to find the best fit for your situation."
+        "text": "Fixed rate home loans lock in an interest rate for 1–3 years, giving certainty on monthly payments. SORA-linked (floating) loans track SORA, the Singapore Overnight Rate Average published daily by MAS, plus a bank spread. Our live SORA page shows today's rate. SORA packages often start lower but can rise. Nexus compares both to find the best fit for your situation."
       }
     },
     {
@@ -236,7 +236,7 @@
       "name": "When should I refinance my home loan in Singapore?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The best time to refinance is when your lock-in period ends (typically 2–3 years after taking the loan). Switching just 0.3% lower on a S$800,000 loan saves roughly S$2,400 per year. Nexus provides a free refinance savings analysis — contact us to find out how much you can save."
+        "text": "The best time to refinance is when your lock-in period ends (typically 2–3 years after taking the loan). Switching just 0.3% lower on a S$800,000 loan saves roughly S$2,400 per year. Nexus provides a free refinance savings analysis: contact us to find out how much you can save."
       }
     },
     {
@@ -260,7 +260,7 @@
       "name": "How does credit card debt affect my home loan in Singapore?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Credit card balances reduce your borrowing power. Under MAS rules, lenders treat 5% of your total outstanding card balances — or S$50 per card, whichever is higher — as a monthly debt obligation in your TDSR. A S$30,000 outstanding balance subtracts S$1,500 per month of TDSR room, roughly S$300,000 of borrowing capacity at 30-year tenure. Paying down balances and consolidating cards before applying recovers that headroom."
+        "text": "Credit card balances reduce your borrowing power. Under MAS rules, lenders treat 5% of your total outstanding card balances, or S$50 per card if higher, as a monthly debt obligation in your TDSR. A S$30,000 outstanding balance subtracts S$1,500 per month of TDSR room, roughly S$300,000 of borrowing capacity at 30-year tenure. Paying down balances and consolidating cards before applying recovers that headroom."
       }
     },
     {
@@ -430,6 +430,12 @@
     .steps h3{font:500 1.1rem/1.3 var(--sans);margin-bottom:4px}
     .steps p{color:var(--muted);font-size:15.5px}
 
+    /* testimonials */
+    .tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:48px}
+    .tq{background:#fff;padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:22px}
+    .tq blockquote{font:400 1.3rem/1.3 var(--serif);color:var(--ink)}
+    .tq figcaption{font-size:14px;color:var(--muted)}
+    .tq figcaption b{display:block;color:var(--ink);font-weight:500;margin-bottom:2px}
     /* calculator (kept markup) */
     #calculator{background:var(--navy-900);color:#fff;padding:112px 0;min-height:100vh}
     #calculator .max-w-7xl{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
@@ -544,6 +550,7 @@
       #mob-menu .btn{margin-top:28px;width:100%}
       .split,.split.even{grid-template-columns:1fr;gap:48px}
       .posts{grid-template-columns:1fr 1fr}
+      .tgrid{grid-template-columns:1fr 1fr}
       .posts .post:nth-child(3){display:none}
       .fgrid{grid-template-columns:1fr 1fr}
     }
@@ -569,6 +576,8 @@
       .rt .r{font-size:1.6rem}
       .cmp{padding:24px 20px}
       .posts{grid-template-columns:1fr}
+      .tgrid{grid-template-columns:1fr}
+      .tq{padding:24px 20px}
       .posts .post:nth-child(n+2){display:none}
       .frow{grid-template-columns:1fr}
       #lead-form{padding:24px 20px}
@@ -762,6 +771,27 @@
           <li><div><h3>You choose, we file</h3><p>We handle the application, the paperwork and the bank. The bank pays our referral fee, so you pay nothing.</p></div></li>
         </ol>
         <div class="acts" style="margin-top:32px"><a class="btn btn-p" href="#contact">Start my comparison</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="clients" class="sec on-paper">
+    <div class="wrap">
+      <div class="head-row">
+        <div>
+          <h2>What clients say about Nexus</h2>
+          <p class="lead" style="margin-top:18px">Over 10 years in Singapore mortgages and more than 500 loans placed, for first-time buyers, upgraders, investors and the self-employed.</p>
+        </div>
+      </div>
+      <div class="tgrid">
+          <figure class="tq"><blockquote>“Saved us S$180 a month on our HDB loan. The comparison was eye-opening: we had no idea we were overpaying.”</blockquote><figcaption><b>Wei Ling T.</b>Bukit Timah · Refinancing</figcaption></figure>
+          <figure class="tq"><blockquote>“First-time buyer, overwhelmed by the options. Nexus made it simple and got us approved in days.”</blockquote><figcaption><b>Arjun S.</b>Jurong East · New purchase</figcaption></figure>
+          <figure class="tq"><blockquote>“Complex self-employed profile and foreign income. They found a lender that others couldn't. Absolutely worth it.”</blockquote><figcaption><b>Michelle C.</b>CBD · Complex profile</figcaption></figure>
+          <figure class="tq"><blockquote>“Dan compared 8 banks and found me a rate I didn't know existed. Saved over S$22,000 in total interest.”</blockquote><figcaption><b>James T.</b>Clementi · HDB refinancing</figcaption></figure>
+          <figure class="tq"><blockquote>“As a PR buying my first private property, I had no idea where to start. They walked me through every step from ABSD to lock-in periods.”</blockquote><figcaption><b>Sarah L.</b>Bishan · Private condo</figcaption></figure>
+          <figure class="tq"><blockquote>“Upgrading from HDB to condo with two incomes and a car loan made TDSR tricky. They solved it seamlessly.”</blockquote><figcaption><b>Kevin &amp; Diana W.</b>Tampines · HDB upgrade</figcaption></figure>
+          <figure class="tq"><blockquote>“Needed to unlock equity from my condo for a business move. They secured a 1.65% cash-out package, better than I found anywhere.”</blockquote><figcaption><b>Raymond H.</b>Orchard · Cash-out</figcaption></figure>
+          <figure class="tq"><blockquote>“They ran my TDSR numbers before I placed the OTP. Saved me from overcommitting. The free check is genuinely useful.”</blockquote><figcaption><b>Priya N.</b>Toa Payoh · Affordability check</figcaption></figure>
       </div>
     </div>
   </section>
@@ -1152,7 +1182,7 @@
             <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="faq-a">
-            <p>Fixed rate home loans lock in an interest rate for 1–3 years, giving certainty on monthly payments. SORA-linked (floating) loans track the Singapore Overnight Rate Average — currently around 1.02% (3M Compounded SORA) — plus a bank spread. SORA packages often start lower but can rise. Nexus compares both to find the best fit for your situation.</p>
+            <p>Fixed rate home loans lock in an interest rate for 1–3 years, giving certainty on monthly payments. SORA-linked (floating) loans track SORA, the Singapore Overnight Rate Average published daily by MAS, plus a bank spread. Our live SORA page shows today's rate. SORA packages often start lower but can rise. Nexus compares both to find the best fit for your situation.</p>
           </div>
         </div>
 
@@ -1162,7 +1192,7 @@
             <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="faq-a">
-            <p>The best time to refinance is when your lock-in period ends (typically 2–3 years after taking the loan). Switching just 0.3% lower on a S$800,000 loan saves roughly S$2,400 per year. Nexus provides a free refinance savings analysis — contact us to find out how much you can save.</p>
+            <p>The best time to refinance is when your lock-in period ends (typically 2–3 years after taking the loan). Switching just 0.3% lower on a S$800,000 loan saves roughly S$2,400 per year. Nexus provides a free refinance savings analysis: contact us to find out how much you can save.</p>
           </div>
         </div>
 
@@ -1192,7 +1222,7 @@
             <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="faq-a">
-            <p>Credit card balances quietly cut your borrowing power. Under MAS rules, lenders treat <strong>5% of your total outstanding card balances</strong> — or <strong>S$50 per card</strong>, whichever is higher — as a monthly debt obligation in your TDSR. A S$30,000 balance silently subtracts S$1,500/month of TDSR room, roughly S$300k of borrowing capacity at 30-year tenure. Pay down balances and consolidate cards before applying — try our <a href="/affordability/" style="color:var(--gold-400);text-decoration:underline;">Home Loan Calculator</a> with your real card numbers to see the impact.</p>
+            <p>Credit card balances quietly cut your borrowing power. Under MAS rules, lenders treat <strong>5% of your total outstanding card balances</strong>, or <strong>S$50 per card</strong> if higher, as a monthly debt obligation in your TDSR. A S$30,000 balance silently subtracts S$1,500/month of TDSR room, roughly S$300k of borrowing capacity at 30-year tenure. Pay down balances and consolidate cards before applying. Try our <a href="/affordability/" style="text-decoration:underline;">Home Loan Calculator</a> with your real card numbers to see the impact.</p>
           </div>
         </div>
 
