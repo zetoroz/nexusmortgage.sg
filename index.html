@@ -354,10 +354,11 @@
     #mob-menu{display:none}
 
     /* hero */
-    #hero{position:relative;min-height:calc(100vh - var(--tick-h));min-height:calc(100svh - var(--tick-h));color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:var(--navy-900);overflow:hidden}
+    #hero{position:relative;min-height:min(calc(100vh - var(--tick-h)),900px);min-height:min(calc(100svh - var(--tick-h)),900px);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:var(--navy-900);overflow:hidden}
     #hero picture,#hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
     #hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,27,51,.94) 0%,rgba(14,27,51,.80) 42%,rgba(14,27,51,.18) 100%)}
-    #hero>.inner{position:relative;z-index:2;padding-top:var(--nav-h)}
+    #hero>.inner{position:relative;z-index:2;padding-top:var(--nav-h);flex:1;display:flex;flex-direction:column}
+    #hero>.inner>.wrap{flex:1;display:flex;align-items:center;width:100%}
     .hero-copy{max-width:640px;padding:28px 0 40px}
     .hero-copy h1{font:400 clamp(2.6rem,5.2vw,4.7rem)/1 var(--serif);letter-spacing:-.016em;text-wrap:balance}
     .hero-copy p{font-size:1.15rem;color:#D3D9E4;margin:22px 0 32px;max-width:31em}
@@ -408,6 +409,7 @@
     .rt th{font-weight:500;color:#97A2B6;font-size:13px;text-align:left;padding:0 0 14px;border-bottom:1px solid rgba(255,255,255,.18)}
     .rt td{padding:18px 16px 18px 0;border-bottom:1px solid rgba(255,255,255,.1);color:#DCE1EA;vertical-align:baseline}
     .rt td:first-child{color:#fff;font-weight:500}
+    .rt td.r{padding-right:0}
     .rt .lk{white-space:nowrap}
     .rt .r{font:400 2rem/1 var(--serif);color:var(--gold-300);text-align:right;font-variant-numeric:tabular-nums}
     .rt th.r{font:500 13px var(--sans);color:#97A2B6}
@@ -1989,35 +1991,7 @@
 
     // ===== SCROLL PROGRESS BAR =====
 
-    // ===== NAV ACTIVE STATE =====
-    const navLinks = {
-      '#services': document.querySelector('a[href="#services"]'),
-      '#calculator': document.querySelector('a[href="#calculator"]'),
-      '#banks': document.querySelector('a[href="#banks"]'),
-      '#why': document.querySelector('a[href="#why"]'),
-      '#contact': document.querySelector('a[href="#contact"]')
-    };
 
-    const navActiveObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = '#' + entry.target.id;
-          Object.keys(navLinks).forEach(key => {
-            if (navLinks[key]) {
-              if (key === id) {
-                navLinks[key].style.color = 'var(--gold-400)';
-              } else {
-                navLinks[key].style.color = 'rgba(250, 247, 242, .7)';
-              }
-            }
-          });
-        }
-      });
-    }, { threshold: 0.3 });
-
-    document.querySelectorAll('#services, #calculator, #banks, #why, #contact').forEach(section => {
-      if (section) navActiveObserver.observe(section);
-    });
 
     // ===== TOOLS DROPDOWN =====
     (function () {
