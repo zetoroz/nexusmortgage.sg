@@ -62,7 +62,7 @@ body.nx-on{padding-top:var(--nx-h)}
 @media (max-width:720px){#nx-footer .nx-fgrid{grid-template-columns:1fr;gap:36px;padding:64px 0 40px}#nx-footer .nx-fbase{flex-direction:column}}
 
 /* ---------- WhatsApp bubble ---------- */
-#wa-float{position:fixed!important;right:22px!important;bottom:22px!important;z-index:900!important;width:56px!important;height:56px!important;border-radius:50%!important;background:#1FAF55!important;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)!important;transition:transform .25s,opacity .25s!important}
+#wa-float{display:flex!important;align-items:center!important;justify-content:center!important;position:fixed!important;right:22px!important;bottom:22px!important;z-index:900!important;width:56px!important;height:56px!important;border-radius:50%!important;background:#1FAF55!important;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)!important;transition:transform .25s,opacity .25s!important}
 #wa-float.away{opacity:0;transform:translateY(12px);pointer-events:none}
 
 /* ---------- reskin of the older page styles: flat gold, square corners ---------- */

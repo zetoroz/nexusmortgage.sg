@@ -175,217 +175,122 @@
   <link rel="stylesheet" href="/styles.min.css">
 
   <style>
-    :root {
-      --navy-950: #060E1F; --navy-900: #0B1C3A; --navy-800: #122244;
-      --gold-500: #C4973B; --gold-400: #E8C97A; --gold-300: #F0D98A;
-      --cream-100: #FAF7F2; --cream-200: #F5F0E6;
+    /* Contact page, Dec 2026 redesign (direction C: navy and gold, flat). Chrome comes from /site.css. */
+    :root{--navy-950:#081227;--navy-900:#0E1B33;--navy-800:#16264A;--gold-500:#C4973B;--gold-400:#D9B46A;--gold-300:#E8CB8E;--gold-ink:#86621F;
+      --paper:#F6F3EC;--ink:#0E1B33;--muted:#545C6B;--line:#E2DDD0;--serif:'Instrument Serif',Georgia,serif;--sans:'Instrument Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--pad:40px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+    body{margin:0;font:400 17px/1.6 var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+    a{color:inherit}
+    :focus-visible{outline:2px solid var(--gold-400);outline-offset:3px}
+    .wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+    h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;margin:0;text-wrap:balance}
+    h1 em,h2 em{font-style:italic;color:var(--gold-400)}
+    p{margin:0;text-wrap:pretty}
+    .lead{font-size:1.15rem;color:var(--muted);max-width:34em}
+    .tlink{color:var(--ink);font-weight:500;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;transition:background-size .25s}
+    .tlink:hover{background-size:0 1px}
+
+    /* hero */
+    .c-hero{background:var(--navy-900);color:#fff;padding:calc(var(--nx-h,76px) + 56px) 0 0}
+    .crumbs{font-size:14px;color:#97A2B6;margin-bottom:28px}
+    .crumbs a{color:#C3CAD7;text-decoration:none}.crumbs a:hover{color:#fff;text-decoration:underline}
+    .crumbs span{margin:0 8px}
+    .c-hero h1{font-size:clamp(3rem,6vw,5.2rem);line-height:1}
+    .c-hero .lead{color:#C3CAD7;margin-top:24px}
+    .channels{display:grid;grid-template-columns:repeat(4,1fr);margin-top:64px;border-top:1px solid rgba(255,255,255,.16)}
+    .channels a{display:block;padding:28px 28px 40px 0;text-decoration:none;color:#fff;border-right:1px solid rgba(255,255,255,.1);transition:background-color .2s}
+    .channels a+a{padding-left:28px}
+    .channels a:last-child{border-right:0}
+    .channels a:hover{background:rgba(255,255,255,.03)}
+    .channels dt{font-size:14px;color:#97A2B6}
+    .channels dd{margin:8px 0 10px;font:400 1.75rem/1.15 var(--serif);color:#fff;overflow-wrap:anywhere}
+    .channels a:hover dd{color:var(--gold-300)}
+    .channels small{display:block;font-size:14px;line-height:1.5;color:#AEB7C8}
+
+    /* form */
+    .c-form{padding:112px 0}
+    .split{display:grid;grid-template-columns:5fr 6fr;gap:80px;align-items:start}
+    .c-form h2{font-size:clamp(2.4rem,4.4vw,3.4rem);line-height:1.05}
+    .c-form .lead{margin:22px 0 40px}
+    .facts{border-top:1px solid var(--ink);margin:0}
+    .facts>div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+    .facts dt{font-size:14px;color:var(--muted);padding-top:3px}
+    .facts dd{margin:0}
+    .facts dd b{display:block;font:400 1.35rem/1.25 var(--serif);color:var(--ink)}
+    .facts dd b a{text-decoration:none}.facts dd b a:hover{text-decoration:underline;text-underline-offset:4px}
+    .facts dd span{display:block;font-size:15px;color:var(--muted);margin-top:4px}
+    .map{margin-top:32px;aspect-ratio:16/10;border:1px solid var(--line);background:#E9E5DA;overflow:hidden}
+    .map iframe{width:100%;height:100%;border:0;display:block}
+
+    .form{background:#fff;border:1px solid var(--line);padding:40px}
+    .form h3{font:400 1.9rem/1.1 var(--serif);margin-bottom:6px}
+    .form .note{color:var(--muted);font-size:15px;margin-bottom:28px}
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .fld{margin-bottom:18px}
+    .fld label{display:block;font-size:14px;font-weight:500;margin-bottom:6px}
+    .fld label i{font-style:normal;color:var(--gold-ink)}
+    .fld input,.fld select,.fld textarea{width:100%;min-height:48px;padding:12px 14px;border:1px solid #CFC8B8;border-radius:2px;background:#fff;color:var(--ink);font:400 16px var(--sans);transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none}
+    .fld select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%230E1B33' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:38px}
+    .fld textarea{min-height:110px;resize:vertical}
+    .fld input::placeholder,.fld textarea::placeholder{color:#8A8F99}
+    .fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(217,180,106,.35)}
+    .fld input:user-invalid{border-color:#B4533C}
+    .fld small{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+    .consent{font-size:13px;color:var(--muted);margin:6px 0 20px}
+    .acts{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:2px;font:500 15px/1 var(--sans);text-decoration:none;cursor:pointer;border:1px solid var(--ink);background:transparent;color:var(--ink);transition:transform .18s,background-color .2s,border-color .2s}
+    .btn:hover{transform:translateY(-1px)}.btn:active{transform:translateY(1px) scale(.985)}
+    .btn-p{background:var(--gold-400);border-color:var(--gold-400);color:var(--navy-900)}
+    .btn-p:hover{background:var(--gold-300);border-color:var(--gold-300)}
+    .btn:disabled{opacity:.6;cursor:wait;transform:none}
+    #submit-spinner{display:none;width:14px;height:14px;border:2px solid rgba(14,27,51,.3);border-top-color:var(--navy-900);border-radius:50%;animation:spin .7s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    #form-error{display:none;margin-bottom:16px;padding:12px 14px;border:1px solid #D9A08F;background:#FBF1EE;color:#7A2E1D;font-size:14px}
+    #thankyou{display:none;padding:8px 0}
+    #thankyou h3{margin-bottom:10px}
+    #thankyou p{color:var(--muted)}
+
+    /* faq */
+    .c-faq{background:#fff;padding:112px 0}
+    .c-faq h2{font-size:clamp(2.4rem,4.4vw,3.4rem);line-height:1.05}
+    .c-faq .lead{margin-top:20px}
+    .faqs{border-top:1px solid var(--ink)}
+    .faqs details{border-bottom:1px solid var(--line)}
+    .faqs summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;padding:22px 0;font-weight:500;font-size:17px}
+    .faqs summary::-webkit-details-marker{display:none}
+    .faqs summary::after{content:"";flex-shrink:0;width:10px;height:10px;margin-top:7px;border-right:1.5px solid var(--gold-500);border-bottom:1.5px solid var(--gold-500);transform:rotate(45deg);transition:transform .25s}
+    .faqs details[open] summary::after{transform:rotate(-135deg)}
+    .faqs summary:hover{color:var(--gold-ink)}
+    .faqs details p{color:var(--muted);padding:0 40px 24px 0;max-width:42em}
+
+    @media (max-width:1080px){
+      .channels{grid-template-columns:1fr 1fr}
+      .channels a:nth-child(2){border-right:0}
+      .channels a:nth-child(3){padding-left:0}
+      .channels a:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}
+      .c-faq .split{grid-template-columns:1fr;gap:40px}
+      .c-form .split{display:flex;flex-direction:column;gap:0}
+      .info-col{display:contents}
+      .c-form .lead{margin-bottom:32px}
+      .form-col{order:1;margin-bottom:48px}
+      .facts{order:2}.map{order:3}
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; font-family: 'DM Sans', system-ui, -apple-system, sans-serif; background: var(--cream-100); color: var(--navy-900); -webkit-font-smoothing: antialiased; line-height: 1.6; }
-
-    .skip-link { position: absolute; left: -9999px; top: 0; background: var(--navy-900); color: var(--gold-400); padding: .75rem 1.25rem; z-index: 1000; text-decoration: none; }
-    .skip-link:focus { left: 1rem; top: 1rem; }
-
-    body::after {
-      content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 9998;
-      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
-      opacity: 0.4;
-    }
-
-    #navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(11,28,58,.92); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(196,151,59,.12); padding: .9rem 0; }
-    .nav-link { color: rgba(250,247,242,.7); font-size: .8rem; letter-spacing: .04em; font-weight: 500; text-decoration: none; transition: color .25s; }
-    .nav-link:hover, .nav-link:focus-visible { color: var(--gold-400); outline: none; }
-    .nav-link:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
-    .tools-dd-item { display: block; padding: .6rem 1rem; color: rgba(250,247,242,.7); font-size: .8rem; font-weight: 500; letter-spacing: .05em; text-decoration: none; border-radius: 6px; transition: background .2s, color .2s; }
-    .tools-dd-item:hover { background: rgba(196,151,59,.12); color: var(--gold-400); }
-    .tools-dd-item:focus-visible { outline: 2px solid var(--gold-400); outline-offset: 2px; }
-
-    #mob-menu { display: none; background: rgba(11,28,58,.97); backdrop-filter: blur(14px); }
-    #mob-menu.open { display: block; }
-
-    /* mobile: btn-gold's display:inline-flex overrode Tailwind `hidden`, leaving the nav CTA a clipped sliver. */
-    @media (max-width: 1023px) { a.btn-gold.hidden { display: none !important; } }
-    .btn-gold { background: var(--gold-500); color: var(--navy-950); font-weight: 700; font-size: .8rem; padding: .8rem 1.5rem; border-radius: 7px; text-decoration: none; display: inline-flex; align-items: center; gap: .5rem; transition: transform .2s, box-shadow .25s, background .25s; min-height: 44px; cursor: pointer; border: none; font-family: 'DM Sans', sans-serif; }
-    .btn-gold:hover { background: var(--gold-400); transform: translateY(-1px); box-shadow: 0 12px 28px rgba(196,151,59,.3); }
-    .btn-gold:focus-visible { outline: 2px solid var(--gold-400); outline-offset: 3px; }
-    .btn-ghost { background: transparent; color: var(--gold-400); border: 1px solid rgba(196,151,59,.4); font-weight: 600; font-size: .8rem; padding: .8rem 1.5rem; border-radius: 7px; text-decoration: none; display: inline-flex; align-items: center; gap: .5rem; transition: background .25s, border-color .25s, color .25s; min-height: 44px; }
-    .btn-ghost:hover { background: rgba(196,151,59,.08); border-color: var(--gold-400); color: var(--gold-300); }
-
-    #wa-float { position: fixed; bottom: 1.5rem; right: 1.5rem; width: 52px; height: 52px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 28px rgba(37,211,102,.36); z-index: 998; transition: transform .25s; }
-    #wa-float:hover { transform: scale(1.07); }
-    #wa-float:focus-visible { outline: 3px solid var(--gold-400); outline-offset: 3px; }
-    #prog { position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(90deg, var(--gold-500), var(--gold-400)); z-index: 999; width: 0%; transition: width .1s linear; }
-
-    .page-hero {
-      background:
-        radial-gradient(ellipse at 50% 0%, rgba(196,151,59,.18), transparent 60%),
-        radial-gradient(ellipse at 90% 50%, rgba(196,151,59,.06), transparent 50%),
-        var(--navy-950);
-      color: var(--cream-100); padding: 9rem 0 4rem; position: relative; overflow: hidden;
-    }
-    .page-hero::after { content: ''; position: absolute; inset: 0; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.769 0 0 0 0 0.592 0 0 0 0 0.231 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='100' height='100' filter='url(%23n)'/%3E%3C/svg%3E"); pointer-events: none; opacity: .5; }
-    .page-hero > * { position: relative; z-index: 1; }
-    .breadcrumb { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(250, 247, 242, .55); display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
-    .breadcrumb a { color: rgba(250,247,242,.6); text-decoration: none; transition: color .2s; }
-    .breadcrumb a:hover, .breadcrumb a:focus-visible { color: var(--gold-400); }
-    .breadcrumb-sep { color: rgba(196,151,59,.4); }
-
-    h1.page-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 400; letter-spacing: -.02em; line-height: 1.05; margin: 1rem 0 1.25rem; }
-    h1.page-title em { font-style: italic; color: var(--gold-400); }
-    .lede { font-size: 1.0625rem; line-height: 1.75; color: rgba(250,247,242,.72); max-width: 640px; }
-
-    .content-section { padding: 4.5rem 0; }
-    .content-section.dark { background: var(--navy-950); color: var(--cream-100); }
-    .content-section.cream { background: var(--cream-100); }
-    .content-section.cream-200 { background: var(--cream-200); }
-
-    .sec-tag { font-size: .68rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--gold-500); border: 1px solid rgba(196,151,59,.3); padding: .35rem .75rem; border-radius: 100px; display: inline-block; }
-    .sec-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2rem, 4.5vw, 3rem); font-weight: 400; letter-spacing: -.015em; line-height: 1.1; margin: .9rem 0 1rem; }
-    .sec-title em { font-style: italic; color: var(--gold-500); }
-    .content-section.dark .sec-title em { color: var(--gold-400); }
-
-    .container-narrow { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
-
-    /* Channel cards */
-    .channels {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem; margin-top: 2rem;
-    }
-    .channel-card {
-      background: rgba(255,255,255,.04); border: 1px solid rgba(196,151,59,.22);
-      border-radius: 14px; padding: 1.5rem 1.4rem;
-      backdrop-filter: blur(8px);
-      transition: transform .3s cubic-bezier(.25,.8,.25,1), border-color .3s, background .3s;
-      text-decoration: none; color: inherit;
-      display: flex; flex-direction: column; gap: .25rem;
-    }
-    .channel-card:hover { transform: translateY(-3px); border-color: rgba(196,151,59,.55); background: rgba(196,151,59,.06); }
-    .channel-card:focus-visible { outline: 2px solid var(--gold-400); outline-offset: 3px; }
-    .channel-icon {
-      width: 38px; height: 38px; border-radius: 10px;
-      background: linear-gradient(135deg, rgba(196,151,59,.18), rgba(196,151,59,.06));
-      border: 1px solid rgba(196,151,59,.3);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--gold-400); margin-bottom: .65rem;
-    }
-    .channel-lbl { font-size: .65rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(250,247,242,.5); font-weight: 600; }
-    .channel-val { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 500; color: var(--gold-300); margin-top: .15rem; line-height: 1.2; }
-    .channel-sub { font-size: .82rem; color: rgba(250,247,242,.55); margin-top: .25rem; line-height: 1.5; }
-
-    /* Form */
-    .form-shell {
-      background: white; border: 1px solid rgba(196,151,59,.18);
-      border-radius: 18px; padding: 2.5rem;
-      box-shadow: 0 30px 80px rgba(11,28,58,.08), 0 4px 16px rgba(196,151,59,.06);
-    }
-    @media (max-width: 640px) { .form-shell { padding: 1.5rem; border-radius: 14px; } }
-
-    .field-label { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: rgba(11,28,58,.6); display: block; margin-bottom: .45rem; }
-    .field-input, .field-select, .field-textarea {
-      width: 100%; background: var(--cream-200);
-      border: 1px solid rgba(11,28,58,.08); border-radius: 8px;
-      padding: .8rem 1rem; font-family: 'DM Sans', sans-serif; font-size: 1rem;
-      color: var(--navy-900); transition: border-color .2s, background .2s, box-shadow .2s;
-      min-height: 44px;
-    }
-    .field-textarea { min-height: 120px; resize: vertical; line-height: 1.55; }
-    .field-input:focus, .field-select:focus, .field-textarea:focus {
-      outline: none; border-color: var(--gold-500); background: white;
-      box-shadow: 0 0 0 3px rgba(196,151,59,.15);
-    }
-    .field-helper { font-size: .72rem; color: rgba(11,28,58,.45); margin-top: .35rem; line-height: 1.5; }
-    .field-select {
-      appearance: none;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23C4973B' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
-      background-repeat: no-repeat; background-position: right 1rem center;
-      background-color: var(--cream-200);
-    }
-    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-    @media (max-width: 640px) { .field-row { grid-template-columns: 1fr; } }
-    .field-group { margin-bottom: 1.1rem; }
-
-    .check-row { display: flex; align-items: flex-start; gap: .65rem; margin-top: .6rem; }
-    .check-row input { margin-top: 4px; accent-color: var(--gold-500); }
-    .check-row label { font-size: .82rem; color: rgba(11,28,58,.62); line-height: 1.55; }
-
-    @keyframes spin { to { transform: rotate(360deg); } }
-    #submit-btn:disabled { opacity: .65; cursor: not-allowed; transform: none; }
-
-    /* Office card */
-    .office-info {
-      background: var(--cream-200); border: 1px solid rgba(196,151,59,.18);
-      border-radius: 18px; padding: 2rem; height: 100%;
-    }
-    .office-row { display: flex; gap: 1rem; align-items: flex-start; padding: 1rem 0; border-bottom: 1px solid rgba(196,151,59,.12); }
-    .office-row:last-child { border-bottom: none; }
-    .office-row:first-of-type { padding-top: 0; }
-    .office-icon-wrap {
-      flex-shrink: 0; width: 38px; height: 38px; border-radius: 10px;
-      background: white; border: 1px solid rgba(196,151,59,.22);
-      display: flex; align-items: center; justify-content: center;
-      color: var(--gold-500);
-    }
-    .office-row .lbl { font-size: .65rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(11,28,58,.5); font-weight: 600; }
-    .office-row .val { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 500; color: var(--navy-900); margin-top: .15rem; line-height: 1.3; }
-    .office-row .sub { font-size: .85rem; color: rgba(11,28,58,.6); margin-top: .25rem; line-height: 1.55; }
-    .office-row a { color: var(--navy-900); text-decoration: none; transition: color .2s; }
-    .office-row a:hover, .office-row a:focus-visible { color: var(--gold-500); }
-
-    /* Map */
-    .map-wrap {
-      margin-top: 1.5rem; border-radius: 14px; overflow: hidden;
-      border: 1px solid rgba(196,151,59,.18);
-      aspect-ratio: 16 / 10;
-      background: var(--cream-200);
-      position: relative;
-    }
-    .map-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
-
-    .two-col-form {
-      display: grid; grid-template-columns: 1.15fr 1fr; align-items: start;
-      gap: 2rem; margin-top: 2.5rem;
-    }
-    @media (max-width: 900px) { .two-col-form { grid-template-columns: 1fr; gap: 1.5rem; } }
-
-    /* FAQ */
-    details.faq {
-      background: white; border: 1px solid rgba(196,151,59,.14);
-      border-radius: 12px; padding: 1rem 1.25rem;
-      margin-bottom: .65rem;
-      transition: border-color .2s, box-shadow .2s;
-    }
-    details.faq[open] { border-color: rgba(196,151,59,.35); box-shadow: 0 8px 24px rgba(11,28,58,.04); }
-    details.faq summary {
-      cursor: pointer; font-family: 'Cormorant Garamond', serif;
-      font-size: 1.15rem; font-weight: 600; color: var(--navy-900);
-      list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
-    }
-    details.faq summary::-webkit-details-marker { display: none; }
-    details.faq summary::after {
-      content: '+'; font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 400;
-      color: var(--gold-500); transition: transform .25s; line-height: 1; flex-shrink: 0;
-    }
-    details.faq[open] summary::after { transform: rotate(45deg); }
-    details.faq p { font-size: .92rem; line-height: 1.75; color: rgba(11,28,58,.7); margin: .85rem 0 .25rem; }
-
-    /* Footer */
-    footer { background: #060E1F; border-top: 1px solid rgba(196,151,59,.14); }
-    .footer-link { color: rgba(250, 247, 242, .55); font-size: .85rem; text-decoration: none; transition: color .2s; }
-    .footer-link:hover, .footer-link:focus-visible { color: var(--gold-400); }
-    .footer-icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: rgba(255,255,255,.04); color: var(--gold-400); margin-top: 1rem; transition: background .2s, transform .2s; }
-    .footer-icon-btn:hover { background: rgba(196,151,59,.18); transform: translateY(-2px); }
-    .gold-line { height: 1px; width: 100%; background: linear-gradient(90deg, transparent, var(--gold-500), transparent); }
-
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s cubic-bezier(.25,.8,.25,1), transform .7s cubic-bezier(.25,.8,.25,1); }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-    .reveal-delay-1 { transition-delay: .08s; }
-    .reveal-delay-2 { transition-delay: .16s; }
-    .reveal-delay-3 { transition-delay: .24s; }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
-      .reveal { opacity: 1; transform: none; }
+    @media (max-width:720px){
+      :root{--pad:20px}
+      body{font-size:16px}
+      .c-hero{padding-top:calc(var(--nx-h,64px) + 32px)}
+      .channels{grid-template-columns:1fr;margin-top:44px}
+      .channels a,.channels a+a{padding:22px 0;border-right:0;border-top:1px solid rgba(255,255,255,.1)}
+      .channels a:first-child{border-top:0}
+      .channels dd{font-size:1.5rem}
+      .c-form,.c-faq{padding:80px 0}
+      .form{padding:28px 20px;margin:0 calc(var(--pad) * -1);border-left:0;border-right:0}
+      .row{grid-template-columns:1fr;gap:0}
+      .facts>div{grid-template-columns:1fr;gap:4px}
+      .btn{width:100%}
+      .faqs details p{padding-right:0}
     }
   </style>
 <link rel="stylesheet" href="/nav.min.css">
@@ -426,262 +331,95 @@
 </header>
 <span id="nx-content"></span>
 <!-- /NX-CHROME:NAV -->
-
-  <a href="#main" class="skip-link">Skip to main content</a>
-  <div id="prog"></div>
-
   <a id="wa-float" href="https://wa.me/6587520859?text=Hi%2C+I%27d+like+a+free+mortgage+consultation." target="_blank" rel="noopener" aria-label="WhatsApp Nexus Mortgage">
     <svg width="26" height="26" viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
   </a>
 
-  
-
   <main id="main">
-    <!-- HERO -->
-    <section class="page-hero">
-      <div class="container-narrow">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="/">Home</a>
-          <span class="breadcrumb-sep" aria-hidden="true">/</span>
-          <span aria-current="page">Contact</span>
-        </nav>
-        <h1 class="page-title">Talk to <em>Nexus.</em></h1>
-        <p class="lede">
-          The fastest answer is on WhatsApp — usually within the same business hour. Prefer email or
-          a structured form? Use the message panel below. Walk-ins by appointment only.
-        </p>
-
-        <!-- Channel cards -->
-        <div class="channels">
-          <a class="channel-card" href="https://wa.me/6587520859?text=Hi%2C+I%27d+like+a+free+mortgage+consultation." target="_blank" rel="noopener" aria-label="WhatsApp Nexus Mortgage">
-            <div class="channel-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            </div>
-            <span class="channel-lbl">WhatsApp</span>
-            <span class="channel-val">+65 8752 0859</span>
-            <span class="channel-sub">Fastest reply, usually within the hour during business hours.</span>
-          </a>
-
-          <a class="channel-card" href="tel:+6587520859" aria-label="Call Nexus Mortgage">
-            <div class="channel-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.5 2.18 2 2 0 012.5 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l.87-.87a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
-              </svg>
-            </div>
-            <span class="channel-lbl">Phone</span>
-            <span class="channel-val">+65 8752 0859</span>
-            <span class="channel-sub">Mon–Sat, 9am–7pm SGT. After hours, leave a voicemail.</span>
-          </a>
-
-          <a class="channel-card" href="mailto:danler@nexusmortgage.sg?subject=Mortgage%20enquiry%20via%20nexusmortgage.sg" aria-label="Email Nexus Mortgage">
-            <div class="channel-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
-              </svg>
-            </div>
-            <span class="channel-lbl">Email</span>
-            <span class="channel-val" style="word-break:break-all;">danler@nexusmortgage.sg</span>
-            <span class="channel-sub">Best for detailed enquiries with documents — we reply within 1 business day.</span>
-          </a>
-
-          <a class="channel-card" href="https://www.google.com/maps/search/?api=1&query=190+Woodlands+Industrial+Park+E5+%2303-08+Singapore+757516" target="_blank" rel="noopener" aria-label="Open Nexus Mortgage office on Google Maps">
-            <div class="channel-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
-              </svg>
-            </div>
-            <span class="channel-lbl">Office</span>
-            <span class="channel-val">Woodlands Bizhub</span>
-            <span class="channel-sub">190 Woodlands Industrial Park E5 #03-08, Singapore 757516. By appointment only.</span>
-          </a>
-        </div>
+    <section class="c-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page" style="margin:0">Contact</span></nav>
+        <h1>Talk to <em>Nexus.</em></h1>
+        <p class="lead">The fastest answer is on WhatsApp, usually within the same business hour. Prefer email or a form? Use the panel below. Walk-ins by appointment only.</p>
+        <dl class="channels">
+          <a href="https://wa.me/6587520859?text=Hi%2C+I%27d+like+a+free+mortgage+consultation." target="_blank" rel="noopener"><dt>WhatsApp</dt><dd>+65 8752 0859</dd><small>Fastest reply, usually within the hour during business hours.</small></a>
+          <a href="tel:+6587520859"><dt>Phone</dt><dd>+65 8752 0859</dd><small>Monday to Saturday, 9am to 7pm. After hours, leave a voicemail.</small></a>
+          <a href="mailto:danler@nexusmortgage.sg?subject=Mortgage%20enquiry%20via%20nexusmortgage.sg"><dt>Email</dt><dd>danler@<wbr>nexusmortgage.sg</dd><small>Best for detailed enquiries with documents. We reply within one business day.</small></a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=190+Woodlands+Industrial+Park+E5+%2303-08+Singapore+757516" target="_blank" rel="noopener"><dt>Office</dt><dd>Woodlands Bizhub</dd><small>190 Woodlands Industrial Park E5, #03-08. By appointment only.</small></a>
+        </dl>
       </div>
     </section>
 
-    <!-- FORM + OFFICE -->
-    <section class="content-section cream">
-      <div class="container-narrow">
-        <div style="text-align:center;max-width:720px;margin:0 auto;" class="reveal">
-          <span class="sec-tag">Send a Message</span>
-          <h2 class="sec-title" style="color:var(--navy-900);">Tell Us About <em>Your Property</em></h2>
-          <p style="color:rgba(11,28,58,.65);font-size:1rem;line-height:1.75;margin-top:.5rem;">
-            The more context you share, the more precise the first reply. We treat everything as
-            confidential and never share your details with anyone outside the bank you eventually pick.
-          </p>
+    <section class="c-form" id="contact-form">
+      <div class="wrap split">
+        <div class="info-col">
+          <h2>Tell us about your property.</h2>
+          <p class="lead">The more context you share, the more precise the first reply. We treat everything as confidential and never share your details with anyone outside the bank you eventually pick.</p>
+          <dl class="facts">
+            <div><dt>Address</dt><dd><b><a href="https://www.google.com/maps/search/?api=1&amp;query=190+Woodlands+Industrial+Park+E5+%2303-08+Singapore+757516" target="_blank" rel="noopener">190 Woodlands Industrial Park E5</a></b><span>#03-08, Woodlands Bizhub, Singapore 757516</span></dd></div>
+            <div><dt>Hours</dt><dd><b>Monday to Saturday, 9am to 7pm</b><span>Closed Sundays and public holidays. WhatsApp messages are read first thing the next morning.</span></dd></div>
+            <div><dt>Phone</dt><dd><b><a href="tel:+6587520859">+65 8752 0859</a></b><span>Same number for voice and WhatsApp.</span></dd></div>
+            <div><dt>Languages</dt><dd><b>English and 中文</b><span>Plus written-only support for Bahasa Melayu and Tamil for documentation review.</span></dd></div>
+          </dl>
+          <div class="map">
+            <iframe title="Nexus Mortgage office at 190 Woodlands Industrial Park E5 Woodlands Bizhub, Singapore 757516" src="https://www.google.com/maps/embed?pb=!1m3!3m2!1m1!4s12160409227797631026" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
         </div>
 
-        <div class="two-col-form">
-          <!-- FORM -->
-          <div class="form-shell reveal" id="contact-form">
+        <div class="form-col">
+          <div class="form">
             <form id="lead-form" onsubmit="handleSubmit(event)">
-              <div class="field-row">
-                <div class="field-group">
-                  <label for="form-name" class="field-label">Your Name *</label>
-                  <input class="field-input" type="text" id="form-name" name="name" required autocomplete="name" placeholder="e.g. Jane Tan">
-                </div>
-                <div class="field-group">
-                  <label for="form-phone" class="field-label">Contact Number *</label>
-                  <input class="field-input" type="tel" id="form-phone" name="phone" required autocomplete="tel" placeholder="+65 XXXX XXXX" inputmode="tel">
-                </div>
+              <h3>Send us your loan</h3>
+              <p class="note">Free and with no obligation. We reply within 24 hours.</p>
+              <div class="row">
+                <div class="fld"><label for="form-name">Your name <i>*</i></label><input type="text" id="form-name" name="name" required autocomplete="name" placeholder="e.g. Jane Tan"></div>
+                <div class="fld"><label for="form-phone">Contact number <i>*</i></label><input type="tel" id="form-phone" name="phone" required autocomplete="tel" placeholder="9123 4567" inputmode="tel" pattern="^(\+?65)?[\s-]?[3689]\d{3}[\s-]?\d{4}$" title="An 8-digit Singapore number, for example 9123 4567"></div>
               </div>
-
-              <div class="field-group">
-                <label for="form-email" class="field-label">Email Address</label>
-                <input class="field-input" type="email" id="form-email" name="email" autocomplete="email" placeholder="your@email.com">
-                <p class="field-helper">Optional. We'll use phone or WhatsApp first.</p>
+              <div class="fld"><label for="form-email">Email</label><input type="email" id="form-email" name="email" autocomplete="email" placeholder="you@email.com"><small>Optional. We'll use phone or WhatsApp first.</small></div>
+              <div class="row">
+                <div class="fld"><label for="form-purpose">Loan purpose</label>
+                  <select id="form-purpose" name="loan_purpose">
+                    <option value="">Select purpose</option>
+                    <option value="New Purchase — HDB">New purchase: HDB</option>
+                    <option value="New Purchase — Private">New purchase: private</option>
+                    <option value="New Purchase — Commercial">New purchase: commercial</option>
+                    <option value="Refinancing">Refinancing</option>
+                    <option value="Cash Out / Equity Loan">Cash out or equity loan</option>
+                    <option value="Equity Term Loan">Equity term loan</option>
+                    <option value="Pre-Purchase Finance Check">Pre-purchase finance check</option>
+                    <option value="Estate Planning">Estate planning</option>
+                  </select></div>
+                <div class="fld"><label for="form-amount">Loan amount (S$)</label><input type="text" id="form-amount" name="loan_amount" placeholder="e.g. 800,000" inputmode="numeric"></div>
               </div>
-
-              <div class="field-row">
-                <div class="field-group">
-                  <label for="form-purpose" class="field-label">Loan Purpose</label>
-                  <select class="field-select" id="form-purpose" name="loan_purpose">
-                    <option value="">Select purpose…</option>
-                    <option>New Purchase — HDB</option>
-                    <option>New Purchase — Private</option>
-                    <option>New Purchase — Commercial</option>
-                    <option>Refinancing</option>
-                    <option>Cash Out / Equity Loan</option>
-                    <option>Equity Term Loan</option>
-                    <option>Pre-Purchase Finance Check</option>
-                    <option>Estate Planning</option>
-                  </select>
-                </div>
-                <div class="field-group">
-                  <label for="form-amount" class="field-label">Loan Amount (S$)</label>
-                  <input class="field-input" type="text" id="form-amount" name="loan_amount" placeholder="e.g. 800,000" inputmode="numeric">
-                </div>
-              </div>
-
-              <div class="field-group">
-                <label for="form-notes" class="field-label">Additional Notes</label>
-                <textarea class="field-textarea" id="form-notes" name="notes" rows="3" placeholder="Specific requirements, timeline, or questions…"></textarea>
-              </div>
-
-              <p style="font-size:.78rem;color:rgba(11,28,58,.5);line-height:1.6;margin:.25rem 0 1rem;">By submitting, you consent to us contacting you regarding your mortgage enquiry. Your personal data is protected under Singapore's PDPA.</p>
-
-              <!-- Error message -->
-              <div id="form-error" role="alert" aria-live="assertive" style="display:none;margin-bottom:1rem;padding:.75rem 1rem;background:rgba(220,38,38,.06);border:1px solid rgba(220,38,38,.3);border-radius:8px;font-size:.85rem;color:#991B1B;">
-                Something went wrong. Please try again or WhatsApp us directly at <a href="https://wa.me/6587520859" target="_blank" rel="noopener" style="color:#991B1B;text-decoration:underline;">+65 8752 0859</a>.
-              </div>
-
-              <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.5rem;">
-                <button type="submit" id="submit-btn" class="btn-gold" style="display:inline-flex;align-items:center;gap:.5rem;">
-                  <span id="submit-label">Submit Enquiry</span>
-                  <span id="submit-spinner" style="display:none;width:14px;height:14px;border:2px solid rgba(11,28,58,.3);border-top-color:#0B1C3A;border-radius:50%;animation:spin .7s linear infinite;"></span>
-                  <svg id="submit-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                    <path d="M5 12h14M12 5l7 7-7 7"/>
-                  </svg>
-                </button>
-                <a href="https://wa.me/6587520859?text=Hi%2C+I%27d+like+a+mortgage+consultation." target="_blank" rel="noopener" class="btn-ghost" style="color:var(--navy-900);border-color:rgba(11,28,58,.18);">WhatsApp Instead</a>
+              <div class="fld"><label for="form-notes">Anything else</label><textarea id="form-notes" name="notes" rows="3" placeholder="Timeline, lock-in end date, questions"></textarea></div>
+              <p class="consent">By submitting, you consent to us contacting you about your mortgage enquiry. Your personal data is protected under Singapore's PDPA.</p>
+              <div id="form-error" role="alert" aria-live="assertive">Your details did not reach us, probably a connection problem. Try again, or <a href="https://wa.me/6587520859" target="_blank" rel="noopener">send them on WhatsApp</a> instead.</div>
+              <div class="acts">
+                <button type="submit" id="submit-btn" class="btn btn-p"><span id="submit-label">Send my details</span><span id="submit-spinner"></span><svg id="submit-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+                <a href="https://wa.me/6587520859?text=Hi%2C+I%27d+like+a+mortgage+consultation." target="_blank" rel="noopener" class="btn">WhatsApp instead</a>
               </div>
             </form>
-
-            <div id="thankyou" role="status" aria-live="polite" style="display:none;text-align:center;padding:2.75rem 1.5rem;background:rgba(196,151,59,.07);border:1px solid rgba(196,151,59,.28);border-radius:14px;">
-              <div style="color:var(--gold-500);margin-bottom:.85rem;">
-                <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="margin:0 auto;display:block;" aria-hidden="true">
-                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
-                  <polyline points="22 4 12 14.01 9 11.01"/>
-                </svg>
-              </div>
-              <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.65rem;font-weight:600;color:var(--navy-900);margin:0 0 .5rem;">Enquiry Received</h3>
-              <p style="color:rgba(11,28,58,.6);font-size:.92rem;line-height:1.7;margin:0;">We'll be in touch within 24 hours. In the meantime feel free to reach us directly: <a href="https://wa.me/6587520859" target="_blank" rel="noopener" style="color:var(--gold-500);text-decoration:none;font-weight:600;">+65 8752 0859</a></p>
+            <div id="thankyou" role="status" aria-live="polite">
+              <h3>Thanks, we have your details.</h3>
+              <p>We'll be in touch within 24 hours. If it's urgent, WhatsApp us on <a href="https://wa.me/6587520859" target="_blank" rel="noopener">+65 8752 0859</a>.</p>
             </div>
           </div>
-
-          <!-- OFFICE -->
-          <aside class="office-info reveal reveal-delay-1" aria-label="Office details">
-            <span class="sec-tag" style="color:var(--gold-500);">Visit Us</span>
-
-            <div class="office-row" style="margin-top:1rem;">
-              <div class="office-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <div>
-                <div class="lbl">Address</div>
-                <div class="val"><a href="https://www.google.com/maps/search/?api=1&query=190+Woodlands+Industrial+Park+E5+%2303-08+Singapore+757516" target="_blank" rel="noopener">190 Woodlands Industrial Park E5</a></div>
-                <div class="sub">#03-08, Woodlands Bizhub<br>Singapore 757516</div>
-              </div>
-            </div>
-
-            <div class="office-row">
-              <div class="office-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              </div>
-              <div>
-                <div class="lbl">Hours</div>
-                <div class="val">Mon–Sat · 9am–7pm</div>
-                <div class="sub">Singapore Standard Time. Closed Sundays and PHs. WhatsApp messages are read first thing the next morning.</div>
-              </div>
-            </div>
-
-            <div class="office-row">
-              <div class="office-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.5 2.18 2 2 0 012.5 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l.87-.87a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-              </div>
-              <div>
-                <div class="lbl">Phone</div>
-                <div class="val"><a href="tel:+6587520859">+65 8752 0859</a></div>
-                <div class="sub">Same number for voice and WhatsApp.</div>
-              </div>
-            </div>
-
-            <div class="office-row">
-              <div class="office-icon-wrap">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
-              </div>
-              <div>
-                <div class="lbl">Languages</div>
-                <div class="val">English · 中文</div>
-                <div class="sub">Plus written-only support for Bahasa Melayu and Tamil for documentation review.</div>
-              </div>
-            </div>
-
-            <div class="map-wrap">
-              <iframe
-                title="Nexus Mortgage office at 190 Woodlands Industrial Park E5 Woodlands Bizhub, Singapore 757516"
-                src="https://www.google.com/maps/embed?pb=!1m3!3m2!1m1!4s12160409227797631026"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                allowfullscreen></iframe>
-            </div>
-          </aside>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="content-section cream-200">
-      <div class="container-narrow" style="max-width:820px;">
-        <div style="text-align:center;" class="reveal">
-          <span class="sec-tag">Quick Answers</span>
-          <h2 class="sec-title" style="color:var(--navy-900);">Before You <em>Reach Out</em></h2>
-          <p style="color:rgba(11,28,58,.65);font-size:1rem;line-height:1.75;margin-top:.5rem;">
-            The most common questions, answered up front so you can decide whether to message us or
-            run a calculator first.
-          </p>
+    <section class="c-faq">
+      <div class="wrap split">
+        <div>
+          <h2>Before you reach out</h2>
+          <p class="lead">The most common questions, answered up front so you can decide whether to message us or run a <a class="tlink" href="/calculators/">calculator</a> first.</p>
         </div>
-
-        <div style="margin-top:2.5rem;">
-          <details class="faq reveal">
-            <summary>Is there really no fee?</summary>
-            <p>Yes — we do not charge borrowers. Banks pay us a placement fee only if your loan is approved and disbursed. That fee is the same whether you came through us or walked in directly, so the package terms you see are unchanged.</p>
-          </details>
-          <details class="faq reveal">
-            <summary>What information should I have ready?</summary>
-            <p>For a residential enquiry: latest 3 months payslip or 2 years NOA if self-employed, current outstanding loan (if refinancing), and either an OTP or a target property valuation. We'll tell you exactly what's needed before any bank submission.</p>
-          </details>
-          <details class="faq reveal">
-            <summary>How fast can I get In-Principle Approval?</summary>
-            <p>Typically 3–5 business days for residential, 1–2 weeks for commercial. We chase the bank credit team daily and consolidate all responses for you in one summary.</p>
-          </details>
-          <details class="faq reveal">
-            <summary>Do you cover HDB and private?</summary>
-            <p>Yes — both. We handle HDB BTO, HDB resale, executive condos, private condominiums, landed, and commercial / industrial. Cash-out and equity term loans are private and commercial only — HDB flats are not eligible under MAS rules.</p>
-          </details>
-          <details class="faq reveal">
-            <summary>What if I'm just exploring?</summary>
-            <p>That's the most common reason people message us. A 15-minute call is enough to map your borrowing capacity, lock-in expiry, and the next sensible decision — even if that decision is "wait six months". No commitment.</p>
-          </details>
+        <div class="faqs">
+          <details><summary>Is there really no fee?</summary><p>Yes. We do not charge borrowers. Banks pay us a placement fee only if your loan is approved and disbursed. That fee is the same whether you came through us or walked in directly, so the package terms you see are unchanged.</p></details>
+          <details><summary>What information should I have ready?</summary><p>For a residential enquiry: your latest 3 months of payslips, or 2 years of NOA if self-employed, your current outstanding loan (if refinancing), and either an OTP or a target property valuation. We'll tell you exactly what's needed before any bank submission.</p></details>
+          <details><summary>How fast can I get In-Principle Approval?</summary><p>Typically 3 to 5 business days for residential and 1 to 2 weeks for commercial. We chase the bank credit team daily and consolidate all responses for you in one summary.</p></details>
+          <details><summary>Do you cover HDB and private?</summary><p>Yes, both. We handle HDB BTO, HDB resale, executive condos, private condominiums, landed, and commercial or industrial. Cash-out and equity term loans are private and commercial only: HDB flats are not eligible under MAS rules.</p></details>
+          <details><summary>What if I'm just exploring?</summary><p>That's the most common reason people message us. A 15-minute call is enough to map your borrowing capacity, lock-in expiry and the next sensible decision, even if that decision is "wait six months". No commitment.</p></details>
         </div>
       </div>
     </section>
@@ -822,7 +560,7 @@
         }
       } catch (err) {
         btn.disabled = false;
-        label.textContent = 'Submit Enquiry';
+        label.textContent = 'Send my details';
         spinner.style.display = 'none';
         arrow.style.display = 'inline-block';
         errBox.style.display = 'block';
