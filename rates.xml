@@ -6,14 +6,21 @@
 <atom:link href="https://nexusmortgage.sg/rates.xml" rel="self" type="application/rss+xml"/>
 <description>Daily Singapore SORA (1M, 3M Compounded) and bank mortgage rate snapshots. Source: MAS.</description>
 <language>en-sg</language>
-<lastBuildDate>Sat, 12 Dec 2026 15:27:45 GMT</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 14:15:51 GMT</lastBuildDate>
 <ttl>720</ttl>
 <item>
 <title>Current Compounded SORA — 1M 1.56% | 3M 1.43%</title>
 <link>https://nexusmortgage.sg/mortgage-rates/</link>
 <guid isPermaLink="false">nexus-current-2026-12-10</guid>
-<pubDate>Sat, 12 Dec 2026 15:27:45 GMT</pubDate>
+<pubDate>Sun, 13 Dec 2026 14:15:51 GMT</pubDate>
 <description>Latest published Compounded SORA values per MAS. As of 2026-12-10.</description>
+</item>
+<item>
+<title>SORA refresh — no change.</title>
+<link>https://nexusmortgage.sg/mortgage-rates/</link>
+<guid isPermaLink="false">nexus-rates-Sun, 13 Dec 2026 14:15:51 GMT</guid>
+<pubDate>Sun, 13 Dec 2026 14:15:51 GMT</pubDate>
+<description>{}</description>
 </item>
 <item>
 <title>SORA refresh — no change.</title>
@@ -217,13 +224,6 @@
 <guid isPermaLink="false">nexus-rates-Fri, 13 Nov 2026 07:41:47 GMT</guid>
 <pubDate>Fri, 13 Nov 2026 07:41:47 GMT</pubDate>
 <description>{&quot;sora1m&quot;:{&quot;from&quot;:1.4556,&quot;to&quot;:1.47,&quot;delta&quot;:0.014},&quot;sora3m&quot;:{&quot;from&quot;:1.3453,&quot;to&quot;:1.3473,&quot;delta&quot;:0.002}}</description>
-</item>
-<item>
-<title>SORA update: sora1m 1.4416→1.4556, sora3m 1.3428→1.3453</title>
-<link>https://nexusmortgage.sg/mortgage-rates/</link>
-<guid isPermaLink="false">nexus-rates-Thu, 12 Nov 2026 08:03:31 GMT</guid>
-<pubDate>Thu, 12 Nov 2026 08:03:31 GMT</pubDate>
-<description>{&quot;sora1m&quot;:{&quot;from&quot;:1.4416,&quot;to&quot;:1.4556,&quot;delta&quot;:0.014},&quot;sora3m&quot;:{&quot;from&quot;:1.3428,&quot;to&quot;:1.3453,&quot;delta&quot;:0.002}}</description>
 </item>
 </channel>
 </rss>
