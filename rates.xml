@@ -6,14 +6,21 @@
 <atom:link href="https://nexusmortgage.sg/rates.xml" rel="self" type="application/rss+xml"/>
 <description>Daily Singapore SORA (1M, 3M Compounded) and bank mortgage rate snapshots. Source: MAS.</description>
 <language>en-sg</language>
-<lastBuildDate>Sun, 20 Dec 2026 05:57:57 GMT</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 07:00:13 GMT</lastBuildDate>
 <ttl>720</ttl>
 <item>
-<title>Current Compounded SORA — 1M 1.58% | 3M 1.48%</title>
+<title>Current Compounded SORA — 1M 1.60% | 3M 1.49%</title>
 <link>https://nexusmortgage.sg/mortgage-rates/</link>
-<guid isPermaLink="false">nexus-current-2026-12-17</guid>
-<pubDate>Sun, 20 Dec 2026 05:57:57 GMT</pubDate>
-<description>Latest published Compounded SORA values per MAS. As of 2026-12-17.</description>
+<guid isPermaLink="false">nexus-current-2026-12-18</guid>
+<pubDate>Mon, 21 Dec 2026 07:00:13 GMT</pubDate>
+<description>Latest published Compounded SORA values per MAS. As of 2026-12-18.</description>
+</item>
+<item>
+<title>SORA update: sora1m 1.5792→1.5968, sora3m 1.4833→1.4934</title>
+<link>https://nexusmortgage.sg/mortgage-rates/</link>
+<guid isPermaLink="false">nexus-rates-Mon, 21 Dec 2026 07:00:12 GMT</guid>
+<pubDate>Mon, 21 Dec 2026 07:00:12 GMT</pubDate>
+<description>{&quot;sora1m&quot;:{&quot;from&quot;:1.5792,&quot;to&quot;:1.5968,&quot;delta&quot;:0.018},&quot;sora3m&quot;:{&quot;from&quot;:1.4833,&quot;to&quot;:1.4934,&quot;delta&quot;:0.01}}</description>
 </item>
 <item>
 <title>SORA update: sora1m 1.5773→1.5792, sora3m 1.4786→1.4833</title>
@@ -217,13 +224,6 @@
 <guid isPermaLink="false">nexus-rates-Thu, 19 Nov 2026 08:32:03 GMT</guid>
 <pubDate>Thu, 19 Nov 2026 08:32:03 GMT</pubDate>
 <description>{&quot;sora1m&quot;:{&quot;from&quot;:1.544,&quot;to&quot;:1.5473,&quot;delta&quot;:0.003}}</description>
-</item>
-<item>
-<title>SORA update: sora1m 1.5368→1.544, sora3m 1.3684→1.372</title>
-<link>https://nexusmortgage.sg/mortgage-rates/</link>
-<guid isPermaLink="false">nexus-rates-Wed, 18 Nov 2026 08:20:14 GMT</guid>
-<pubDate>Wed, 18 Nov 2026 08:20:14 GMT</pubDate>
-<description>{&quot;sora1m&quot;:{&quot;from&quot;:1.5368,&quot;to&quot;:1.544,&quot;delta&quot;:0.007},&quot;sora3m&quot;:{&quot;from&quot;:1.3684,&quot;to&quot;:1.372,&quot;delta&quot;:0.004}}</description>
 </item>
 </channel>
 </rss>
