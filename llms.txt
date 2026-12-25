@@ -89,6 +89,7 @@ Indicative live rates per bank (fixed + SORA), sourced from rates.json.
 - Maybank Home Loan Rates (2-year fixed, 1M/3M SORA): https://nexusmortgage.sg/maybank-home-loan/
 
 ## Blog Articles
+- Remaining Lease and Your Home Loan: How Lease Decay Caps CPF, Loan Size and Tenure — How the remaining lease caps what you can use and borrow: the age-95 rule that pro-rates CPF, HDB's loan and tenure limits, MAS and bank rules on older flats, and where freehold actually helps your financing.: https://nexusmortgage.sg/blog/remaining-lease-home-loan-singapore/
 - CPF Housing Grants in 2026: How the EHG, Family Grant and PHG Stack — The Enhanced CPF Housing Grant, the CPF Housing Grant for resale flats and the Proximity Housing Grant side by side: who gets which, how they stack to S$230,000, and how much loan and interest they save.: https://nexusmortgage.sg/blog/cpf-housing-grants-singapore/
 - HDB Jumbo Flat Rules from 1 December 2026: Who Can Still Buy, Sell and Borrow — Converted flats of 114 sqm or more now need at least five related owners or occupiers. What it means for owners selling, buyers, new conversions and the loan.: https://nexusmortgage.sg/blog/hdb-jumbo-flat-rules-2026/
 - HDB Fire Insurance: What It Covers, What It Costs, and Who Must Buy It — HDB fire insurance is compulsory with an HDB loan and costs S$1.11 to S$6.68 for five years. What it covers, what it leaves out, how it differs from home contents insurance, and how to renew.: https://nexusmortgage.sg/blog/hdb-fire-insurance-singapore/
