@@ -2,16 +2,16 @@
   "publisher": "Nexus Mortgage SG",
   "url": "https://nexusmortgage.sg/",
   "license": "Reference data sourced from Monetary Authority of Singapore (MAS).",
-  "asOfSora": "2026-12-23",
+  "asOfSora": "2026-12-24",
   "sora": {
-    "compounded_1m_pct": 1.6159,
-    "compounded_3m_pct": 1.5105
+    "compounded_1m_pct": 1.7178,
+    "compounded_3m_pct": 1.5462
   },
   "typicalSpreadPct": 0.8,
   "masStressTestFloorPct": 4,
   "hdbConcessionaryPct": 2.6,
   "derived": {
-    "effectiveSora3mPlusSpreadPct": 2.311
+    "effectiveSora3mPlusSpreadPct": 2.346
   },
-  "updatedAt": "2026-12-27T06:56:24.508Z"
+  "updatedAt": "2026-12-28T07:52:25.411Z"
 }
