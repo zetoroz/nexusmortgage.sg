@@ -89,6 +89,7 @@ Indicative live rates per bank (fixed + SORA), sourced from rates.json.
 - Maybank Home Loan Rates (2-year fixed, 1M/3M SORA): https://nexusmortgage.sg/maybank-home-loan/
 
 ## Blog Articles
+- CPF OA Interest Rate in 2027, and Why Your HDB Loan Is Still 2.6% — The OA rate sits at its legislated 2.5% floor, so the HDB loan stays at 2.6% while bank rates rise. What the 2027 CPF contribution changes mean for your mortgage.: https://nexusmortgage.sg/blog/cpf-oa-interest-rate-2027-mortgage/
 - Remaining Lease and Your Home Loan: How Lease Decay Caps CPF, Loan Size and Tenure — How the remaining lease caps what you can use and borrow: the age-95 rule that pro-rates CPF, HDB's loan and tenure limits, MAS and bank rules on older flats, and where freehold actually helps your financing.: https://nexusmortgage.sg/blog/remaining-lease-home-loan-singapore/
 - CPF Housing Grants in 2026: How the EHG, Family Grant and PHG Stack — The Enhanced CPF Housing Grant, the CPF Housing Grant for resale flats and the Proximity Housing Grant side by side: who gets which, how they stack to S$230,000, and how much loan and interest they save.: https://nexusmortgage.sg/blog/cpf-housing-grants-singapore/
 - HDB Jumbo Flat Rules from 1 December 2026: Who Can Still Buy, Sell and Borrow — Converted flats of 114 sqm or more now need at least five related owners or occupiers. What it means for owners selling, buyers, new conversions and the loan.: https://nexusmortgage.sg/blog/hdb-jumbo-flat-rules-2026/
