@@ -1,5 +1,23 @@
 [
   {
+    "generatedAt": "2026-12-30T07:44:13.108Z",
+    "source": "MAS",
+    "asOfSora": "2026-12-29",
+    "refRateChanges": {
+      "sora1m": {
+        "from": 1.7365,
+        "to": 1.7583,
+        "delta": 0.022
+      },
+      "sora3m": {
+        "from": 1.5525,
+        "to": 1.5598,
+        "delta": 0.007
+      }
+    },
+    "summary": "SORA update: sora1m 1.7365→1.7583, sora3m 1.5525→1.5598"
+  },
+  {
     "generatedAt": "2026-12-29T07:58:10.619Z",
     "source": "MAS",
     "asOfSora": "2026-12-28",
@@ -3737,21 +3755,6 @@
   },
   {
     "generatedAt": "2026-05-17T04:55:21.002952+00:00",
-    "asOf": "27 Feb 2026",
-    "xlsxFingerprint": "baab1843afb9",
-    "packageCount": 98,
-    "refRates": {
-      "sora1m": 1.1714,
-      "sora3m": 1.0807,
-      "fhr6": 0.8,
-      "asOfSora": "2026-05-14"
-    },
-    "refRateChanges": {},
-    "packageChanges": [],
-    "summary": "No material changes."
-  },
-  {
-    "generatedAt": "2026-05-18T05:09:06.652935+00:00",
     "asOf": "27 Feb 2026",
     "xlsxFingerprint": "baab1843afb9",
     "packageCount": 98,
