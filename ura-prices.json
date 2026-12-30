@@ -2,8 +2,8 @@
   "source": "Urban Redevelopment Authority (URA) Data Service, PMI_Resi_Transaction",
   "attribution": "Contains information from URA accessed via the URA Data Service.",
   "note": "Aggregated caveat data. Indicative only, not a valuation.",
-  "generatedAt": "2026-12-26T06:58:57.389Z",
-  "asOf": "2026-12-26",
+  "generatedAt": "2026-12-30T07:37:18.883Z",
+  "asOf": "2026-12-30",
   "priceIndex": {
     "source": "URA Private Residential Property Price Index via data.gov.sg",
     "basis": "Base quarter 2009-Q1 = 100. Stratified hedonic regression (quality- and mix-adjusted).",
@@ -16,7 +16,7 @@
     "yoyPct": 2.91
   },
   "latestQuarter": "2026Q3",
-  "totalUnitsLatestQuarter": 5707,
+  "totalUnitsLatestQuarter": 5711,
   "medianTransacted": {
     "note": "Median transacted PSF from URA caveats. Mix-affected and NOT a price index. For price movement use priceIndex (official URA PPI).",
     "medianPsf": 1950,
@@ -26,38 +26,38 @@
   "bySegment": {
     "CCR": {
       "name": "Core Central Region",
-      "medianPsf": 2563,
-      "medianPrice": 2830000,
-      "units": 963
+      "medianPsf": 2561,
+      "medianPrice": 2827000,
+      "units": 962
     },
     "RCR": {
       "name": "Rest of Central Region",
       "medianPsf": 2190,
-      "medianPrice": 2102000,
-      "units": 1576
+      "medianPrice": 2107000,
+      "units": 1577
     },
     "OCR": {
       "name": "Outside Central Region",
       "medianPsf": 1676,
       "medianPrice": 1800700,
-      "units": 3168
+      "units": 3172
     }
   },
   "bySaleType": {
     "New Sale": {
       "medianPsf": 2534,
-      "medianPrice": 2348600,
-      "units": 1285
+      "medianPrice": 2348500,
+      "units": 1284
     },
     "Resale": {
-      "medianPsf": 1741,
+      "medianPsf": 1740,
       "medianPrice": 1865000,
-      "units": 4287
+      "units": 4291
     },
     "Sub Sale": {
       "medianPsf": 2352,
       "medianPrice": 2150000,
-      "units": 135
+      "units": 136
     }
   },
   "byDistrict": [
@@ -94,7 +94,7 @@
       "segment": "OCR",
       "medianPsf": 2147,
       "medianPrice": 1940000,
-      "units": 1892
+      "units": 1893
     },
     {
       "district": "07",
@@ -122,7 +122,7 @@
       "segment": "CCR",
       "medianPsf": 2741,
       "medianPrice": 2996000,
-      "units": 1808
+      "units": 1807
     },
     {
       "district": "11",
@@ -150,14 +150,14 @@
       "segment": "RCR",
       "medianPsf": 1798,
       "medianPrice": 1642888,
-      "units": 819
+      "units": 820
     },
     {
       "district": "15",
       "segment": "RCR",
-      "medianPsf": 2311,
+      "medianPsf": 2310,
       "medianPrice": 2880000,
-      "units": 1997
+      "units": 1996
     },
     {
       "district": "16",
@@ -171,7 +171,7 @@
       "segment": "OCR",
       "medianPsf": 1642,
       "medianPrice": 1862000,
-      "units": 1337
+      "units": 1339
     },
     {
       "district": "18",
@@ -185,7 +185,7 @@
       "segment": "OCR",
       "medianPsf": 1673,
       "medianPrice": 1770000,
-      "units": 2755
+      "units": 2754
     },
     {
       "district": "20",
@@ -213,7 +213,7 @@
       "segment": "OCR",
       "medianPsf": 1595,
       "medianPrice": 1510000,
-      "units": 1213
+      "units": 1214
     },
     {
       "district": "24",
@@ -302,7 +302,7 @@
       "quarter": "2024Q2",
       "medianPsf": 1709,
       "medianPrice": 1715000,
-      "units": 5810,
+      "units": 5809,
       "segments": {
         "CCR": {
           "medianPsf": 2146,
@@ -312,7 +312,7 @@
         "RCR": {
           "medianPsf": 1947,
           "medianPrice": 1900000,
-          "units": 1503
+          "units": 1502
         },
         "OCR": {
           "medianPsf": 1491,
@@ -325,7 +325,7 @@
       "quarter": "2024Q3",
       "medianPsf": 1760,
       "medianPrice": 1696000,
-      "units": 6036,
+      "units": 6035,
       "segments": {
         "RCR": {
           "medianPsf": 2063,
@@ -335,7 +335,7 @@
         "OCR": {
           "medianPsf": 1526,
           "medianPrice": 1530000,
-          "units": 3713
+          "units": 3712
         },
         "CCR": {
           "medianPsf": 2186,
@@ -450,12 +450,12 @@
         "RCR": {
           "medianPsf": 2615,
           "medianPrice": 2250000,
-          "units": 2640
+          "units": 2639
         },
         "OCR": {
           "medianPsf": 1689,
           "medianPrice": 1735000,
-          "units": 3165
+          "units": 3166
         }
       }
     },
@@ -463,7 +463,7 @@
       "quarter": "2026Q1",
       "medianPsf": 1970,
       "medianPrice": 2000000,
-      "units": 6861,
+      "units": 6859,
       "segments": {
         "CCR": {
           "medianPsf": 2946,
@@ -471,14 +471,14 @@
           "units": 1321
         },
         "RCR": {
-          "medianPsf": 2217,
+          "medianPsf": 2216,
           "medianPrice": 2220000,
-          "units": 1393
+          "units": 1392
         },
         "OCR": {
           "medianPsf": 1806,
-          "medianPrice": 1808000,
-          "units": 4147
+          "medianPrice": 1807000,
+          "units": 4146
         }
       }
     },
@@ -509,22 +509,22 @@
       "quarter": "2026Q3",
       "medianPsf": 1950,
       "medianPrice": 2028888,
-      "units": 5707,
+      "units": 5711,
       "segments": {
         "CCR": {
-          "medianPsf": 2563,
-          "medianPrice": 2830000,
-          "units": 963
+          "medianPsf": 2561,
+          "medianPrice": 2827000,
+          "units": 962
         },
         "RCR": {
           "medianPsf": 2190,
-          "medianPrice": 2102000,
-          "units": 1576
+          "medianPrice": 2107000,
+          "units": 1577
         },
         "OCR": {
           "medianPsf": 1676,
           "medianPrice": 1800700,
-          "units": 3168
+          "units": 3172
         }
       }
     }
